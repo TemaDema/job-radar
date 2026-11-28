@@ -1,17 +1,18 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T05:31:14.030Z",
+  "generatedAt": "2026-11-28T14:30:31.873Z",
   "sources": [
     "rabota.by",
     "telegram",
     "linkedin"
   ],
-  "newTotal": 10,
+  "newTotal": 14,
   "newEntry": 1,
   "searchErrors": 0,
   "remoteEntry": 0,
   "withSalary": 0,
   "bySource": {
+    "rabota.by": 4,
     "linkedin": 10
   },
   "byTrack": {

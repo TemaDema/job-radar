@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T05:31:14.038Z",
+  "generatedAt": "2026-11-28T14:30:31.882Z",
   "window": {
     "start": "2026-11-15",
     "end": "2026-11-28",
     "days": 14
   },
-  "sample": 315,
+  "sample": 319,
   "top": {
     "track": "QA / Тестирование",
     "score": 66.2,

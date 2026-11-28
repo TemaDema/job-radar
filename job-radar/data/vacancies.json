@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-28T05:31:14.027Z",
+ "updatedAt": "2026-11-28T14:30:31.870Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -105,7 +105,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:56:26.095+03:00",
+   "publishedAt": "2026-11-28T09:56:26.095+03:00",
    "url": "https://rabota.by/vacancy/129974651",
    "tracks": [
     "DevOps / Cloud"
@@ -846,7 +846,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T10:45:51.790+03:00",
+   "publishedAt": "2026-11-28T10:45:51.790+03:00",
    "url": "https://rabota.by/vacancy/137095736",
    "tracks": [
     "Data / ML"
@@ -1234,7 +1234,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:12:43.380+03:00",
+   "publishedAt": "2026-11-28T09:12:43.380+03:00",
    "url": "https://rabota.by/vacancy/138458194",
    "tracks": [
     "Администрирование"
@@ -1819,7 +1819,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:26:18.203+03:00",
+   "publishedAt": "2026-11-28T09:26:18.203+03:00",
    "url": "https://rabota.by/vacancy/138825465",
    "tracks": [
     "Поддержка / Helpdesk",
@@ -2274,7 +2274,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T10:46:51.103+03:00",
+   "publishedAt": "2026-11-28T10:46:51.103+03:00",
    "url": "https://rabota.by/vacancy/138963849",
    "tracks": [
     "QA / Тестирование"
@@ -2366,6 +2366,88 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-11-28",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "138978180": {
+   "id": "138978180",
+   "source": "rabota.by",
+   "name": "Senior Software Developer (Full-stack, Backend-focused)",
+   "company": "Тогл Софт / Toggle",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-11-28T15:44:12.569+03:00",
+   "url": "https://rabota.by/vacancy/138978180",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dev-role"
+   ],
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "138982259": {
+   "id": "138982259",
+   "source": "rabota.by",
+   "name": "Lead Fullstack Developer (Billing)",
+   "company": "Тогл Софт / Toggle",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-11-28T17:20:56.577+03:00",
+   "url": "https://rabota.by/vacancy/138982259",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dev-role"
+   ],
+   "firstSeen": "2026-11-28",
    "lastSeen": "2026-11-28",
    "entry": false,
    "entryReason": null,
@@ -2517,7 +2599,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T10:44:50.956+03:00",
+   "publishedAt": "2026-11-28T10:44:50.956+03:00",
    "url": "https://rabota.by/vacancy/139032313",
    "tracks": [
     "Backend / Java",
@@ -3076,7 +3158,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:03:53.123+03:00",
+   "publishedAt": "2026-11-28T09:03:53.123+03:00",
    "url": "https://rabota.by/vacancy/139129689",
    "tracks": [
     "Администрирование"
@@ -3115,7 +3197,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:16:21.341+03:00",
+   "publishedAt": "2026-11-28T09:16:21.341+03:00",
    "url": "https://rabota.by/vacancy/139129917",
    "tracks": [
     "Администрирование"
@@ -3154,7 +3236,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:33:23.048+03:00",
+   "publishedAt": "2026-11-28T09:33:23.048+03:00",
    "url": "https://rabota.by/vacancy/139130132",
    "tracks": [
     "Разработка (общее)"
@@ -3193,7 +3275,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T10:07:16.385+03:00",
+   "publishedAt": "2026-11-28T10:07:16.385+03:00",
    "url": "https://rabota.by/vacancy/139130823",
    "tracks": [
     "UI/UX дизайн"
@@ -3254,7 +3336,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T11:05:45.438+03:00",
+   "publishedAt": "2026-11-28T11:05:45.438+03:00",
    "url": "https://rabota.by/vacancy/139132143",
    "tracks": [
     "Администрирование"
@@ -3293,7 +3375,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T11:30:19.779+03:00",
+   "publishedAt": "2026-11-28T11:30:19.779+03:00",
    "url": "https://rabota.by/vacancy/139132577",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -3332,7 +3414,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T11:50:14.412+03:00",
+   "publishedAt": "2026-11-28T11:50:14.412+03:00",
    "url": "https://rabota.by/vacancy/139133045",
    "tracks": [
     "Аналитика"
@@ -3371,7 +3453,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T12:54:32.927+03:00",
+   "publishedAt": "2026-11-28T12:54:32.927+03:00",
    "url": "https://rabota.by/vacancy/139134503",
    "tracks": [
     "Frontend / JS",
@@ -4013,7 +4095,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:31:40.012+03:00",
+   "publishedAt": "2026-11-28T09:31:40.012+03:00",
    "url": "https://rabota.by/vacancy/139293772",
    "tracks": [
     "Аналитика"
@@ -4052,7 +4134,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:37:08.753+03:00",
+   "publishedAt": "2026-11-28T09:37:08.753+03:00",
    "url": "https://rabota.by/vacancy/139294107",
    "tracks": [
     "Backend / другое",
@@ -4133,7 +4215,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T15:04:06.946+03:00",
+   "publishedAt": "2026-11-28T15:04:06.946+03:00",
    "url": "https://rabota.by/vacancy/139314271",
    "tracks": [
     "Аналитика"
@@ -4826,7 +4908,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T14:36:28.028+03:00",
+   "publishedAt": "2026-11-28T14:36:28.028+03:00",
    "url": "https://rabota.by/vacancy/139476608",
    "tracks": [
     "UI/UX дизайн"
@@ -4865,7 +4947,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T16:11:47.057+03:00",
+   "publishedAt": "2026-11-28T16:11:47.057+03:00",
    "url": "https://rabota.by/vacancy/139481674",
    "tracks": [
     "QA / Тестирование"
@@ -4905,7 +4987,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T16:26:51.632+03:00",
+   "publishedAt": "2026-11-28T16:26:51.632+03:00",
    "url": "https://rabota.by/vacancy/139482574",
    "tracks": [
     "Data / ML"
@@ -5028,7 +5110,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T08:53:19.596+03:00",
+   "publishedAt": "2026-11-28T08:53:19.596+03:00",
    "url": "https://rabota.by/vacancy/139511983",
    "tracks": [
     "Backend / Python",
@@ -5069,7 +5151,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:23:04.985+03:00",
+   "publishedAt": "2026-11-28T09:23:04.985+03:00",
    "url": "https://rabota.by/vacancy/139513440",
    "tracks": [
     "1С / ERP"
@@ -5108,7 +5190,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T10:42:01.166+03:00",
+   "publishedAt": "2026-11-28T10:42:01.166+03:00",
    "url": "https://rabota.by/vacancy/139519724",
    "tracks": [
     "QA / Тестирование"
@@ -5984,7 +6066,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T09:51:27.268+03:00",
+   "publishedAt": "2026-11-28T09:51:27.268+03:00",
    "url": "https://rabota.by/vacancy/139644085",
    "tracks": [
     "Аналитика"
@@ -6142,7 +6224,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T11:04:59.586+03:00",
+   "publishedAt": "2026-11-28T11:04:59.586+03:00",
    "url": "https://rabota.by/vacancy/139648340",
    "tracks": [
     "Backend / Java",
@@ -6386,7 +6468,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T14:47:30.200+03:00",
+   "publishedAt": "2026-11-28T14:47:30.200+03:00",
    "url": "https://rabota.by/vacancy/139660138",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -9213,7 +9295,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T13:04:52.883+03:00",
+   "publishedAt": "2026-11-28T13:04:52.883+03:00",
    "url": "https://rabota.by/vacancy/139841305",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -9462,7 +9544,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T16:05:07.696+03:00",
+   "publishedAt": "2026-11-28T16:05:07.696+03:00",
    "url": "https://rabota.by/vacancy/139854866",
    "tracks": [
     "Администрирование"
@@ -9501,7 +9583,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T16:05:23.480+03:00",
+   "publishedAt": "2026-11-28T16:05:23.480+03:00",
    "url": "https://rabota.by/vacancy/139854881",
    "tracks": [
     "Администрирование"
@@ -9540,7 +9622,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T16:07:19.793+03:00",
+   "publishedAt": "2026-11-28T16:07:19.793+03:00",
    "url": "https://rabota.by/vacancy/139855007",
    "tracks": [
     "1С / ERP",
@@ -11120,6 +11202,90 @@
     "qa"
    ],
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "139947419": {
+   "id": "139947419",
+   "source": "rabota.by",
+   "name": "Инженер-программист",
+   "company": "Гродноводоканал, ГП",
+   "area": "Лида",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-11-28T12:33:37.962+03:00",
+   "url": "https://rabota.by/vacancy/139947419",
+   "tracks": [
+    "Backend / другое",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "engineer-programmer",
+    "dev-role"
+   ],
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "139947465": {
+   "id": "139947465",
+   "source": "rabota.by",
+   "name": "Инженер-программист",
+   "company": "Гродноводоканал, ГП",
+   "area": "Сморгонь",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-11-28T12:38:02.948+03:00",
+   "url": "https://rabota.by/vacancy/139947465",
+   "tracks": [
+    "Backend / другое",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "engineer-programmer",
+    "dev-role"
+   ],
+   "firstSeen": "2026-11-28",
    "lastSeen": "2026-11-28",
    "entry": false,
    "entryReason": null,
