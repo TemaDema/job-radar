@@ -1,15 +1,15 @@
 {
   "week": "2026-W48",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-11-27",
+    "start": "2026-11-23",
+    "end": "2026-11-29",
     "days": 7,
-    "prevStart": "2026-11-14",
-    "prevEnd": "2026-11-20"
+    "prevStart": "2026-11-16",
+    "prevEnd": "2026-11-22"
   },
   "totals": {
-    "newAll": 305,
-    "newEntry": 46,
+    "newAll": 319,
+    "newEntry": 47,
     "prevAll": 0,
     "prevEntry": 0,
     "strictNoExperience": 23,
@@ -17,8 +17,9 @@
     "withSalary": 12,
     "marketEntryShare": 15,
     "bySource": {
-      "rabota.by": 271,
-      "telegram": 34
+      "rabota.by": 275,
+      "telegram": 34,
+      "linkedin": 10
     }
   },
   "byTrack": {
@@ -192,7 +193,7 @@
       }
     },
     "Backend / другое": {
-      "newAll": 13,
+      "newAll": 15,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -218,8 +219,8 @@
       }
     },
     "Junior": {
-      "newAll": 10,
-      "newEntry": 10,
+      "newAll": 11,
+      "newEntry": 11,
       "prevEntry": 0,
       "salary": {
         "n": 0,
@@ -231,7 +232,7 @@
       }
     },
     "Разработка (общее)": {
-      "newAll": 31,
+      "newAll": 33,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -246,6 +247,19 @@
     "Telegram / чаты": {
       "newAll": 8,
       "newEntry": 2,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "LinkedIn": {
+      "newAll": 9,
+      "newEntry": 0,
       "prevEntry": 0,
       "salary": {
         "n": 0,
