@@ -270,6 +270,14 @@ function buildHtml({ cfg, today, start, all, cur, curEntry, daily, rec, status }
   .reco-plan { margin:0; padding-left:22px; }
   .reco-plan li { margin:8px 0; }
   .reco-vacancies { margin-top:0; }
+  .topnav { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
+  .topnav a { background:#e9eef9; color:#33415c; text-decoration:none; padding:8px 13px; border-radius:999px; font-size:14px; }
+  .topnav a.active { background:var(--accent); color:#fff; }
+  .page-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .page-card { display:block; text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:12px; padding:14px; background:#fbfcfe; }
+  .page-card:hover { border-color:#9db9f5; background:#f4f8ff; }
+  .page-card b { display:block; font-size:16px; margin-bottom:4px; color:var(--accent); }
+  .page-card span { color:var(--muted); font-size:13px; }
   .warn { background:#fff7e6; border:1px solid #f3d19b; color:#7a5200; border-radius:12px; padding:12px 14px; margin:14px 0; font-size:14px; }
   .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
   @media (max-width:640px) {
@@ -283,12 +291,19 @@ function buildHtml({ cfg, today, start, all, cur, curEntry, daily, rec, status }
     th, td { padding:7px 5px; font-size:13px; }
     .reco-main { font-size:24px; }
     .reco-grid { grid-template-columns:1fr; }
+    .page-grid { grid-template-columns:1fr; }
     .files a { width:100%; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <nav class="topnav">
+    <a href="dashboard.html" class="active">Главная</a>
+    <a href="market.html">Рынок IT</a>
+    <a href="qa.html">QA</a>
+    <a href="dev.html">Разработка</a>
+  </nav>
   <header>
     <h1>Job Radar — статистика</h1>
     <p>Окно: ${esc(start)} — ${esc(today)} · обновлено ${esc(new Date().toLocaleString("ru-RU"))} · источники: ${esc(
@@ -312,6 +327,15 @@ function buildHtml({ cfg, today, start, all, cur, curEntry, daily, rec, status }
   </div>
 
   ${recommendationHtml(rec)}
+
+  <section>
+    <h2>Аналитика рынка</h2>
+    <div class="page-grid">
+      <a class="page-card" href="market.html"><b>Мир IT и ИИ</b><span>Общая ситуация, влияние автоматизации, актуальность входа в IT.</span></a>
+      <a class="page-card" href="qa.html"><b>QA и тестирование</b><span>Что меняет ИИ, где спрос устойчив, с чего начать.</span></a>
+      <a class="page-card" href="dev.html"><b>Разработка</b><span>Рынок, ИИ-инструменты, порог входа и устойчивые специализации.</span></a>
+    </div>
+  </section>
 
   <section>
     <h2>По источникам</h2>

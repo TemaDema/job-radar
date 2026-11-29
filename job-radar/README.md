@@ -23,6 +23,9 @@ job-radar/
 │  ├─ fetch.mjs             # ежедневный сбор + дневной отчёт
 │  ├─ weekly-stats.mjs      # недельная статистика + черновик
 │  ├─ export.mjs            # HTML-дашборд + CSV для Excel
+│  ├─ render-market.mjs     # три страницы аналитики: рынок / QA / разработка
+│  ├─ publish-weekly.mjs    # публикация недельных материалов
+│  ├─ merge-store.mjs       # слияние локального и облачного JSON
 │  └─ test-sources.mjs      # проверка Telegram/LinkedIn без записи в базу
 ├─ data/
 │  ├─ vacancies.json        # вся база вакансий (ключ — id)
@@ -32,6 +35,9 @@ job-radar/
 │  └─ weekly/YYYY-Www.json  # статистика за неделю
 └─ reports/
    ├─ dashboard.html        # наглядная статистика + итог, что выбрать
+   ├─ market.html           # мир IT и ИИ: общий анализ
+   ├─ qa.html               # отдельный разбор QA
+   ├─ dev.html              # отдельный разбор разработки
    ├─ recommendation.md     # вывод: направление, специальность, план
    ├─ recommendation.json   # тот же вывод в JSON
    ├─ vacancies.csv         # все вакансии для Excel
@@ -78,6 +84,14 @@ node "D:\opencode\Новая работа\job-radar\scripts\weekly-stats.mjs"
 
 Анализ рынка и ИИ — информационный, а не гарантия трудоустройства. Источники проверяются заново каждую неделю.
 
+Материалы разделены на три отдельные страницы:
+
+- `reports/market.html` — мир IT и ИИ, актуальность входа в IT;
+- `reports/qa.html` — отдельный разбор QA;
+- `reports/dev.html` — отдельный разбор разработки.
+
+Ссылки на них есть в дашборде и в навигации на каждой странице.
+
 ## Где смотреть статистику
 
 После каждого сбора автоматически обновляются:
@@ -103,6 +117,14 @@ node "D:\opencode\Новая работа\job-radar\scripts\weekly-stats.mjs"
 
 ```
 https://TemaDema.github.io/job-radar/
+```
+
+Отдельные страницы:
+
+```
+https://TemaDema.github.io/job-radar/market.html
+https://TemaDema.github.io/job-radar/qa.html
+https://TemaDema.github.io/job-radar/dev.html
 ```
 
 Дальше страница обновляется автоматически после каждого сбора — workflow `pages.yml` срабатывает на изменения в `job-radar/reports/`.
