@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:58:48.605Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin"
+  ],
+  "newTotal": 4,
+  "newEntry": 0,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 0,
+  "bySource": {
+    "rabota.by": 4
+  },
+  "byTrack": {},
+  "topSkills": {},
+  "topCompanies": {}
+}

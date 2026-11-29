@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T14:30:31.887Z",
-  "lastRun": "2026-11-28T05:31:14.042Z",
+  "generatedAt": "2026-11-29T09:19:10.941Z",
+  "lastRun": "2026-11-29T07:58:48.626Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-11-22",
-    "end": "2026-11-28",
+    "start": "2026-11-23",
+    "end": "2026-11-29",
     "days": 7
   },
   "totalInStore": 319,
