@@ -14,6 +14,20 @@
       "newTotal": 4,
       "newEntry": 0,
       "captcha": false
+    },
+    {
+      "env": "ci",
+      "at": "2026-11-29T14:32:19.860Z",
+      "sourcesOk": [
+        "rabota.by",
+        "telegram"
+      ],
+      "sourcesFailed": [
+        "linkedin"
+      ],
+      "newTotal": 1,
+      "newEntry": 0,
+      "captcha": false
     }
   ]
 }

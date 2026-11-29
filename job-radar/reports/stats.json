@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:07:51.581Z",
+  "generatedAt": "2026-11-29T14:32:19.871Z",
   "lastRun": "2026-11-29T07:58:48.626Z",
   "missedFullDays": 0,
   "backfilled": 0,
@@ -8,14 +8,14 @@
     "end": "2026-11-29",
     "days": 7
   },
-  "totalInStore": 319,
-  "newAll": 319,
+  "totalInStore": 320,
+  "newAll": 320,
   "newEntry": 47,
   "strictNoExperience": 23,
   "remote": 10,
   "withSalary": 12,
   "bySource": {
-    "rabota.by": 275,
+    "rabota.by": 276,
     "telegram": 34,
     "linkedin": 10
   },
