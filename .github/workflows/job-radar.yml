@@ -44,7 +44,9 @@ jobs:
 
       - name: Weekly stats (Mondays)
         if: github.event.schedule == '0 6 * * 1'
-        run: node job-radar/scripts/weekly-stats.mjs
+        run: |
+          node job-radar/scripts/weekly-stats.mjs
+          node job-radar/scripts/render-market.mjs
 
       - name: Commit results
         run: |
