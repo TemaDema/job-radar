@@ -45,14 +45,20 @@ const cfg = loadConfig();
 ensureDirs();
 
 const today = dateKey();
-const store = loadStore();
 const startedAt = new Date();
+const env = runEnv();
+
+if (env === "local" && process.env.JOB_RADAR_PULL !== "0") {
+  const pulled = pullLatest();
+  log(pulled ? "pulled origin/main before run" : "pull before run skipped or failed");
+}
+
+const store = loadStore();
 
 const argSources = process.argv.slice(2).filter((a) => !a.startsWith("-"));
 const activeSources = argSources.length ? argSources : cfg.sources || ["rabota.by"];
 const force = process.argv.includes("--force");
 const shouldPublish = process.argv.includes("--publish");
-const env = runEnv();
 
 log(
   `run start ${startedAt.toISOString()} today=${today} env=${env} sources=${activeSources.join(",")}`

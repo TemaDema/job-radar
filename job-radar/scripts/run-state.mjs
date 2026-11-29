@@ -107,6 +107,63 @@ export function pullLatest() {
   }
 }
 
+function git(args, timeout = 60000) {
+  execFileSync("git", args, {
+    cwd: REPO_ROOT,
+    timeout,
+    stdio: "pipe",
+  });
+}
+
+function gitTry(args, timeout = 60000) {
+  try {
+    git(args, timeout);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function resolveDataOnlyMerge(date) {
+  const dataRel = rel(path.join(ROOT, "data"));
+  const reportsRel = rel(path.join(ROOT, "reports"));
+  const prefixes = [`${dataRel}/`, `${reportsRel}/`];
+
+  let unmerged = [];
+  try {
+    unmerged = execFileSync("git", ["diff", "--name-only", "--diff-filter=U"], {
+      cwd: REPO_ROOT,
+      stdio: "pipe",
+    })
+      .toString("utf8")
+      .trim()
+      .split(/\r?\n/)
+      .filter(Boolean);
+  } catch {
+    return false;
+  }
+  if (unmerged.some((f) => !prefixes.some((p) => f.startsWith(p)))) {
+    return false;
+  }
+
+  try {
+    execFileSync(process.execPath, [path.join(ROOT, "scripts", "merge-store.mjs")], {
+      cwd: REPO_ROOT,
+      stdio: "pipe",
+      timeout: 120000,
+    });
+    execFileSync(process.execPath, [path.join(ROOT, "scripts", "export.mjs")], {
+      cwd: REPO_ROOT,
+      stdio: "pipe",
+      timeout: 120000,
+    });
+    git(["add", dataRel, reportsRel]);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function publishLocal(date, message) {
   if (runEnv() === "ci") return { published: false, reason: "ci" };
   if (process.env.JOB_RADAR_AUTO_PUSH === "0") {
@@ -148,14 +205,25 @@ export function publishLocal(date, message) {
       { cwd: REPO_ROOT, timeout: 30000, stdio: "pipe" }
     );
 
-    try {
-      execFileSync(
-        "git",
-        ["-c", "rebase.autoStash=true", "pull", "--rebase", "origin", "main"],
-        { cwd: REPO_ROOT, timeout: 60000, stdio: "pipe" }
-      );
-    } catch {
-      // remote may be behind/unavailable; push will report the real problem
+    const pulled = gitTry([
+      "-c",
+      "rebase.autoStash=true",
+      "pull",
+      "--rebase",
+      "origin",
+      "main",
+    ]);
+    if (!pulled) {
+      gitTry(["rebase", "--abort"]);
+      gitTry(["fetch", "origin", "main"]);
+      const merged = gitTry(["merge", "--no-commit", "--no-ff", "origin/main"]);
+      if (!merged && !resolveDataOnlyMerge(date)) {
+        gitTry(["merge", "--abort"]);
+        return { published: false, reason: "merge-conflict" };
+      }
+      if (fs.existsSync(path.join(REPO_ROOT, ".git", "MERGE_HEAD"))) {
+        git(["commit", "-m", `merge origin/main: ${date}`]);
+      }
     }
 
     execFileSync("git", ["push", "origin", "main"], {
