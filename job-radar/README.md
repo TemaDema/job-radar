@@ -133,6 +133,26 @@ node scripts\fetch.mjs --force --publish
 2. В настройках репозитория: **Settings → Actions → General → Workflow permissions → Read and write permissions**.
 3. Workflow сам запускается в 08:40 (сбор) и по понедельникам в 09:00 (недельная статистика) по Минску и коммитит свежие данные обратно в репозиторий.
 
+### Надёжность расписания
+
+Встроенный cron GitHub — best-effort, точного времени он не гарантирует. По факту:
+
+- 28.11 запуск пришёл в 17:29 вместо 08:40 (задержка почти 9 часов);
+- 29.11 утренний запуск не пришёл вовсе, срез сделал локальный запуск при включении ПК.
+
+Если нужен именно утренний срез, добавьте внешний cron, который дёргает workflow через API:
+
+1. Создайте fine-grained PAT: **GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens**. Доступ только к `TemaDema/job-radar`, права: **Actions: Read and write**, **Contents: Read**.
+2. В cron-job.org (или EasyCron) создайте задачу:
+   - URL: `https://api.github.com/repos/TemaDema/job-radar/actions/workflows/job-radar.yml/dispatches`
+   - метод: `POST`
+   - заголовки: `Authorization: Bearer <ТОКЕН>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
+   - тело: `{"ref":"main"}`
+   - расписание: ежедневно в 08:40 по Минску.
+3. Нажмите Test. В GitHub появится запуск `workflow_dispatch`.
+
+Токен хранится в cron-сервисе; при компрометации отзовите его в GitHub.
+
 Альтернатива — всегда включённый мини-сервер или Raspberry Pi с тем же `node scripts/fetch.mjs --publish` по cron.
 
 Важно: из облака LinkedIn чаще отдаёт `429`, а rabota.by может показать капчу. Скрипты это переживают: источник помечается как неудачный, остальные собираются, а недостающий доберётся следующим запуском. Полный сбор надёжнее с домашнего IP.
