@@ -43,66 +43,67 @@
 <body>
 <div class="wrap">
   <nav class="topnav"><a href="dashboard.html">Главная</a><a href="market.html">Рынок IT</a><a href="qa.html" class="active">QA</a><a href="dev.html">Разработка</a></nav>
-  <div class="kicker">Job Radar · неделя 2026-W48</div>
+  <div class="kicker">Job Radar · неделя 2026-W49</div>
   <h1>QA и тестирование</h1>
-  <div class="meta">Отдельный разбор направления QA: что меняет ИИ, где спрос устойчив, с чего начать. · обновлено 29.11.2026, 13:08:02</div>
+  <div class="meta">Отдельный разбор направления QA: что меняет ИИ, где спрос устойчив, с чего начать. · обновлено 30.11.2026, 09:02:26</div>
   <article>
-    <h1>QA и тестирование в 2026: что меняет ИИ и где остаётся спрос</h1>
+    <h1>QA и тестирование в 2026: рутина уходит, инженерия качества растёт</h1>
 <h2>Коротко</h2>
 <ul>
-<li>Чистое ручное тестирование сжимается: рутинную регрессию всё чаще закрывают автоматизацией и ИИ-инструментами.</li>
-<li>QA как профессия не исчезает: растёт спрос на автоматизацию, тест-дизайн, API/данные, безопасность и тестирование ИИ-систем.</li>
-<li>Порог входа в QA всё ещё ниже, чем в разработку, но позиция «только ручной тестировщик» становится слабой стратегией.</li>
-<li>В Беларуси junior QA — одна из самых конкурентных позиций; помогает связка «ручное + автоматизация + ИИ-инструменты + портфолио».</li>
+<li>Чисто ручное тестирование сжимается: рутинную регрессию всё чаще закрывают автоматизацией и ИИ-инструментами.</li>
+<li>QA как профессия не исчезает: спрос на автоматизацию, тест-дизайн, API/данные, безопасность и тестирование ИИ-систем растёт.</li>
+<li>На рынке растёт доля вакансий с Playwright, Python и AI/LLM-тестированием; чистый manual — всё меньшая ниша.</li>
+<li>В Беларуси junior QA остаётся конкурентным входом, но помогает связка «ручное + автоматизация + ИИ + портфолио».</li>
 </ul>
-<h2>Что реально происходит</h2>
-<p><strong>Спрос на QA-инженеров сохраняется.</strong> В опросе 400 европейских CTO 73% планируют увеличивать найм в AI/data, QA и security, тогда как junior-инженеров собираются нанимать больше только 5% (<a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/en-nl/services/strategy/documents/ey-beyond-the-code-how-ai-is-redefining-the-software-industry-2026.pdf" target="_blank" rel="noreferrer">EY, 2026</a>). Это важный сигнал: QA не вычеркнули из бюджета, но изменили требования.</p>
-<p><strong>Рынок вакансий показывает сдвиг в автоматизацию.</strong> На QA Job Board 20 ноября 2026 было 1 130 открытых QA-вакансий, из них только 49 — с тегом «manual tester» (<a href="https://www.qajobboard.com/blog/manual-qa-tester-jobs-2026" target="_blank" rel="noreferrer">QA Job Board, 20 ноября 2026</a>). Это не вся выборка рынка, но направление понятное: чисто ручных ролей меньше, чем инженерных QA-ролей.</p>
-<p><strong>Компании ищут не «прокликивателя», а инженера качества.</strong> Свежие вакансии 2026 года:</p>
-<ul>
-<li>EY — AI Test Lead: Python, Playwright, LLM/RAG/agentic AI testing, оценка галлюцинаций и prompt injection (<a href="https://careers.ey.com/ey/job/Bengaluru-Testing-AI-Test-Lead-Staff-KA-560016/1460507133/" target="_blank" rel="noreferrer">EY Careers, 25 ноября 2026</a>);</li>
-<li>Anaplan — QA Automation Engineer (AI): тестирование GenAI, evaluation-фреймворки, Python, API/UI (<a href="https://job-boards.greenhouse.io/anaplan/jobs/8916539002" target="_blank" rel="noreferrer">Anaplan, 27 октября 2026</a>);</li>
-<li>Hasbro — Lead QA Engineer, AI Automation: переход с Selenium на Playwright, агентская автоматизация (<a href="https://job-boards.greenhouse.io/hasbro/jobs/4450231009" target="_blank" rel="noreferrer">Hasbro, 27 октября 2026</a>);</li>
-<li>Dow Jones — Senior QA Automation (AI-first): Playwright/TypeScript, AI-агенты, LLM-as-a-judge (<a href="https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Senior-QA-Automation-Engineer--AI-First-_Job_Req_52727" target="_blank" rel="noreferrer">Dow Jones, 14 сентября 2026</a>).</li>
-</ul>
-<p>Общий паттерн: <strong>Python/TypeScript + Playwright + API + CI/CD + понимание LLM-поведения</strong>. Selenium ещё встречается, но рынок заметно смещается к Playwright и AI-ассистированной автоматизации — об этом же пишут в разборах QA-рынка (<a href="https://joinleap.app/blog/qa-sdet-job-search-2026" target="_blank" rel="noreferrer">Leap, 11 сентября 2026</a>).</p>
-<p><strong>ИИ не отменяет тестирование, а меняет его объект.</strong> Если раньше QA проверял детерминированное приложение, то теперь нужно проверять вероятностные ответы LLM: grounding, галлюцинации, релевантность выдачи, безопасность, устойчивость агентов. Это работа с критериями, датасетами и оценкой качества — как раз то, что плохо автоматизируется «в один клик».</p>
-<h2>Что ИИ сокращает меньше всего в QA</h2>
+<h2>Что показывают свежие данные</h2>
+<p><strong>Число QA-вакансий растёт.</strong> На QA Job Board 28 ноября 2026 было <strong>1 204 открытые QA-вакансии</strong> от 811 компаний против 1 090 неделей ранее (+10%). Медианная зарплата — $110 000, удалённых ролей — 91,7% (<a href="https://www.qajobboard.com/blog/qa-jobs-weekly-2026-11-28" target="_blank" rel="noreferrer">QA Job Board, 28 ноября 2026</a>).</p>
+<p><strong>Инструменты смещаются к автоматизации.</strong> В той же выборке Selenium упоминается в 342 вакансиях (29,3%), Playwright — в 307 (26,3%) и растёт почти вдвое быстрее. Python — 289 упоминаний, JavaScript — 257, Java — 231, TypeScript — 187. <strong>AI/LLM-тестирование</strong> упомянуто в 154 вакансиях — на 28% больше, чем неделей ранее.</p>
+<p><strong>Похожая картина в США.</strong> На 25 ноября 2026 — 2 387 QA-вакансий в 1 083 компаниях, +2% за месяц. В требованиях: Python (45%), Java (20%), Linux (19%), Selenium (19%), SQL (16%), AI/ML (16%) (<a href="https://www.ashney.ai/market/qa/united-states" target="_blank" rel="noreferrer">Ashney, 25 ноября 2026</a>).</p>
+<p><strong>Автоматизация — топ-навык.</strong> В агрегаторе freehire на 30 ноября 2026 первые места по QA-вакансиям занимают automation, test-automation, API, CI/CD, Python, Selenium, AI, Playwright, Jira, SQL (<a href="https://freehire.me/insights/skills/qa" target="_blank" rel="noreferrer">freehire, 30 ноября 2026</a>).</p>
+<p><strong>Но рынок поляризован.</strong> В выборке 261 удалённой QA-вакансии 89% — senior и выше, а manual-роли составили всего 1%; automation — 19%, SDET — 8%, lead/management — 17% (<a href="https://qaanywhere.com/reports/2026-11/" target="_blank" rel="noreferrer">QAAnywhere, ноябрь 2026</a>). Это не значит, что junior-входа нет, но он смещён в стажировки, trainee-программы и смежные роли.</p>
+<h2>Что ИИ уже делает в тестировании</h2>
+<p>По данным World Quality Report 2025 (OpenText/Capgemini/Sogeti), 89% организаций пилотируют или внедряют генеративный ИИ в quality engineering, но только 15% дошли до масштабного внедрения. Среди практик: генерация тест-скриптов (65%), генерация тестовых данных (63%), self-healing тесты (49%), аналитика дефектов и risk-based приоритизация (67%). Средний прирост продуктивности — 19%, но у трети организаций он минимален (<a href="https://www.plusqa.com/post/ai-changing-qa-jobs-shift-every-tester-needs-to-understand" target="_blank" rel="noreferrer">PlusQA, 4 ноября 2026</a>).</p>
+<p><strong>Спрос на quality engineering растёт вместе с ИИ.</strong> Avasant фиксирует +11% спроса на QE-услуги к июню 2026: компании ускоряют разработку с ИИ и им нужен контроль качества, безопасность и проверка AI-систем. Провайдеры сообщают о росте продуктивности на 25–70%, но подчёркивают гибридную модель «человек + ИИ», а не полную автоматизацию (<a href="https://avasant.com/avasant-quality-engineering-services-2026-radarview-report-announcement/" target="_blank" rel="noreferrer">Avasant, октябрь 2026</a>).</p>
+<p><strong>Долгосрочный прогноз положительный.</strong> BLS ожидает рост занятости QA-аналитиков и тестировщиков на 6% с 2025 по 2035 год против 3% по всем профессиям (<a href="https://www.plusqa.com/post/ai-changing-qa-jobs-shift-every-tester-needs-to-understand" target="_blank" rel="noreferrer">PlusQA</a>). Gartner: к 2030 году 75% IT-работы будут выполнять люди с ИИ, а не ИИ в одиночку.</p>
+<h2>Что устойчивее к сокращению</h2>
 <ol>
-<li><strong>Тест-дизайн и выбор рисков.</strong> Решить, что тестировать и почему, важнее, чем написать ещё один однотипный тест.</li>
-<li><strong>API, интеграции и данные.</strong> Проверка контрактов, БД, очередей и побочных эффектов требует контекста системы.</li>
-<li><strong>Безопасность и производительность.</strong> Нагрузка, уязвимости, prompt injection, утечки данных — зона ответственности, а не генерации.</li>
-<li><strong>Оценка ИИ-систем.</strong> Рубрики, golden datasets, LLM-as-a-judge, анализ ошибок и дрейфа качества.</li>
-<li><strong>Коммуникация с продуктом и разработкой.</strong> QA часто переводит бизнес-риск в конкретные проверки и защищает релиз.</li>
+<li><strong>Тест-дизайн и выбор рисков.</strong> Решить, что и зачем тестировать, важнее, чем написать ещё один однотипный тест.</li>
+<li><strong>API, интеграции и данные.</strong> Контракты, БД, очереди, побочные эффекты — нужен контекст системы.</li>
+<li><strong>Безопасность и производительность.</strong> Нагрузка, уязвимости, prompt injection, утечки данных — зона ответственности.</li>
+<li><strong>Оценка ИИ-систем.</strong> Рубрики, golden datasets, LLM-as-a-judge, анализ галлюцинаций и дрейфа качества.</li>
+<li><strong>Коммуникация и бизнес-контекст.</strong> QA переводит бизнес-риск в проверки и защищает релиз.</li>
 </ol>
 <h2>Что это значит для входа</h2>
-<p>В нашем недельном срезе QA — самое сильное entry-level направление: <strong>7 новых вакансий, 3 строго «без опыта», медиана 2 025 BYN (n=2), p25–p75 1 550–2 500 BYN</strong>. Но выборка маленькая, а конкуренция в Беларуси высокая: по данным rabota.by, на одну вакансию тестировщика приходилось около 24,6 резюме, а junior QA входит в число самых переполненных сегментов (<a href="https://myfin.by/article/rynki/cto-proishodit-s-vakansiami-i-zarplatami-v-it-pramo-sejcas-45502" target="_blank" rel="noreferrer">Myfin, 17 мая 2026</a>; <a href="https://recruiting.by/belarus-it-hiring-market/" target="_blank" rel="noreferrer">Recruiting.by, 29 октября 2026</a>).</p>
+<p>В нашем недельном срезе QA — самое сильное entry-level направление: <strong>7 вакансий, 3 строго «без опыта», медиана 2 025 BYN (n=2), p25–p75 1 550–2 500 BYN</strong>. Но конкуренция высокая: на одну вакансию тестировщика в Беларуси приходилось около 24,6 резюме, а junior QA — один из самых переполненных сегментов (<a href="https://myfin.by/article/rynki/cto-proishodit-s-vakansiami-i-zarplatami-v-it-pramo-sejcas-45502" target="_blank" rel="noreferrer">Myfin, 17 мая 2026</a>; <a href="https://recruiting.by/belarus-it-hiring-market/" target="_blank" rel="noreferrer">Recruiting.by, 29 октября 2026</a>).</p>
 <p>Практическая стратегия:</p>
 <ul>
 <li>не позиционировать себя как «только ручной тестировщик»;</li>
 <li>собрать портфолио: 2 проекта с тест-кейсами, чек-листами, баг-репортами, API-коллекцией Postman и небольшим Playwright-тестом;</li>
-<li>добавить один кейс «как я проверял ИИ-ответ»: критерии, набор примеров, найденные ошибки;</li>
-<li>целиться в стажировки, trainee-программы, поддержку с переходом в QA и внутренние переходы;</li>
+<li>добавить кейс проверки ИИ-ответа: критерии, набор примеров, найденные ошибки;</li>
+<li>целиться в стажировки, trainee-программы, поддержку с переходом в QA;</li>
 <li>в резюме показать SQL, API, Jira, Git и базовый Python.</li>
 </ul>
 <h2>План старта на 6–8 недель</h2>
 <ol>
 <li><strong>Недели 1–2:</strong> теория тестирования, тест-кейсы, чек-листы, баг-репорты, Jira.</li>
-<li><strong>Недели 3–4:</strong> SQL, API, Postman, HTTP, работа с DevTools.</li>
-<li><strong>Недели 5–6:</strong> Python + Playwright, первый автотест и CI-запуск.</li>
+<li><strong>Недели 3–4:</strong> SQL, API, Postman, HTTP, DevTools.</li>
+<li><strong>Недели 5–6:</strong> Python + Playwright, первый автотест и запуск в CI.</li>
 <li><strong>Недели 7–8:</strong> портфолио, резюме, 20–30 целевых откликов, разбор фидбека.</li>
 </ol>
 <h2>Источники</h2>
 <ul>
-<li><a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/en-nl/services/strategy/documents/ey-beyond-the-code-how-ai-is-redefining-the-software-industry-2026.pdf" target="_blank" rel="noreferrer">EY — Beyond the Code, 2026</a></li>
-<li><a href="https://www.qajobboard.com/blog/manual-qa-tester-jobs-2026" target="_blank" rel="noreferrer">QA Job Board — Manual QA Tester Jobs in 2026, 20 ноября 2026</a></li>
-<li><a href="https://awwcor.com/why-qa-engineers-are-in-demand-2026.html" target="_blank" rel="noreferrer">AWWCOR — Why QA engineers are in demand in 2026, 5 ноября 2026</a></li>
-<li><a href="https://joinleap.app/blog/qa-sdet-job-search-2026" target="_blank" rel="noreferrer">Leap — QA and SDET Job Search 2026, 11 сентября 2026</a></li>
+<li><a href="https://www.qajobboard.com/blog/qa-jobs-weekly-2026-11-28" target="_blank" rel="noreferrer">QA Job Board — QA Jobs Weekly, 28 ноября 2026</a></li>
+<li><a href="https://www.ashney.ai/market/qa/united-states" target="_blank" rel="noreferrer">Ashney — QA &amp; Test Engineer Jobs US, 25 ноября 2026</a></li>
+<li><a href="https://freehire.me/insights/skills/qa" target="_blank" rel="noreferrer">freehire — Most In-Demand QA Skills, 30 ноября 2026</a></li>
+<li><a href="https://qaanywhere.com/reports/2026-11/" target="_blank" rel="noreferrer">QAAnywhere — Remote QA Jobs, ноябрь 2026</a></li>
+<li><a href="https://avasant.com/avasant-quality-engineering-services-2026-radarview-report-announcement/" target="_blank" rel="noreferrer">Avasant — Quality Engineering Services 2026</a></li>
+<li><a href="https://www.plusqa.com/post/ai-changing-qa-jobs-shift-every-tester-needs-to-understand" target="_blank" rel="noreferrer">PlusQA — AI Is Changing QA Jobs, 4 ноября 2026</a></li>
+<li><a href="https://careers.ey.com/ey/job/Bengaluru-Testing-AI-Test-Lead-Staff-KA-560016/1460507133/" target="_blank" rel="noreferrer">EY — AI Test Lead, 25 ноября 2026</a></li>
 <li><a href="https://myfin.by/article/rynki/cto-proishodit-s-vakansiami-i-zarplatami-v-it-pramo-sejcas-45502" target="_blank" rel="noreferrer">Myfin — вакансии и зарплаты в IT, 17 мая 2026</a></li>
 <li><a href="https://recruiting.by/belarus-it-hiring-market/" target="_blank" rel="noreferrer">Recruiting.by — Belarus IT Hiring Market Q4 2026, 29 октября 2026</a></li>
 </ul>
 <h2>Ограничения</h2>
-<p>Данные по доле manual-вакансий — это срез одного job board, а не всего рынка. Зарплатная медиана по QA в нашем отчёте построена всего на двух вакансиях с указанной вилкой. Требования в вакансиях не всегда отражают реальный порог входа: часть компаний готова учить, если есть практика и мотивация.</p>
+<p>QA Job Board, Ashney и QAAnywhere — это разные выборки, преимущественно англоязычные и удалённые; их нельзя напрямую переносить на Беларусь. Зарплатная медиана по QA в нашем отчёте построена на двух вакансиях. Требования в вакансиях не всегда равны реальному порогу входа: часть компаний учит, если есть практика.</p>
   </article>
   <footer>Анализ информационный, не гарантия трудоустройства. Источники указаны в тексте отчёта.</footer>
 </div>
