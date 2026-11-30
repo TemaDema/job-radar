@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:02:26.998Z",
+  "generatedAt": "2026-11-30T17:25:18.736Z",
   "lastRun": "2026-11-30T05:31:14.927Z",
   "missedFullDays": 0,
   "backfilled": 0,
@@ -8,28 +8,29 @@
     "end": "2026-11-30",
     "days": 7
   },
-  "totalInStore": 320,
-  "newAll": 320,
-  "newEntry": 47,
-  "strictNoExperience": 23,
-  "remote": 10,
-  "withSalary": 12,
+  "totalInStore": 349,
+  "newAll": 349,
+  "newEntry": 52,
+  "strictNoExperience": 27,
+  "remote": 15,
+  "withSalary": 16,
   "bySource": {
-    "rabota.by": 276,
-    "telegram": 34,
+    "rabota.by": 303,
+    "telegram": 36,
     "linkedin": 10
   },
   "topSkills": {
+    "QA": 9,
     "Git": 7,
-    "QA": 6,
     "Linux": 6,
     "Python": 6,
     "SQL": 5,
     "API": 5,
+    "Java": 5,
+    "JavaScript": 5,
+    "CI/CD": 5,
     "Docker": 4,
     "Machine Learning": 4,
-    "Java": 4,
-    "JavaScript": 4,
     "Windows Server": 3,
     "Photoshop": 3,
     "Android": 3,
@@ -38,7 +39,6 @@
     "Unity": 2,
     "iOS": 2,
     "C#": 2,
-    "HTTP": 2,
-    "SAP": 2
+    "HTTP": 2
   }
 }

@@ -1,18 +1,66 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T05:31:14.914Z",
+  "generatedAt": "2026-11-30T17:25:18.722Z",
   "sources": [
     "rabota.by",
     "telegram",
     "linkedin"
   ],
-  "newTotal": 0,
-  "newEntry": 0,
+  "newTotal": 29,
+  "newEntry": 5,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 0,
-  "bySource": {},
-  "byTrack": {},
-  "topSkills": {},
-  "topCompanies": {}
+  "remoteEntry": 5,
+  "withSalary": 4,
+  "bySource": {
+    "rabota.by": 27,
+    "telegram": 2
+  },
+  "byTrack": {
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / Java": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Frontend / JS": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "CI/CD": 3,
+    "QA": 3,
+    "Agile": 1,
+    "Autotests": 1,
+    "Java": 1,
+    "JavaScript": 1,
+    "Selenium": 1,
+    "TypeScript": 1,
+    "Manual QA": 1
+  },
+  "topCompanies": {
+    "IDT Technologies": 3,
+    "Vivo Group International LLC": 1,
+    "@jobforjunior": 1
+  }
 }
