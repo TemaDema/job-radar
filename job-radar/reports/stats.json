@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T17:25:18.736Z",
-  "lastRun": "2026-11-30T05:31:14.927Z",
+  "generatedAt": "2026-11-30T17:56:11.164Z",
+  "lastRun": "2026-11-30T17:56:09.790Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,8 +8,8 @@
     "end": "2026-11-30",
     "days": 7
   },
-  "totalInStore": 349,
-  "newAll": 349,
+  "totalInStore": 355,
+  "newAll": 355,
   "newEntry": 52,
   "strictNoExperience": 27,
   "remote": 15,
@@ -17,7 +17,7 @@
   "bySource": {
     "rabota.by": 303,
     "telegram": 36,
-    "linkedin": 10
+    "linkedin": 16
   },
   "topSkills": {
     "QA": 9,

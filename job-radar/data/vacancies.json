@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T17:25:18.715Z",
+ "updatedAt": "2026-11-30T17:56:09.765Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -13826,7 +13826,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14130,6 +14130,210 @@
    "skills": [],
    "english": null,
    "descSnippet": "Junior / Middle Software Engineer в Proxyone — IT-компания, которая занимается разработкой программного обеспечения, сложных интернет-решений, сайтов и приложений, а также дизайном, брендингом и обучением IT-навыкам. Удалённая работа. Ищет Вадим Плаксицкий, его пост на LinkedIn . Больше вакансий для разработчиков Go & Rust: @forgoandrust",
+   "keySkills": []
+  },
+  "li:4495981430": {
+   "id": "li:4495981430",
+   "source": "linkedin",
+   "name": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4495981430",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4495966958": {
+   "id": "li:4495966958",
+   "source": "linkedin",
+   "name": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4495966958",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4494544095": {
+   "id": "li:4494544095",
+   "source": "linkedin",
+   "name": "Специалист по защите информации",
+   "company": "MWTP OJSC",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82-%D0%BF%D0%BE-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B5-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8-4494544095",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Специалист по защите информации",
+   "keySkills": []
+  },
+  "li:4495977882": {
+   "id": "li:4495977882",
+   "source": "linkedin",
+   "name": "Mid-Level Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/mid-level-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4495977882",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Mid-Level Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4495984607": {
+   "id": "li:4495984607",
+   "source": "linkedin",
+   "name": "Mid-Level Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/mid-level-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4495984607",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Mid-Level Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4494532868": {
+   "id": "li:4494532868",
+   "source": "linkedin",
+   "name": "JS Full-stack developer",
+   "company": "Сбер Банк (Беларусь)",
+   "area": "Минск, Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://by.linkedin.com/jobs/view/js-full-stack-developer-at-%D1%81%D0%B1%D0%B5%D1%80-%D0%B1%D0%B0%D0%BD%D0%BA-%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-4494532868",
+   "tracks": [
+    "Frontend / JS"
+   ],
+   "queries": [
+    "js"
+   ],
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "JavaScript"
+   ],
+   "english": null,
+   "descSnippet": "JS Full-stack developer",
    "keySkills": []
   }
  }

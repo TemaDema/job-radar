@@ -8,18 +8,18 @@
     "prevEnd": "2026-11-23"
   },
   "totals": {
-    "newAll": 320,
-    "newEntry": 47,
+    "newAll": 355,
+    "newEntry": 52,
     "prevAll": 0,
     "prevEntry": 0,
-    "strictNoExperience": 23,
-    "remote": 10,
-    "withSalary": 12,
+    "strictNoExperience": 27,
+    "remote": 15,
+    "withSalary": 16,
     "marketEntryShare": 15,
     "bySource": {
-      "rabota.by": 276,
-      "telegram": 34,
-      "linkedin": 10
+      "rabota.by": 303,
+      "telegram": 36,
+      "linkedin": 16
     }
   },
   "byTrack": {
@@ -37,8 +37,8 @@
       }
     },
     "Frontend / JS": {
-      "newAll": 10,
-      "newEntry": 1,
+      "newAll": 13,
+      "newEntry": 2,
       "prevEntry": 0,
       "salary": {
         "n": 0,
@@ -50,8 +50,8 @@
       }
     },
     "Backend / Java": {
-      "newAll": 8,
-      "newEntry": 1,
+      "newAll": 12,
+      "newEntry": 2,
       "prevEntry": 0,
       "salary": {
         "n": 0,
@@ -89,8 +89,8 @@
       }
     },
     "QA / Тестирование": {
-      "newAll": 33,
-      "newEntry": 7,
+      "newAll": 34,
+      "newEntry": 8,
       "prevEntry": 0,
       "salary": {
         "n": 2,
@@ -102,7 +102,7 @@
       }
     },
     "Аналитика": {
-      "newAll": 37,
+      "newAll": 40,
       "newEntry": 1,
       "prevEntry": 0,
       "salary": {
@@ -128,7 +128,7 @@
       }
     },
     "Администрирование": {
-      "newAll": 51,
+      "newAll": 57,
       "newEntry": 3,
       "prevEntry": 0,
       "salary": {
@@ -141,8 +141,8 @@
       }
     },
     "Поддержка / Helpdesk": {
-      "newAll": 21,
-      "newEntry": 5,
+      "newAll": 22,
+      "newEntry": 6,
       "prevEntry": 0,
       "salary": {
         "n": 4,
@@ -154,7 +154,7 @@
       }
     },
     "DevOps / Cloud": {
-      "newAll": 16,
+      "newAll": 17,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -167,7 +167,7 @@
       }
     },
     "UI/UX дизайн": {
-      "newAll": 13,
+      "newAll": 14,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -180,7 +180,7 @@
       }
     },
     "1С / ERP": {
-      "newAll": 23,
+      "newAll": 25,
       "newEntry": 0,
       "prevEntry": 0,
       "salary": {
@@ -193,7 +193,7 @@
       }
     },
     "Backend / другое": {
-      "newAll": 15,
+      "newAll": 18,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -219,8 +219,8 @@
       }
     },
     "Junior": {
-      "newAll": 11,
-      "newEntry": 11,
+      "newAll": 12,
+      "newEntry": 12,
       "prevEntry": 0,
       "salary": {
         "n": 0,
@@ -232,7 +232,7 @@
       }
     },
     "Разработка (общее)": {
-      "newAll": 33,
+      "newAll": 36,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -245,7 +245,7 @@
       }
     },
     "Telegram / чаты": {
-      "newAll": 8,
+      "newAll": 9,
       "newEntry": 2,
       "prevEntry": 0,
       "salary": {
@@ -258,7 +258,7 @@
       }
     },
     "LinkedIn": {
-      "newAll": 9,
+      "newAll": 14,
       "newEntry": 0,
       "prevEntry": 0,
       "salary": {
@@ -273,13 +273,13 @@
   },
   "topSkills": [
     {
-      "name": "Git",
-      "count": 7,
+      "name": "QA",
+      "count": 9,
       "prev": 0
     },
     {
-      "name": "QA",
-      "count": 6,
+      "name": "Git",
+      "count": 7,
       "prev": 0
     },
     {
@@ -303,22 +303,27 @@
       "prev": 0
     },
     {
+      "name": "Java",
+      "count": 5,
+      "prev": 0
+    },
+    {
+      "name": "JavaScript",
+      "count": 5,
+      "prev": 0
+    },
+    {
+      "name": "CI/CD",
+      "count": 5,
+      "prev": 0
+    },
+    {
       "name": "Docker",
       "count": 4,
       "prev": 0
     },
     {
       "name": "Machine Learning",
-      "count": 4,
-      "prev": 0
-    },
-    {
-      "name": "Java",
-      "count": 4,
-      "prev": 0
-    },
-    {
-      "name": "JavaScript",
       "count": 4,
       "prev": 0
     },
@@ -373,6 +378,11 @@
       "prev": 0
     },
     {
+      "name": "Agile",
+      "count": 2,
+      "prev": 0
+    },
+    {
       "name": "Ansible",
       "count": 2,
       "prev": 0
@@ -398,12 +408,12 @@
       "prev": 0
     },
     {
-      "name": "AWS",
+      "name": "TypeScript",
       "count": 2,
       "prev": 0
     },
     {
-      "name": "CI/CD",
+      "name": "AWS",
       "count": 2,
       "prev": 0
     },
@@ -411,22 +421,12 @@
       "name": "GCP",
       "count": 2,
       "prev": 0
-    },
-    {
-      "name": "Kubernetes",
-      "count": 2,
-      "prev": 0
-    },
-    {
-      "name": "Node.js",
-      "count": 2,
-      "prev": 0
     }
   ],
   "topCompanies": [
     [
       "@jobforjunior",
-      13
+      14
     ],
     [
       "Брайт Эйдженси",
@@ -434,6 +434,10 @@
     ],
     [
       "Team.Inno / Фабрика инноваций и решений",
+      3
+    ],
+    [
+      "IDT Technologies",
       3
     ],
     [
@@ -467,10 +471,6 @@
     [
       "Доктор Сервер",
       1
-    ],
-    [
-      "Кэтлоджик",
-      1
     ]
   ],
   "formats": [
@@ -480,11 +480,11 @@
     ],
     [
       "REMOTE",
-      10
+      15
     ],
     [
       "HYBRID",
-      7
+      10
     ],
     [
       "FIELD_WORK",
@@ -494,7 +494,7 @@
   "experienceDist": [
     [
       "без опыта",
-      23
+      27
     ],
     [
       "1–3 года",
@@ -533,7 +533,7 @@
         "ON_SITE"
       ],
       "experience": "noExperience",
-      "publishedAt": "2026-11-27T11:51:53.873+03:00"
+      "publishedAt": "2026-11-30T11:51:53.873+03:00"
     },
     {
       "id": "139911525",
@@ -552,7 +552,7 @@
         "ON_SITE"
       ],
       "experience": "noExperience",
-      "publishedAt": "2026-11-27T11:52:23.791+03:00"
+      "publishedAt": "2026-11-30T11:52:23.791+03:00"
     },
     {
       "id": "139867062",
@@ -586,7 +586,7 @@
         "FIELD_WORK"
       ],
       "experience": "noExperience",
-      "publishedAt": "2026-11-27T14:26:59.327+03:00"
+      "publishedAt": "2026-11-30T14:26:59.327+03:00"
     },
     {
       "id": "139838522",
