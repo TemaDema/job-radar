@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:31:15.487Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin"
+  ],
+  "newTotal": 2,
+  "newEntry": 1,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 2
+  },
+  "byTrack": {
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {},
+  "topCompanies": {
+    "Горбунов Валерий Геннадьевич": 1
+  }
+}

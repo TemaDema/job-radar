@@ -1,12 +1,73 @@
 {
-  "generatedAt": "2026-11-30T17:56:11.158Z",
+  "generatedAt": "2026-12-01T05:31:15.494Z",
   "window": {
-    "start": "2026-11-17",
-    "end": "2026-11-30",
+    "start": "2026-11-18",
+    "end": "2026-12-01",
     "days": 14
   },
-  "sample": 355,
+  "sample": 357,
   "top": {
+    "track": "Поддержка / Helpdesk",
+    "score": 68.5,
+    "roles": "Специалист технической поддержки / Helpdesk",
+    "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
+    "speedLabel": "3–6 месяцев",
+    "category": "support",
+    "entry": 7,
+    "strict": 7,
+    "total": 23,
+    "remote": 2,
+    "remotePct": 29,
+    "withSalary": 4,
+    "salaryMedian": 1700,
+    "salaryP25": 1400,
+    "salaryP75": 2000,
+    "learnSkills": [
+      "Windows",
+      "Linux",
+      "1С",
+      "Jira",
+      "Английский A2",
+      "Android"
+    ],
+    "reasons": [
+      "7 entry-level вакансий за 14 дн.",
+      "7 строго «без опыта»",
+      "удалёнка в 29%",
+      "медиана 1 700 BYN (n=4)",
+      "типичный срок входа: 3–6 месяцев"
+    ],
+    "vacancies": [
+      {
+        "name": "Специалист технической поддержки",
+        "company": "Горбунов Валерий Геннадьевич",
+        "area": "Минск",
+        "salary": "600–600 USD",
+        "formats": "удалённо",
+        "url": "https://rabota.by/vacancy/139997153",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Оператор технической поддержки (со знанием английского языка)",
+        "company": "Vivo Group International LLC",
+        "area": "Минск",
+        "salary": "от 600 USD",
+        "formats": "удалённо",
+        "url": "https://rabota.by/vacancy/139976029",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Специалист технической поддержки/Technical Support Engineer L2",
+        "company": "Туссон",
+        "area": "Минск",
+        "salary": "от 2 500 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/139911489",
+        "experience": "без опыта"
+      }
+    ]
+  },
+  "second": {
     "track": "QA / Тестирование",
     "score": 67.7,
     "roles": "Manual QA Engineer / Тестировщик",
@@ -63,67 +124,6 @@
         "salary": "от 2 500 BYN",
         "formats": "офис",
         "url": "https://rabota.by/vacancy/139911525",
-        "experience": "без опыта"
-      }
-    ]
-  },
-  "second": {
-    "track": "Поддержка / Helpdesk",
-    "score": 63,
-    "roles": "Специалист технической поддержки / Helpdesk",
-    "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
-    "speedLabel": "3–6 месяцев",
-    "category": "support",
-    "entry": 6,
-    "strict": 6,
-    "total": 22,
-    "remote": 1,
-    "remotePct": 17,
-    "withSalary": 4,
-    "salaryMedian": 1700,
-    "salaryP25": 1400,
-    "salaryP75": 2000,
-    "learnSkills": [
-      "Windows",
-      "Linux",
-      "1С",
-      "Jira",
-      "Английский A2",
-      "Android"
-    ],
-    "reasons": [
-      "6 entry-level вакансий за 14 дн.",
-      "6 строго «без опыта»",
-      "удалёнка в 17%",
-      "медиана 1 700 BYN (n=4)",
-      "типичный срок входа: 3–6 месяцев"
-    ],
-    "vacancies": [
-      {
-        "name": "Оператор технической поддержки (со знанием английского языка)",
-        "company": "Vivo Group International LLC",
-        "area": "Минск",
-        "salary": "от 600 USD",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/139976029",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Специалист технической поддержки/Technical Support Engineer L2",
-        "company": "Туссон",
-        "area": "Минск",
-        "salary": "от 2 500 BYN",
-        "formats": "офис",
-        "url": "https://rabota.by/vacancy/139911489",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Специалист технической поддержки",
-        "company": "Навитеч",
-        "area": "Минск",
-        "salary": "1 500–2 500 BYN",
-        "formats": "офис",
-        "url": "https://rabota.by/vacancy/139838522",
         "experience": "без опыта"
       }
     ]
@@ -191,6 +191,67 @@
   },
   "ranked": [
     {
+      "track": "Поддержка / Helpdesk",
+      "score": 68.5,
+      "roles": "Специалист технической поддержки / Helpdesk",
+      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
+      "speedLabel": "3–6 месяцев",
+      "category": "support",
+      "entry": 7,
+      "strict": 7,
+      "total": 23,
+      "remote": 2,
+      "remotePct": 29,
+      "withSalary": 4,
+      "salaryMedian": 1700,
+      "salaryP25": 1400,
+      "salaryP75": 2000,
+      "learnSkills": [
+        "Windows",
+        "Linux",
+        "1С",
+        "Jira",
+        "Английский A2",
+        "Android"
+      ],
+      "reasons": [
+        "7 entry-level вакансий за 14 дн.",
+        "7 строго «без опыта»",
+        "удалёнка в 29%",
+        "медиана 1 700 BYN (n=4)",
+        "типичный срок входа: 3–6 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Специалист технической поддержки",
+          "company": "Горбунов Валерий Геннадьевич",
+          "area": "Минск",
+          "salary": "600–600 USD",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/139997153",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Оператор технической поддержки (со знанием английского языка)",
+          "company": "Vivo Group International LLC",
+          "area": "Минск",
+          "salary": "от 600 USD",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/139976029",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Специалист технической поддержки/Technical Support Engineer L2",
+          "company": "Туссон",
+          "area": "Минск",
+          "salary": "от 2 500 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/139911489",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
       "track": "QA / Тестирование",
       "score": 67.7,
       "roles": "Manual QA Engineer / Тестировщик",
@@ -247,67 +308,6 @@
           "salary": "от 2 500 BYN",
           "formats": "офис",
           "url": "https://rabota.by/vacancy/139911525",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
-      "track": "Поддержка / Helpdesk",
-      "score": 63,
-      "roles": "Специалист технической поддержки / Helpdesk",
-      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
-      "speedLabel": "3–6 месяцев",
-      "category": "support",
-      "entry": 6,
-      "strict": 6,
-      "total": 22,
-      "remote": 1,
-      "remotePct": 17,
-      "withSalary": 4,
-      "salaryMedian": 1700,
-      "salaryP25": 1400,
-      "salaryP75": 2000,
-      "learnSkills": [
-        "Windows",
-        "Linux",
-        "1С",
-        "Jira",
-        "Английский A2",
-        "Android"
-      ],
-      "reasons": [
-        "6 entry-level вакансий за 14 дн.",
-        "6 строго «без опыта»",
-        "удалёнка в 17%",
-        "медиана 1 700 BYN (n=4)",
-        "типичный срок входа: 3–6 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Оператор технической поддержки (со знанием английского языка)",
-          "company": "Vivo Group International LLC",
-          "area": "Минск",
-          "salary": "от 600 USD",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/139976029",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Специалист технической поддержки/Technical Support Engineer L2",
-          "company": "Туссон",
-          "area": "Минск",
-          "salary": "от 2 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/139911489",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Специалист технической поддержки",
-          "company": "Навитеч",
-          "area": "Минск",
-          "salary": "1 500–2 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/139838522",
           "experience": "без опыта"
         }
       ]
@@ -784,9 +784,9 @@
     }
   ],
   "plan": [
-    "Неделя 1 — база: QA, тест-кейсы, чек-листы. 1–2 небольших практических кейса.",
-    "Неделя 2 — практика: Jira, SQL. Собрать мини-портфолио.",
-    "Неделя 3 — упаковка: резюме под «Manual QA Engineer / Тестировщик», 10 целевых откликов, разбор фидбека.",
+    "Неделя 1 — база: Windows, Linux, 1С. 1–2 небольших практических кейса.",
+    "Неделя 2 — практика: Jira, Английский A2. Собрать мини-портфолио.",
+    "Неделя 3 — упаковка: резюме под «Специалист технической поддержки / Helpdesk», 10 целевых откликов, разбор фидбека.",
     "Неделя 4 — выход на рынок: ещё 20 откликов, 2–3 собеседования, корректировка резюме по отказам."
   ],
   "notes": [
