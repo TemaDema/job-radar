@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T05:31:15.482Z",
+ "updatedAt": "2026-12-01T05:31:22.053Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -12565,7 +12565,7 @@
     "Техническая поддержка",
     "Точность и внимательность к деталям"
    ],
-   "detailsFetchedAt": "2026-12-01T05:31:13.456Z"
+   "detailsFetchedAt": "2026-12-01T05:31:20.029Z"
   },
   "tg:team_inno_jobs:382": {
    "id": "tg:team_inno_jobs:382",
@@ -14420,6 +14420,40 @@
    ],
    "english": null,
    "descSnippet": "JS Full-stack developer",
+   "keySkills": []
+  },
+  "li:4494823128": {
+   "id": "li:4494823128",
+   "source": "linkedin",
+   "name": "Программист 1С 8.3, WMS",
+   "company": "РУП \"БЕЛТАМОЖСЕРВИС\"",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-01",
+   "url": "https://by.linkedin.com/jobs/view/%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%81%D1%82-1%D1%81-8-3-wms-at-%D1%80%D1%83%D0%BF-%D0%B1%D0%B5%D0%BB%D1%82%D0%B0%D0%BC%D0%BE%D0%B6%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81-4494823128",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С 8.3, WMS",
    "keySkills": []
   }
  }

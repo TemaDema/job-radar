@@ -1,18 +1,19 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:31:15.487Z",
+  "generatedAt": "2026-12-01T05:31:22.058Z",
   "sources": [
     "rabota.by",
     "telegram",
     "linkedin"
   ],
-  "newTotal": 2,
+  "newTotal": 3,
   "newEntry": 1,
   "searchErrors": 0,
   "remoteEntry": 1,
   "withSalary": 1,
   "bySource": {
-    "rabota.by": 2
+    "rabota.by": 2,
+    "linkedin": 1
   },
   "byTrack": {
     "Поддержка / Helpdesk": {
