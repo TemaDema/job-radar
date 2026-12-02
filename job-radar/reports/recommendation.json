@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T05:31:22.064Z",
+  "generatedAt": "2026-12-02T00:19:10.927Z",
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-01",
+    "start": "2026-11-19",
+    "end": "2026-12-02",
     "days": 14
   },
-  "sample": 358,
+  "sample": 381,
   "top": {
     "track": "Поддержка / Helpdesk",
     "score": 68.5,
@@ -15,7 +15,7 @@
     "category": "support",
     "entry": 7,
     "strict": 7,
-    "total": 23,
+    "total": 24,
     "remote": 2,
     "remotePct": 29,
     "withSalary": 4,
@@ -60,7 +60,7 @@
         "name": "Специалист технической поддержки/Technical Support Engineer L2",
         "company": "Туссон",
         "area": "Минск",
-        "salary": "от 2 500 BYN",
+        "salary": "от 3 000 BYN",
         "formats": "офис",
         "url": "https://rabota.by/vacancy/139911489",
         "experience": "без опыта"
@@ -76,7 +76,7 @@
     "category": "qa",
     "entry": 8,
     "strict": 4,
-    "total": 34,
+    "total": 35,
     "remote": 2,
     "remotePct": 25,
     "withSalary": 2,
@@ -129,62 +129,62 @@
     ]
   },
   "third": {
-    "track": "Аналитика",
-    "score": 60.6,
-    "roles": "Бизнес-аналитик / Системный аналитик",
-    "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
+    "track": "Администрирование",
+    "score": 62,
+    "roles": "Системный администратор / Junior Sysadmin",
+    "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
     "speedLabel": "6–9 месяцев",
-    "category": "analytics",
-    "entry": 8,
-    "strict": 5,
-    "total": 48,
-    "remote": 2,
+    "category": "infra",
+    "entry": 4,
+    "strict": 3,
+    "total": 64,
+    "remote": 1,
     "remotePct": 25,
-    "withSalary": 2,
-    "salaryMedian": 1850,
-    "salaryP25": 1000,
-    "salaryP75": 2700,
+    "withSalary": 3,
+    "salaryMedian": 2150,
+    "salaryP25": 2150,
+    "salaryP75": 2350,
     "learnSkills": [
-      "SQL",
-      "Excel",
-      "BPMN/UML",
-      "Jira",
-      "Power BI",
-      "Machine Learning"
+      "Linux",
+      "Windows Server",
+      "TCP/IP",
+      "Bash",
+      "Active Directory",
+      "Git"
     ],
     "reasons": [
-      "8 entry-level вакансий за 14 дн.",
-      "5 строго «без опыта»",
+      "4 entry-level вакансий за 14 дн.",
+      "3 строго «без опыта»",
       "удалёнка в 25%",
-      "медиана 1 850 BYN (n=2)",
+      "медиана 2 150 BYN (n=3)",
       "типичный срок входа: 6–9 месяцев"
     ],
     "vacancies": [
       {
-        "name": "Junior Project Manager",
-        "company": "Syberry CIS",
+        "name": "Системный администратор",
+        "company": "Доктор Сервер",
         "area": "Минск",
-        "salary": "з/п не указана",
-        "formats": "удалённо / гибрид",
-        "url": "https://rabota.by/vacancy/139673912",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/139208770",
         "experience": "без опыта"
       },
       {
-        "name": "Business Analyst (Odoo ERP)",
-        "company": "СМД-БАЙ ГРУПП",
-        "area": "Минск",
-        "salary": "з/п не указана",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/139860675",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Стажёр Project Manager в кибербезопасности (Программа развития менеджмента)",
-        "company": "Брайт Эйдженси",
-        "area": "Минск",
-        "salary": "от 1 000 BYN",
+        "name": "Системный администратор",
+        "company": "ГУ РНПЦ травматологии и ортопедии",
+        "area": "Сеница",
+        "salary": "2 200–2 500 BYN",
         "formats": "офис",
-        "url": "https://rabota.by/vacancy/139404886",
+        "url": "https://rabota.by/vacancy/139867062",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Младший системный администратор",
+        "company": "СтаркГеймз",
+        "area": "Минск",
+        "salary": "до 1 500 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/137714449",
         "experience": "без опыта"
       }
     ]
@@ -199,7 +199,7 @@
       "category": "support",
       "entry": 7,
       "strict": 7,
-      "total": 23,
+      "total": 24,
       "remote": 2,
       "remotePct": 29,
       "withSalary": 4,
@@ -244,7 +244,7 @@
           "name": "Специалист технической поддержки/Technical Support Engineer L2",
           "company": "Туссон",
           "area": "Минск",
-          "salary": "от 2 500 BYN",
+          "salary": "от 3 000 BYN",
           "formats": "офис",
           "url": "https://rabota.by/vacancy/139911489",
           "experience": "без опыта"
@@ -260,7 +260,7 @@
       "category": "qa",
       "entry": 8,
       "strict": 4,
-      "total": 34,
+      "total": 35,
       "remote": 2,
       "remotePct": 25,
       "withSalary": 2,
@@ -313,6 +313,67 @@
       ]
     },
     {
+      "track": "Администрирование",
+      "score": 62,
+      "roles": "Системный администратор / Junior Sysadmin",
+      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
+      "speedLabel": "6–9 месяцев",
+      "category": "infra",
+      "entry": 4,
+      "strict": 3,
+      "total": 64,
+      "remote": 1,
+      "remotePct": 25,
+      "withSalary": 3,
+      "salaryMedian": 2150,
+      "salaryP25": 2150,
+      "salaryP75": 2350,
+      "learnSkills": [
+        "Linux",
+        "Windows Server",
+        "TCP/IP",
+        "Bash",
+        "Active Directory",
+        "Git"
+      ],
+      "reasons": [
+        "4 entry-level вакансий за 14 дн.",
+        "3 строго «без опыта»",
+        "удалёнка в 25%",
+        "медиана 2 150 BYN (n=3)",
+        "типичный срок входа: 6–9 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Системный администратор",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/139208770",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Системный администратор",
+          "company": "ГУ РНПЦ травматологии и ортопедии",
+          "area": "Сеница",
+          "salary": "2 200–2 500 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/139867062",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Младший системный администратор",
+          "company": "СтаркГеймз",
+          "area": "Минск",
+          "salary": "до 1 500 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/137714449",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
       "track": "Аналитика",
       "score": 60.6,
       "roles": "Бизнес-аналитик / Системный аналитик",
@@ -321,7 +382,7 @@
       "category": "analytics",
       "entry": 8,
       "strict": 5,
-      "total": 48,
+      "total": 52,
       "remote": 2,
       "remotePct": 25,
       "withSalary": 2,
@@ -374,78 +435,17 @@
       ]
     },
     {
-      "track": "Администрирование",
-      "score": 58.3,
-      "roles": "Системный администратор / Junior Sysadmin",
-      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
-      "speedLabel": "6–9 месяцев",
-      "category": "infra",
-      "entry": 3,
-      "strict": 3,
-      "total": 58,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 3,
-      "salaryMedian": 2150,
-      "salaryP25": 2150,
-      "salaryP75": 2350,
-      "learnSkills": [
-        "Linux",
-        "Windows Server",
-        "TCP/IP",
-        "Bash",
-        "Active Directory",
-        "Git"
-      ],
-      "reasons": [
-        "3 entry-level вакансий за 14 дн.",
-        "3 строго «без опыта»",
-        "удалёнка в 0%",
-        "медиана 2 150 BYN (n=3)",
-        "типичный срок входа: 6–9 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Системный администратор",
-          "company": "Доктор Сервер",
-          "area": "Минск",
-          "salary": "от 2 150 BYN",
-          "formats": "разъездная",
-          "url": "https://rabota.by/vacancy/139208770",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Системный администратор",
-          "company": "ГУ РНПЦ травматологии и ортопедии",
-          "area": "Сеница",
-          "salary": "2 200–2 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/139867062",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Младший системный администратор",
-          "company": "СтаркГеймз",
-          "area": "Минск",
-          "salary": "до 1 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/137714449",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
       "track": "Frontend / JS",
-      "score": 56,
+      "score": 60.4,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
       "category": "dev",
-      "entry": 6,
+      "entry": 8,
       "strict": 3,
-      "total": 19,
+      "total": 22,
       "remote": 2,
-      "remotePct": 33,
+      "remotePct": 25,
       "withSalary": 0,
       "salaryMedian": null,
       "salaryP25": null,
@@ -459,9 +459,9 @@
         "Python"
       ],
       "reasons": [
-        "6 entry-level вакансий за 14 дн.",
+        "8 entry-level вакансий за 14 дн.",
         "3 строго «без опыта»",
-        "удалёнка в 33%",
+        "удалёнка в 25%",
         "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
@@ -503,7 +503,7 @@
       "category": "infra",
       "entry": 2,
       "strict": 1,
-      "total": 25,
+      "total": 27,
       "remote": 2,
       "remotePct": 100,
       "withSalary": 0,
@@ -605,7 +605,7 @@
       "category": "dev",
       "entry": 2,
       "strict": 1,
-      "total": 12,
+      "total": 13,
       "remote": 1,
       "remotePct": 50,
       "withSalary": 0,
@@ -656,7 +656,7 @@
       "category": "data",
       "entry": 1,
       "strict": 1,
-      "total": 8,
+      "total": 9,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
@@ -749,7 +749,7 @@
       "category": "dev",
       "entry": 1,
       "strict": 0,
-      "total": 7,
+      "total": 8,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
