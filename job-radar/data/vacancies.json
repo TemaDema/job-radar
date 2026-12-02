@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T05:47:34.825Z",
+ "updatedAt": "2026-12-02T05:47:37.141Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -2775,7 +2775,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14652,7 +14652,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15186,7 +15186,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-02",
    "entry": false,
    "entryReason": null,
    "skills": [

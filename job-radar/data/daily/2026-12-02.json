@@ -1,6 +1,10 @@
 {
   "date": "2026-12-02",
+<<<<<<< HEAD
   "generatedAt": "2026-12-02T05:47:34.828Z",
+=======
+  "generatedAt": "2026-12-02T00:19:10.915Z",
+>>>>>>> origin/main
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,7 +12,11 @@
   ],
   "newTotal": 23,
   "newEntry": 4,
+<<<<<<< HEAD
   "searchErrors": 3,
+=======
+  "searchErrors": 0,
+>>>>>>> origin/main
   "remoteEntry": 1,
   "withSalary": 0,
   "bySource": {
