@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T05:47:37.208Z",
+  "generatedAt": "2026-12-02T05:47:43.581Z",
   "window": {
     "start": "2026-11-19",
     "end": "2026-12-02",
     "days": 14
   },
-  "sample": 381,
+  "sample": 382,
   "top": {
     "track": "Поддержка / Helpdesk",
     "score": 68.5,
@@ -443,7 +443,7 @@
       "category": "dev",
       "entry": 8,
       "strict": 3,
-      "total": 22,
+      "total": 23,
       "remote": 2,
       "remotePct": 25,
       "withSalary": 0,

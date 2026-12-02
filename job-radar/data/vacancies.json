@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-02T05:47:37.141Z",
+ "updatedAt": "2026-12-02T05:47:43.569Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -2775,7 +2775,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-01",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14592,7 +14592,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15377,6 +15377,38 @@
    ],
    "english": null,
    "descSnippet": "Middle / Senior QA Automation Engineer (C#) в Innovative People — группа компаний, предоставляющая комплексные услуги в сфере информационных технологий. Ищет Надежда Маслова, её пост на LinkedIn .",
+   "keySkills": []
+  },
+  "li:4478402607": {
+   "id": "li:4478402607",
+   "source": "linkedin",
+   "name": "Staff Software Engineer, Frontend",
+   "company": "Block Labs",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-26",
+   "url": "https://by.linkedin.com/jobs/view/staff-software-engineer-frontend-at-block-labs-4478402607",
+   "tracks": [
+    "Frontend / JS"
+   ],
+   "queries": [
+    "frontend"
+   ],
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Staff Software Engineer, Frontend",
    "keySkills": []
   }
  }

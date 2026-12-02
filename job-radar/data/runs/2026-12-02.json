@@ -2,21 +2,15 @@
   "date": "2026-12-02",
   "runs": [
     {
-<<<<<<< HEAD
       "env": "local",
-      "at": "2026-12-02T05:47:34.830Z",
-=======
-      "env": "ci",
-      "at": "2026-12-02T00:19:10.916Z",
->>>>>>> origin/main
+      "at": "2026-12-02T05:47:43.574Z",
       "sourcesOk": [
         "rabota.by",
-        "telegram"
-      ],
-      "sourcesFailed": [
+        "telegram",
         "linkedin"
       ],
-      "newTotal": 23,
+      "sourcesFailed": [],
+      "newTotal": 24,
       "newEntry": 4,
       "captcha": false
     }
