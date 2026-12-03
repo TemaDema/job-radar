@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:35:17.631Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin"
+  ],
+  "newTotal": 24,
+  "newEntry": 4,
+  "searchErrors": 0,
+  "remoteEntry": 2,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 23,
+    "telegram": 1
+  },
+  "byTrack": {
+    "Разработка (общее)": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 3000,
+      "withSalary": 1
+    },
+    "Backend / Python": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Git": 2,
+    "Machine Learning": 2,
+    "HTTP": 2,
+    "SQL": 2,
+    "Flutter": 1,
+    "GitLab CI": 1,
+    "CSS": 1,
+    "DevTools": 1,
+    "HTML": 1,
+    "Manual QA": 1,
+    "QA": 1,
+    "API": 1,
+    "Django": 1,
+    "FastAPI": 1,
+    "Flask": 1
+  },
+  "topCompanies": {
+    "Team.Inno / Фабрика инноваций и решений": 2,
+    "Управляющая компания Легарис": 1,
+    "Воронов Егор Олегович": 1
+  }
+}
