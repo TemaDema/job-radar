@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:20:17.876Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin"
+  ],
+  "newTotal": 23,
+  "newEntry": 5,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 3,
+  "bySource": {
+    "rabota.by": 22,
+    "telegram": 1
+  },
+  "byTrack": {
+    "Аналитика": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Администрирование": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 2375,
+      "withSalary": 2
+    },
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1700,
+      "withSalary": 1
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Excel": 2,
+    "API": 1,
+    "Agile": 1,
+    "HTTP": 1,
+    "Kanban": 1,
+    "REST": 1,
+    "SOAP": 1,
+    "SQL": 1,
+    "Scrum": 1,
+    "UML": 1,
+    "1С": 1,
+    "Jira": 1
+  },
+  "topCompanies": {
+    "Aston": 1,
+    "Давидович Евгений Николаевич": 1,
+    "Дарида, Частное предприятие": 1,
+    "Доктор Сервер": 1,
+    "ВебиКо": 1
+  }
+}
