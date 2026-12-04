@@ -1,6 +1,6 @@
 {
   "lastRunAt": "2026-12-04T13:50:59.031Z",
-  "lastSuccessAt": "2026-12-04T13:52:19.073Z",
+  "lastSuccessAt": "2026-12-04T13:52:23.036Z",
   "today": "2026-12-04",
   "env": "local",
   "sources": [
@@ -245,6 +245,17 @@
     },
     {
       "at": "2026-12-04T13:52:19.073Z",
+      "today": "2026-12-04",
+      "newTotal": 41,
+      "newEntry": 11,
+      "sources": [
+        "rabota.by",
+        "telegram",
+        "linkedin"
+      ]
+    },
+    {
+      "at": "2026-12-04T13:52:23.036Z",
       "today": "2026-12-04",
       "newTotal": 41,
       "newEntry": 11,
