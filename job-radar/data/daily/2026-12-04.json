@@ -1,21 +1,39 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T06:20:17.876Z",
+  "generatedAt": "2026-12-04T13:52:19.049Z",
   "sources": [
     "rabota.by",
     "telegram",
     "linkedin"
   ],
-  "newTotal": 23,
-  "newEntry": 5,
+  "newTotal": 41,
+  "newEntry": 11,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 3,
+  "remoteEntry": 1,
+  "withSalary": 4,
   "bySource": {
-    "rabota.by": 22,
+    "rabota.by": 40,
     "telegram": 1
   },
   "byTrack": {
+    "Junior": {
+      "count": 2,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Frontend / JS": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Разработка (общее)": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
     "Аналитика": {
       "count": 1,
       "strict": 1,
@@ -34,32 +52,45 @@
       "salaryMedian": 1700,
       "withSalary": 1
     },
-    "Junior": {
+    "Стажировки": {
       "count": 1,
       "strict": 1,
       "salaryMedian": null,
       "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 1550,
+      "withSalary": 1
     }
   },
   "topSkills": {
-    "Excel": 2,
-    "API": 1,
-    "Agile": 1,
-    "HTTP": 1,
-    "Kanban": 1,
-    "REST": 1,
-    "SOAP": 1,
-    "SQL": 1,
-    "Scrum": 1,
-    "UML": 1,
-    "1С": 1,
-    "Jira": 1
+    "JavaScript": 5,
+    "SQL": 4,
+    "Docker": 3,
+    "Machine Learning": 3,
+    "Python": 3,
+    "CI/CD": 2,
+    "MySQL": 2,
+    "Node.js": 2,
+    "PostgreSQL": 2,
+    "Angular": 2,
+    "React": 2,
+    "TypeScript": 2,
+    "Vue": 2,
+    "MongoDB": 2,
+    "REST": 2
   },
   "topCompanies": {
+    "Team.Inno / Фабрика инноваций и решений": 3,
     "Aston": 1,
     "Давидович Евгений Николаевич": 1,
     "Дарида, Частное предприятие": 1,
     "Доктор Сервер": 1,
-    "ВебиКо": 1
+    "ВебиКо": 1,
+    "БелХард": 1,
+    "Финмаркет Софт": 1,
+    "Andersen": 1
   }
 }

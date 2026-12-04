@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-04T06:20:17.887Z",
+  "generatedAt": "2026-12-04T13:52:19.068Z",
   "window": {
     "start": "2026-11-21",
     "end": "2026-12-04",
     "days": 14
   },
-  "sample": 429,
+  "sample": 447,
   "top": {
     "track": "QA / Тестирование",
-    "score": 73.3,
+    "score": 72.2,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
     "category": "qa",
-    "entry": 9,
-    "strict": 5,
-    "total": 41,
-    "remote": 3,
-    "remotePct": 33,
-    "withSalary": 3,
-    "salaryMedian": 2500,
-    "salaryP25": 2500,
-    "salaryP75": 3000,
+    "entry": 11,
+    "strict": 7,
+    "total": 44,
+    "remote": 4,
+    "remotePct": 36,
+    "withSalary": 4,
+    "salaryMedian": 2025,
+    "salaryP25": 1550,
+    "salaryP75": 2500,
     "learnSkills": [
       "QA",
       "тест-кейсы",
@@ -31,13 +31,22 @@
       "Postman"
     ],
     "reasons": [
-      "9 entry-level вакансий за 14 дн.",
-      "5 строго «без опыта»",
-      "удалёнка в 33%",
-      "медиана 2 500 BYN (n=3)",
+      "11 entry-level вакансий за 14 дн.",
+      "7 строго «без опыта»",
+      "удалёнка в 36%",
+      "медиана 2 025 BYN (n=4)",
       "типичный срок входа: 3–6 месяцев"
     ],
     "vacancies": [
+      {
+        "name": "QA Automation Trainee",
+        "company": "Andersen",
+        "area": "Минск",
+        "salary": "1 550–1 550 BYN",
+        "formats": "офис / удалённо",
+        "url": "https://rabota.by/vacancy/140151604",
+        "experience": "без опыта"
+      },
       {
         "name": "Тестировщик ПО (Junior QA)",
         "company": "Управляющая компания Легарис",
@@ -55,89 +64,19 @@
         "formats": "удалённо / гибрид",
         "url": "https://rabota.by/vacancy/139988927",
         "experience": "без опыта"
-      },
-      {
-        "name": "Full Stack Test Engineer Trainee",
-        "company": "Andersen",
-        "area": "Минск",
-        "salary": "до 1 550 BYN",
-        "formats": "офис / удалённо",
-        "url": "https://rabota.by/vacancy/133665374",
-        "experience": "без опыта"
       }
     ]
   },
   "second": {
-    "track": "Поддержка / Helpdesk",
-    "score": 65.8,
-    "roles": "Специалист технической поддержки / Helpdesk",
-    "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
-    "speedLabel": "3–6 месяцев",
-    "category": "support",
-    "entry": 8,
-    "strict": 8,
-    "total": 25,
-    "remote": 2,
-    "remotePct": 25,
-    "withSalary": 5,
-    "salaryMedian": 1700,
-    "salaryP25": 1400,
-    "salaryP75": 2000,
-    "learnSkills": [
-      "Windows",
-      "Linux",
-      "1С",
-      "Jira",
-      "Английский A2",
-      "Excel"
-    ],
-    "reasons": [
-      "8 entry-level вакансий за 14 дн.",
-      "8 строго «без опыта»",
-      "удалёнка в 25%",
-      "медиана 1 700 BYN (n=5)",
-      "типичный срок входа: 3–6 месяцев"
-    ],
-    "vacancies": [
-      {
-        "name": "Специалист технической поддержки",
-        "company": "Горбунов Валерий Геннадьевич",
-        "area": "Минск",
-        "salary": "600–600 USD",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/139997153",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Оператор технической поддержки (со знанием английского языка)",
-        "company": "Vivo Group International LLC",
-        "area": "Минск",
-        "salary": "от 600 USD",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/139976029",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Специалист по технической поддержке",
-        "company": "Дарида, Частное предприятие",
-        "area": "Минск",
-        "salary": "от 1 700 BYN",
-        "formats": "гибрид",
-        "url": "https://rabota.by/vacancy/140122899",
-        "experience": "без опыта"
-      }
-    ]
-  },
-  "third": {
     "track": "Администрирование",
-    "score": 61.4,
+    "score": 65,
     "roles": "Системный администратор / Junior Sysadmin",
     "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
     "speedLabel": "6–9 месяцев",
     "category": "infra",
     "entry": 6,
     "strict": 5,
-    "total": 74,
+    "total": 75,
     "remote": 1,
     "remotePct": 17,
     "withSalary": 5,
@@ -189,23 +128,84 @@
       }
     ]
   },
+  "third": {
+    "track": "Поддержка / Helpdesk",
+    "score": 61.8,
+    "roles": "Специалист технической поддержки / Helpdesk",
+    "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
+    "speedLabel": "3–6 месяцев",
+    "category": "support",
+    "entry": 8,
+    "strict": 8,
+    "total": 26,
+    "remote": 2,
+    "remotePct": 25,
+    "withSalary": 5,
+    "salaryMedian": 1700,
+    "salaryP25": 1400,
+    "salaryP75": 2000,
+    "learnSkills": [
+      "Windows",
+      "Linux",
+      "1С",
+      "Jira",
+      "Английский A2",
+      "Excel"
+    ],
+    "reasons": [
+      "8 entry-level вакансий за 14 дн.",
+      "8 строго «без опыта»",
+      "удалёнка в 25%",
+      "медиана 1 700 BYN (n=5)",
+      "типичный срок входа: 3–6 месяцев"
+    ],
+    "vacancies": [
+      {
+        "name": "Специалист технической поддержки",
+        "company": "Горбунов Валерий Геннадьевич",
+        "area": "Минск",
+        "salary": "600–600 USD",
+        "formats": "удалённо",
+        "url": "https://rabota.by/vacancy/139997153",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Оператор технической поддержки (со знанием английского языка)",
+        "company": "Vivo Group International LLC",
+        "area": "Минск",
+        "salary": "от 600 USD",
+        "formats": "удалённо",
+        "url": "https://rabota.by/vacancy/139976029",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Специалист по технической поддержке",
+        "company": "Дарида, Частное предприятие",
+        "area": "Минск",
+        "salary": "от 1 700 BYN",
+        "formats": "гибрид",
+        "url": "https://rabota.by/vacancy/140122899",
+        "experience": "без опыта"
+      }
+    ]
+  },
   "ranked": [
     {
       "track": "QA / Тестирование",
-      "score": 73.3,
+      "score": 72.2,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
       "category": "qa",
-      "entry": 9,
-      "strict": 5,
-      "total": 41,
-      "remote": 3,
-      "remotePct": 33,
-      "withSalary": 3,
-      "salaryMedian": 2500,
-      "salaryP25": 2500,
-      "salaryP75": 3000,
+      "entry": 11,
+      "strict": 7,
+      "total": 44,
+      "remote": 4,
+      "remotePct": 36,
+      "withSalary": 4,
+      "salaryMedian": 2025,
+      "salaryP25": 1550,
+      "salaryP75": 2500,
       "learnSkills": [
         "QA",
         "тест-кейсы",
@@ -215,13 +215,22 @@
         "Postman"
       ],
       "reasons": [
-        "9 entry-level вакансий за 14 дн.",
-        "5 строго «без опыта»",
-        "удалёнка в 33%",
-        "медиана 2 500 BYN (n=3)",
+        "11 entry-level вакансий за 14 дн.",
+        "7 строго «без опыта»",
+        "удалёнка в 36%",
+        "медиана 2 025 BYN (n=4)",
         "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
+        {
+          "name": "QA Automation Trainee",
+          "company": "Andersen",
+          "area": "Минск",
+          "salary": "1 550–1 550 BYN",
+          "formats": "офис / удалённо",
+          "url": "https://rabota.by/vacancy/140151604",
+          "experience": "без опыта"
+        },
         {
           "name": "Тестировщик ПО (Junior QA)",
           "company": "Управляющая компания Легарис",
@@ -239,89 +248,19 @@
           "formats": "удалённо / гибрид",
           "url": "https://rabota.by/vacancy/139988927",
           "experience": "без опыта"
-        },
-        {
-          "name": "Full Stack Test Engineer Trainee",
-          "company": "Andersen",
-          "area": "Минск",
-          "salary": "до 1 550 BYN",
-          "formats": "офис / удалённо",
-          "url": "https://rabota.by/vacancy/133665374",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
-      "track": "Поддержка / Helpdesk",
-      "score": 65.8,
-      "roles": "Специалист технической поддержки / Helpdesk",
-      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
-      "speedLabel": "3–6 месяцев",
-      "category": "support",
-      "entry": 8,
-      "strict": 8,
-      "total": 25,
-      "remote": 2,
-      "remotePct": 25,
-      "withSalary": 5,
-      "salaryMedian": 1700,
-      "salaryP25": 1400,
-      "salaryP75": 2000,
-      "learnSkills": [
-        "Windows",
-        "Linux",
-        "1С",
-        "Jira",
-        "Английский A2",
-        "Excel"
-      ],
-      "reasons": [
-        "8 entry-level вакансий за 14 дн.",
-        "8 строго «без опыта»",
-        "удалёнка в 25%",
-        "медиана 1 700 BYN (n=5)",
-        "типичный срок входа: 3–6 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Специалист технической поддержки",
-          "company": "Горбунов Валерий Геннадьевич",
-          "area": "Минск",
-          "salary": "600–600 USD",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/139997153",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Оператор технической поддержки (со знанием английского языка)",
-          "company": "Vivo Group International LLC",
-          "area": "Минск",
-          "salary": "от 600 USD",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/139976029",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Специалист по технической поддержке",
-          "company": "Дарида, Частное предприятие",
-          "area": "Минск",
-          "salary": "от 1 700 BYN",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140122899",
-          "experience": "без опыта"
         }
       ]
     },
     {
       "track": "Администрирование",
-      "score": 61.4,
+      "score": 65,
       "roles": "Системный администратор / Junior Sysadmin",
       "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
       "speedLabel": "6–9 месяцев",
       "category": "infra",
       "entry": 6,
       "strict": 5,
-      "total": 74,
+      "total": 75,
       "remote": 1,
       "remotePct": 17,
       "withSalary": 5,
@@ -374,8 +313,129 @@
       ]
     },
     {
+      "track": "Поддержка / Helpdesk",
+      "score": 61.8,
+      "roles": "Специалист технической поддержки / Helpdesk",
+      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
+      "speedLabel": "3–6 месяцев",
+      "category": "support",
+      "entry": 8,
+      "strict": 8,
+      "total": 26,
+      "remote": 2,
+      "remotePct": 25,
+      "withSalary": 5,
+      "salaryMedian": 1700,
+      "salaryP25": 1400,
+      "salaryP75": 2000,
+      "learnSkills": [
+        "Windows",
+        "Linux",
+        "1С",
+        "Jira",
+        "Английский A2",
+        "Excel"
+      ],
+      "reasons": [
+        "8 entry-level вакансий за 14 дн.",
+        "8 строго «без опыта»",
+        "удалёнка в 25%",
+        "медиана 1 700 BYN (n=5)",
+        "типичный срок входа: 3–6 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Специалист технической поддержки",
+          "company": "Горбунов Валерий Геннадьевич",
+          "area": "Минск",
+          "salary": "600–600 USD",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/139997153",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Оператор технической поддержки (со знанием английского языка)",
+          "company": "Vivo Group International LLC",
+          "area": "Минск",
+          "salary": "от 600 USD",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/139976029",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Специалист по технической поддержке",
+          "company": "Дарида, Частное предприятие",
+          "area": "Минск",
+          "salary": "от 1 700 BYN",
+          "formats": "гибрид",
+          "url": "https://rabota.by/vacancy/140122899",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
+      "track": "Frontend / JS",
+      "score": 61,
+      "roles": "Junior Frontend Developer / Верстальщик",
+      "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
+      "speedLabel": "6–9 месяцев",
+      "category": "dev",
+      "entry": 12,
+      "strict": 6,
+      "total": 30,
+      "remote": 2,
+      "remotePct": 17,
+      "withSalary": 0,
+      "salaryMedian": null,
+      "salaryP25": null,
+      "salaryP75": null,
+      "learnSkills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git",
+        "Node.js"
+      ],
+      "reasons": [
+        "12 entry-level вакансий за 14 дн.",
+        "6 строго «без опыта»",
+        "удалёнка в 17%",
+        "типичный срок входа: 6–9 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Intern Full-Stack QA Engineer (JavaScript, TypeScript)",
+          "company": "IDT Technologies",
+          "area": "Минск",
+          "salary": "500–500 USD",
+          "formats": "удалённо / гибрид",
+          "url": "https://rabota.by/vacancy/139988874",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Trainee Node developer",
+          "company": "Team.Inno / Фабрика инноваций и решений",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/139133021",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Trainee JS developer",
+          "company": "Team.Inno / Фабрика инноваций и решений",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/139133020",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
       "track": "Аналитика",
-      "score": 59.9,
+      "score": 56,
       "roles": "Бизнес-аналитик / Системный аналитик",
       "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
       "speedLabel": "6–9 месяцев",
@@ -435,75 +495,66 @@
       ]
     },
     {
-      "track": "Frontend / JS",
-      "score": 54.4,
-      "roles": "Junior Frontend Developer / Верстальщик",
-      "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
-      "speedLabel": "6–9 месяцев",
-      "category": "dev",
-      "entry": 8,
-      "strict": 3,
-      "total": 25,
+      "track": "DevOps / Cloud",
+      "score": 45.5,
+      "roles": "Junior DevOps / Cloud Engineer",
+      "note": "Высокие зарплаты, но сначала нужен опыт администрирования Linux и сетей.",
+      "speedLabel": "12+ месяцев",
+      "category": "infra",
+      "entry": 2,
+      "strict": 1,
+      "total": 29,
       "remote": 2,
-      "remotePct": 25,
+      "remotePct": 100,
       "withSalary": 0,
       "salaryMedian": null,
       "salaryP25": null,
       "salaryP75": null,
       "learnSkills": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React",
+        "Linux",
+        "Docker",
+        "CI/CD",
         "Git",
-        "Python"
+        "Kubernetes",
+        "Machine Learning"
       ],
       "reasons": [
-        "8 entry-level вакансий за 14 дн.",
-        "3 строго «без опыта»",
-        "удалёнка в 25%",
-        "типичный срок входа: 6–9 месяцев"
+        "2 entry-level вакансий за 14 дн.",
+        "1 строго «без опыта»",
+        "удалёнка в 100%",
+        "типичный срок входа: 12+ месяцев"
       ],
       "vacancies": [
         {
-          "name": "Intern Full-Stack QA Engineer (JavaScript, TypeScript)",
-          "company": "IDT Technologies",
-          "area": "Минск",
-          "salary": "500–500 USD",
-          "formats": "удалённо / гибрид",
-          "url": "https://rabota.by/vacancy/139988874",
+          "name": "Trainee DevOps Engineer",
+          "company": "Team.Inno / Фабрика инноваций и решений",
+          "area": "Гомель",
+          "salary": "з/п не указана",
+          "formats": "офис / удалённо / гибрид",
+          "url": "https://rabota.by/vacancy/138657948",
           "experience": "без опыта"
         },
         {
-          "name": "Стажер Forward Deployed Engineer (FDE) / AI-разработчик",
-          "company": "Т16",
-          "area": "Минск",
+          "name": "Junior / Middle DevOps",
+          "company": "@jobforjunior",
+          "area": "Telegram",
           "salary": "з/п не указана",
-          "formats": "офис / гибрид",
-          "url": "https://rabota.by/vacancy/139854293",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Дизайнер-верстальщик",
-          "company": "Евроторг",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/139787033",
-          "experience": "без опыта"
+          "formats": "удалённо",
+          "url": "https://t.me/jobforjunior/8642",
+          "experience": ""
         }
       ]
     },
     {
       "track": "Backend / Python",
-      "score": 47,
+      "score": 45,
       "roles": "Junior Python Developer",
       "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
       "speedLabel": "9–12 месяцев",
       "category": "dev",
       "entry": 4,
       "strict": 2,
-      "total": 11,
+      "total": 12,
       "remote": 2,
       "remotePct": 50,
       "withSalary": 0,
@@ -555,59 +606,8 @@
       ]
     },
     {
-      "track": "DevOps / Cloud",
-      "score": 46.5,
-      "roles": "Junior DevOps / Cloud Engineer",
-      "note": "Высокие зарплаты, но сначала нужен опыт администрирования Linux и сетей.",
-      "speedLabel": "12+ месяцев",
-      "category": "infra",
-      "entry": 2,
-      "strict": 1,
-      "total": 29,
-      "remote": 2,
-      "remotePct": 100,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "Linux",
-        "Docker",
-        "CI/CD",
-        "Git",
-        "Kubernetes",
-        "Machine Learning"
-      ],
-      "reasons": [
-        "2 entry-level вакансий за 14 дн.",
-        "1 строго «без опыта»",
-        "удалёнка в 100%",
-        "типичный срок входа: 12+ месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Trainee DevOps Engineer",
-          "company": "Team.Inno / Фабрика инноваций и решений",
-          "area": "Гомель",
-          "salary": "з/п не указана",
-          "formats": "офис / удалённо / гибрид",
-          "url": "https://rabota.by/vacancy/138657948",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Junior / Middle DevOps",
-          "company": "@jobforjunior",
-          "area": "Telegram",
-          "salary": "з/п не указана",
-          "formats": "удалённо",
-          "url": "https://t.me/jobforjunior/8642",
-          "experience": ""
-        }
-      ]
-    },
-    {
       "track": "UI/UX дизайн",
-      "score": 44,
+      "score": 43,
       "roles": "Junior UI/UX Designer",
       "note": "Портфолио решает всё; вакансий меньше, конкуренция высокая.",
       "speedLabel": "9–12 месяцев",
@@ -658,7 +658,7 @@
     },
     {
       "track": "Backend / Java",
-      "score": 40,
+      "score": 39,
       "roles": "Junior Java Developer",
       "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
       "speedLabel": "9–12 месяцев",
@@ -709,7 +709,7 @@
     },
     {
       "track": "Data / ML",
-      "score": 38,
+      "score": 37,
       "roles": "Data Analyst / Junior Data Scientist",
       "note": "Долгий вход: нужна математика, Python и английский B1+. Лучше как второй шаг.",
       "speedLabel": "12+ месяцев",
@@ -760,7 +760,7 @@
     },
     {
       "track": "Backend / .NET",
-      "score": 27,
+      "score": 26.5,
       "roles": "Junior .NET Developer",
       "note": "Популярно в белорусских IT-компаниях; нужны C#, SQL и ASP.NET.",
       "speedLabel": "9–12 месяцев",
