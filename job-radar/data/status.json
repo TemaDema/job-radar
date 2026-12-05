@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-05T05:30:01.469Z",
-  "lastSuccessAt": "2026-12-05T05:31:23.148Z",
+  "lastRunAt": "2026-12-05T14:40:57.177Z",
+  "lastSuccessAt": "2026-12-05T14:42:07.911Z",
   "today": "2026-12-05",
-  "env": "local",
+  "env": "ci",
   "sources": [
     "rabota.by",
     "telegram",
@@ -10,10 +10,11 @@
   ],
   "sourcesOk": [
     "rabota.by",
-    "telegram",
+    "telegram"
+  ],
+  "sourcesFailed": [
     "linkedin"
   ],
-  "sourcesFailed": [],
   "newTotal": 13,
   "newEntry": 4,
   "searchErrors": 0,
@@ -277,6 +278,17 @@
     },
     {
       "at": "2026-12-05T05:31:23.148Z",
+      "today": "2026-12-05",
+      "newTotal": 13,
+      "newEntry": 4,
+      "sources": [
+        "rabota.by",
+        "telegram",
+        "linkedin"
+      ]
+    },
+    {
+      "at": "2026-12-05T14:42:07.911Z",
       "today": "2026-12-05",
       "newTotal": 13,
       "newEntry": 4,
