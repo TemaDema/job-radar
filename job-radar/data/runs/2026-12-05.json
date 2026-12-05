@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    {
+      "env": "local",
+      "at": "2026-12-05T05:31:20.048Z",
+      "sourcesOk": [
+        "rabota.by",
+        "telegram"
+      ],
+      "sourcesFailed": [
+        "linkedin"
+      ],
+      "newTotal": 12,
+      "newEntry": 4,
+      "captcha": false
+    }
+  ]
+}

@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-04T13:52:23.035Z",
-  "lastRun": "2026-12-04T13:52:19.073Z",
+  "generatedAt": "2026-12-05T05:31:20.058Z",
+  "lastRun": "2026-12-04T13:52:23.036Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-04",
+    "start": "2026-11-29",
+    "end": "2026-12-05",
     "days": 7
   },
-  "totalInStore": 447,
-  "newAll": 142,
-  "newEntry": 26,
-  "strictNoExperience": 19,
-  "remote": 10,
-  "withSalary": 10,
+  "totalInStore": 459,
+  "newAll": 140,
+  "newEntry": 29,
+  "strictNoExperience": 22,
+  "remote": 11,
+  "withSalary": 12,
   "bySource": {
     "rabota.by": 115,
-    "linkedin": 18,
-    "telegram": 9
+    "linkedin": 15,
+    "telegram": 10
   },
   "topSkills": {
     "JavaScript": 8,
+    "QA": 7,
     "SQL": 6,
-    "QA": 6,
     "CI/CD": 5,
     "Machine Learning": 5,
     "Python": 5,

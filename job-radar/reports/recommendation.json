@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-04T13:52:23.032Z",
+  "generatedAt": "2026-12-05T05:31:20.054Z",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-04",
+    "start": "2026-11-22",
+    "end": "2026-12-05",
     "days": 14
   },
-  "sample": 447,
+  "sample": 459,
   "top": {
     "track": "QA / Тестирование",
-    "score": 72.2,
+    "score": 75.6,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
     "category": "qa",
-    "entry": 11,
-    "strict": 7,
-    "total": 44,
-    "remote": 4,
-    "remotePct": 36,
+    "entry": 12,
+    "strict": 8,
+    "total": 45,
+    "remote": 5,
+    "remotePct": 42,
     "withSalary": 4,
     "salaryMedian": 2025,
     "salaryP25": 1550,
@@ -31,9 +31,9 @@
       "Postman"
     ],
     "reasons": [
-      "11 entry-level вакансий за 14 дн.",
-      "7 строго «без опыта»",
-      "удалёнка в 36%",
+      "12 entry-level вакансий за 14 дн.",
+      "8 строго «без опыта»",
+      "удалёнка в 42%",
       "медиана 2 025 BYN (n=4)",
       "типичный срок входа: 3–6 месяцев"
     ],
@@ -68,69 +68,8 @@
     ]
   },
   "second": {
-    "track": "Администрирование",
-    "score": 65,
-    "roles": "Системный администратор / Junior Sysadmin",
-    "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
-    "speedLabel": "6–9 месяцев",
-    "category": "infra",
-    "entry": 6,
-    "strict": 5,
-    "total": 75,
-    "remote": 1,
-    "remotePct": 17,
-    "withSalary": 5,
-    "salaryMedian": 2150,
-    "salaryP25": 2150,
-    "salaryP75": 2350,
-    "learnSkills": [
-      "Linux",
-      "Windows Server",
-      "TCP/IP",
-      "Bash",
-      "Active Directory",
-      "Git"
-    ],
-    "reasons": [
-      "6 entry-level вакансий за 14 дн.",
-      "5 строго «без опыта»",
-      "удалёнка в 17%",
-      "медиана 2 150 BYN (n=5)",
-      "типичный срок входа: 6–9 месяцев"
-    ],
-    "vacancies": [
-      {
-        "name": "Системный администратор",
-        "company": "Доктор Сервер",
-        "area": "Минск",
-        "salary": "от 2 150 BYN",
-        "formats": "разъездная",
-        "url": "https://rabota.by/vacancy/140125718",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Системный администратор",
-        "company": "Доктор Сервер",
-        "area": "Минск",
-        "salary": "от 2 150 BYN",
-        "formats": "разъездная",
-        "url": "https://rabota.by/vacancy/139208770",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Администратор компьютерного сервиса",
-        "company": "Давидович Евгений Николаевич",
-        "area": "Брест",
-        "salary": "2 200–3 000 BYN",
-        "formats": "офис",
-        "url": "https://rabota.by/vacancy/140111247",
-        "experience": "без опыта"
-      }
-    ]
-  },
-  "third": {
     "track": "Поддержка / Helpdesk",
-    "score": 61.8,
+    "score": 69.3,
     "roles": "Специалист технической поддержки / Helpdesk",
     "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
     "speedLabel": "3–6 месяцев",
@@ -189,19 +128,80 @@
       }
     ]
   },
+  "third": {
+    "track": "Администрирование",
+    "score": 63.8,
+    "roles": "Системный администратор / Junior Sysadmin",
+    "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
+    "speedLabel": "6–9 месяцев",
+    "category": "infra",
+    "entry": 6,
+    "strict": 5,
+    "total": 75,
+    "remote": 1,
+    "remotePct": 17,
+    "withSalary": 5,
+    "salaryMedian": 2150,
+    "salaryP25": 2150,
+    "salaryP75": 2350,
+    "learnSkills": [
+      "Linux",
+      "Windows Server",
+      "TCP/IP",
+      "Bash",
+      "Active Directory",
+      "Git"
+    ],
+    "reasons": [
+      "6 entry-level вакансий за 14 дн.",
+      "5 строго «без опыта»",
+      "удалёнка в 17%",
+      "медиана 2 150 BYN (n=5)",
+      "типичный срок входа: 6–9 месяцев"
+    ],
+    "vacancies": [
+      {
+        "name": "Системный администратор",
+        "company": "Доктор Сервер",
+        "area": "Минск",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/140125718",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Системный администратор",
+        "company": "Доктор Сервер",
+        "area": "Минск",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/139208770",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Администратор компьютерного сервиса",
+        "company": "Давидович Евгений Николаевич",
+        "area": "Брест",
+        "salary": "2 200–3 000 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140111247",
+        "experience": "без опыта"
+      }
+    ]
+  },
   "ranked": [
     {
       "track": "QA / Тестирование",
-      "score": 72.2,
+      "score": 75.6,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
       "category": "qa",
-      "entry": 11,
-      "strict": 7,
-      "total": 44,
-      "remote": 4,
-      "remotePct": 36,
+      "entry": 12,
+      "strict": 8,
+      "total": 45,
+      "remote": 5,
+      "remotePct": 42,
       "withSalary": 4,
       "salaryMedian": 2025,
       "salaryP25": 1550,
@@ -215,9 +215,9 @@
         "Postman"
       ],
       "reasons": [
-        "11 entry-level вакансий за 14 дн.",
-        "7 строго «без опыта»",
-        "удалёнка в 36%",
+        "12 entry-level вакансий за 14 дн.",
+        "8 строго «без опыта»",
+        "удалёнка в 42%",
         "медиана 2 025 BYN (n=4)",
         "типичный срок входа: 3–6 месяцев"
       ],
@@ -252,69 +252,8 @@
       ]
     },
     {
-      "track": "Администрирование",
-      "score": 65,
-      "roles": "Системный администратор / Junior Sysadmin",
-      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
-      "speedLabel": "6–9 месяцев",
-      "category": "infra",
-      "entry": 6,
-      "strict": 5,
-      "total": 75,
-      "remote": 1,
-      "remotePct": 17,
-      "withSalary": 5,
-      "salaryMedian": 2150,
-      "salaryP25": 2150,
-      "salaryP75": 2350,
-      "learnSkills": [
-        "Linux",
-        "Windows Server",
-        "TCP/IP",
-        "Bash",
-        "Active Directory",
-        "Git"
-      ],
-      "reasons": [
-        "6 entry-level вакансий за 14 дн.",
-        "5 строго «без опыта»",
-        "удалёнка в 17%",
-        "медиана 2 150 BYN (n=5)",
-        "типичный срок входа: 6–9 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Системный администратор",
-          "company": "Доктор Сервер",
-          "area": "Минск",
-          "salary": "от 2 150 BYN",
-          "formats": "разъездная",
-          "url": "https://rabota.by/vacancy/140125718",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Системный администратор",
-          "company": "Доктор Сервер",
-          "area": "Минск",
-          "salary": "от 2 150 BYN",
-          "formats": "разъездная",
-          "url": "https://rabota.by/vacancy/139208770",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Администратор компьютерного сервиса",
-          "company": "Давидович Евгений Николаевич",
-          "area": "Брест",
-          "salary": "2 200–3 000 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140111247",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
       "track": "Поддержка / Helpdesk",
-      "score": 61.8,
+      "score": 69.3,
       "roles": "Специалист технической поддержки / Helpdesk",
       "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
       "speedLabel": "3–6 месяцев",
@@ -374,8 +313,69 @@
       ]
     },
     {
+      "track": "Администрирование",
+      "score": 63.8,
+      "roles": "Системный администратор / Junior Sysadmin",
+      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
+      "speedLabel": "6–9 месяцев",
+      "category": "infra",
+      "entry": 6,
+      "strict": 5,
+      "total": 75,
+      "remote": 1,
+      "remotePct": 17,
+      "withSalary": 5,
+      "salaryMedian": 2150,
+      "salaryP25": 2150,
+      "salaryP75": 2350,
+      "learnSkills": [
+        "Linux",
+        "Windows Server",
+        "TCP/IP",
+        "Bash",
+        "Active Directory",
+        "Git"
+      ],
+      "reasons": [
+        "6 entry-level вакансий за 14 дн.",
+        "5 строго «без опыта»",
+        "удалёнка в 17%",
+        "медиана 2 150 BYN (n=5)",
+        "типичный срок входа: 6–9 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Системный администратор",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/140125718",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Системный администратор",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/139208770",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Администратор компьютерного сервиса",
+          "company": "Давидович Евгений Николаевич",
+          "area": "Брест",
+          "salary": "2 200–3 000 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140111247",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
       "track": "Frontend / JS",
-      "score": 61,
+      "score": 58.7,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
@@ -435,18 +435,18 @@
     },
     {
       "track": "Аналитика",
-      "score": 56,
+      "score": 57.7,
       "roles": "Бизнес-аналитик / Системный аналитик",
       "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
       "speedLabel": "6–9 месяцев",
       "category": "analytics",
-      "entry": 10,
-      "strict": 7,
-      "total": 69,
+      "entry": 13,
+      "strict": 9,
+      "total": 72,
       "remote": 2,
-      "remotePct": 20,
-      "withSalary": 2,
-      "salaryMedian": 1850,
+      "remotePct": 15,
+      "withSalary": 3,
+      "salaryMedian": 1000,
       "salaryP25": 1000,
       "salaryP75": 2700,
       "learnSkills": [
@@ -458,10 +458,10 @@
         "Machine Learning"
       ],
       "reasons": [
-        "10 entry-level вакансий за 14 дн.",
-        "7 строго «без опыта»",
-        "удалёнка в 20%",
-        "медиана 1 850 BYN (n=2)",
+        "13 entry-level вакансий за 14 дн.",
+        "9 строго «без опыта»",
+        "удалёнка в 15%",
+        "медиана 1 000 BYN (n=3)",
         "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
@@ -484,26 +484,26 @@
           "experience": "без опыта"
         },
         {
-          "name": "Стажёр Project Manager в кибербезопасности (Программа развития менеджмента)",
-          "company": "Брайт Эйдженси",
+          "name": "Менеджер проектов в направлении кибербезопасности (intern)",
+          "company": "Andersen",
           "area": "Минск",
           "salary": "от 1 000 BYN",
           "formats": "офис",
-          "url": "https://rabota.by/vacancy/139404886",
+          "url": "https://rabota.by/vacancy/140163745",
           "experience": "без опыта"
         }
       ]
     },
     {
       "track": "DevOps / Cloud",
-      "score": 45.5,
+      "score": 45.1,
       "roles": "Junior DevOps / Cloud Engineer",
       "note": "Высокие зарплаты, но сначала нужен опыт администрирования Linux и сетей.",
       "speedLabel": "12+ месяцев",
       "category": "infra",
       "entry": 2,
       "strict": 1,
-      "total": 29,
+      "total": 32,
       "remote": 2,
       "remotePct": 100,
       "withSalary": 0,
@@ -547,7 +547,7 @@
     },
     {
       "track": "Backend / Python",
-      "score": 45,
+      "score": 44.2,
       "roles": "Junior Python Developer",
       "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
       "speedLabel": "9–12 месяцев",
@@ -607,7 +607,7 @@
     },
     {
       "track": "UI/UX дизайн",
-      "score": 43,
+      "score": 42.6,
       "roles": "Junior UI/UX Designer",
       "note": "Портфолио решает всё; вакансий меньше, конкуренция высокая.",
       "speedLabel": "9–12 месяцев",
@@ -658,7 +658,7 @@
     },
     {
       "track": "Backend / Java",
-      "score": 39,
+      "score": 38.6,
       "roles": "Junior Java Developer",
       "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
       "speedLabel": "9–12 месяцев",
@@ -709,7 +709,7 @@
     },
     {
       "track": "Data / ML",
-      "score": 37,
+      "score": 36.6,
       "roles": "Data Analyst / Junior Data Scientist",
       "note": "Долгий вход: нужна математика, Python и английский B1+. Лучше как второй шаг.",
       "speedLabel": "12+ месяцев",
@@ -760,7 +760,7 @@
     },
     {
       "track": "Backend / .NET",
-      "score": 26.5,
+      "score": 26.3,
       "roles": "Junior .NET Developer",
       "note": "Популярно в белорусских IT-компаниях; нужны C#, SQL и ASP.NET.",
       "speedLabel": "9–12 месяцев",

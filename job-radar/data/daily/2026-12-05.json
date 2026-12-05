@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:31:20.047Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin"
+  ],
+  "newTotal": 12,
+  "newEntry": 4,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 2,
+  "bySource": {
+    "rabota.by": 4,
+    "telegram": 1,
+    "linkedin": 7
+  },
+  "byTrack": {
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Стажировки": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 1000,
+      "withSalary": 1
+    },
+    "Telegram / чаты": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "QA": 1,
+    "Scrum": 1
+  },
+  "topCompanies": {
+    "Andersen": 2,
+    "Aston": 1,
+    "@jobforjunior": 1
+  }
+}
