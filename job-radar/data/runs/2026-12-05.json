@@ -3,15 +3,14 @@
   "runs": [
     {
       "env": "local",
-      "at": "2026-12-05T05:31:20.048Z",
+      "at": "2026-12-05T05:31:23.137Z",
       "sourcesOk": [
         "rabota.by",
-        "telegram"
-      ],
-      "sourcesFailed": [
+        "telegram",
         "linkedin"
       ],
-      "newTotal": 12,
+      "sourcesFailed": [],
+      "newTotal": 13,
       "newEntry": 4,
       "captcha": false
     }

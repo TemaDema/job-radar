@@ -1,12 +1,12 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T05:31:20.047Z",
+  "generatedAt": "2026-12-05T05:31:23.137Z",
   "sources": [
     "rabota.by",
     "telegram",
     "linkedin"
   ],
-  "newTotal": 12,
+  "newTotal": 13,
   "newEntry": 4,
   "searchErrors": 0,
   "remoteEntry": 1,
@@ -14,7 +14,7 @@
   "bySource": {
     "rabota.by": 4,
     "telegram": 1,
-    "linkedin": 7
+    "linkedin": 8
   },
   "byTrack": {
     "QA / Тестирование": {
