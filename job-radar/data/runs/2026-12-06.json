@@ -3,7 +3,7 @@
   "runs": [
     {
       "env": "local",
-      "at": "2026-12-06T11:45:32.910Z",
+      "at": "2026-12-06T11:52:35.145Z",
       "sourcesOk": [
         "rabota.by",
         "telegram",
@@ -12,7 +12,7 @@
         "belmeta.com"
       ],
       "sourcesFailed": [],
-      "newTotal": 52,
+      "newTotal": 53,
       "newEntry": 11,
       "captcha": false
     }

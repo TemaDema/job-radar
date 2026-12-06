@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T11:45:32.921Z",
-  "lastRun": "2026-12-06T11:44:09.366Z",
+  "generatedAt": "2026-12-06T11:52:35.157Z",
+  "lastRun": "2026-12-06T11:45:32.922Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,14 +8,14 @@
     "end": "2026-12-06",
     "days": 7
   },
-  "totalInStore": 512,
-  "newAll": 192,
+  "totalInStore": 513,
+  "newAll": 193,
   "newEntry": 40,
   "strictNoExperience": 31,
   "remote": 12,
   "withSalary": 19,
   "bySource": {
-    "rabota.by": 114,
+    "rabota.by": 115,
     "praca.by": 32,
     "belmeta.com": 20,
     "linkedin": 16,

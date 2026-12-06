@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T11:45:32.917Z",
+  "generatedAt": "2026-12-06T11:52:35.152Z",
   "window": {
     "start": "2026-11-23",
     "end": "2026-12-06",
     "days": 14
   },
-  "sample": 512,
+  "sample": 513,
   "top": {
     "track": "QA / Тестирование",
     "score": 68.1,
@@ -118,12 +118,12 @@
         "experience": "без опыта"
       },
       {
-        "name": "Специалист по технической поддержке",
-        "company": "Дарида, Частное предприятие",
+        "name": "Специалист технической поддержки/Technical Support Engineer L2",
+        "company": "Туссон",
         "area": "Минск",
-        "salary": "от 1 700 BYN",
-        "formats": "гибрид",
-        "url": "https://rabota.by/vacancy/140122899",
+        "salary": "от 3 000 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/139911489",
         "experience": "без опыта"
       }
     ]
@@ -161,6 +161,15 @@
     ],
     "vacancies": [
       {
+        "name": "Системный администратор",
+        "company": "Доктор Сервер",
+        "area": "Минск",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/139208770",
+        "experience": "без опыта"
+      },
+      {
         "name": "Администратор сетей",
         "company": "Гомельская городская клиническая поликлиника № 11",
         "area": "Гомель",
@@ -176,15 +185,6 @@
         "salary": "от 2 000 BYN",
         "formats": "офис",
         "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Системный администратор",
-        "company": "Доктор Сервер",
-        "area": "Минск",
-        "salary": "от 2 150 BYN",
-        "formats": "разъездная",
-        "url": "https://rabota.by/vacancy/140125718",
         "experience": "без опыта"
       }
     ]
@@ -302,12 +302,12 @@
           "experience": "без опыта"
         },
         {
-          "name": "Специалист по технической поддержке",
-          "company": "Дарида, Частное предприятие",
+          "name": "Специалист технической поддержки/Technical Support Engineer L2",
+          "company": "Туссон",
           "area": "Минск",
-          "salary": "от 1 700 BYN",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140122899",
+          "salary": "от 3 000 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/139911489",
           "experience": "без опыта"
         }
       ]
@@ -345,6 +345,15 @@
       ],
       "vacancies": [
         {
+          "name": "Системный администратор",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/139208770",
+          "experience": "без опыта"
+        },
+        {
           "name": "Администратор сетей",
           "company": "Гомельская городская клиническая поликлиника № 11",
           "area": "Гомель",
@@ -361,15 +370,6 @@
           "formats": "офис",
           "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
           "experience": "без опыта"
-        },
-        {
-          "name": "Системный администратор",
-          "company": "Доктор Сервер",
-          "area": "Минск",
-          "salary": "от 2 150 BYN",
-          "formats": "разъездная",
-          "url": "https://rabota.by/vacancy/140125718",
-          "experience": "без опыта"
         }
       ]
     },
@@ -382,7 +382,7 @@
       "category": "analytics",
       "entry": 15,
       "strict": 11,
-      "total": 79,
+      "total": 80,
       "remote": 2,
       "remotePct": 13,
       "withSalary": 3,

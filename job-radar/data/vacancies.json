@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T11:45:32.903Z",
+ "updatedAt": "2026-12-06T11:52:35.137Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -184,7 +184,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T09:55:42.277+03:00",
+   "publishedAt": "2026-12-06T09:55:42.277+03:00",
    "url": "https://rabota.by/vacancy/129976479",
    "tracks": [
     "Администрирование"
@@ -223,7 +223,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:12:24.022+03:00",
+   "publishedAt": "2026-12-06T11:12:24.022+03:00",
    "url": "https://rabota.by/vacancy/131461548",
    "tracks": [
     "Администрирование"
@@ -512,6 +512,49 @@
    ],
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-11-26",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "134610358": {
+   "id": "134610358",
+   "source": "rabota.by",
+   "name": "Бизнес-аналитик 1С",
+   "company": "ЮКОЛА-ИНФО-Брест",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      10
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-06T09:51:37.122+03:00",
+   "url": "https://rabota.by/vacancy/134610358",
+   "tracks": [
+    "Аналитика",
+    "1С / ERP"
+   ],
+   "queries": [
+    "business-analyst",
+    "1c"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1078,7 +1121,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:37:22.705+03:00",
+   "publishedAt": "2026-12-06T11:37:22.705+03:00",
    "url": "https://rabota.by/vacancy/136750040",
    "tracks": [
     "1С / ERP",
@@ -2283,7 +2326,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T08:45:40.046+03:00",
+   "publishedAt": "2026-12-06T08:45:40.046+03:00",
    "url": "https://rabota.by/vacancy/138760407",
    "tracks": [
     "Аналитика"
@@ -3841,7 +3884,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T12:37:51.252+03:00",
+   "publishedAt": "2026-12-06T12:37:51.252+03:00",
    "url": "https://rabota.by/vacancy/139115404",
    "tracks": [
     "QA / Тестирование"
@@ -4654,7 +4697,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T14:26:59.327+03:00",
+   "publishedAt": "2026-12-06T14:27:05.373+03:00",
    "url": "https://rabota.by/vacancy/139208770",
    "tracks": [
     "Администрирование"
@@ -4850,7 +4893,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:17:31.312+03:00",
+   "publishedAt": "2026-12-06T10:17:31.312+03:00",
    "url": "https://rabota.by/vacancy/139250803",
    "tracks": [
     "Frontend / JS",
@@ -4893,7 +4936,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T12:41:47.531+03:00",
+   "publishedAt": "2026-12-06T12:41:47.531+03:00",
    "url": "https://rabota.by/vacancy/139261939",
    "tracks": [
     "Аналитика"
@@ -5011,7 +5054,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T13:46:44.932+03:00",
+   "publishedAt": "2026-12-06T13:46:44.932+03:00",
    "url": "https://rabota.by/vacancy/139291205",
    "tracks": [
     "Администрирование"
@@ -5328,7 +5371,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T08:45:54.493+03:00",
+   "publishedAt": "2026-12-06T08:45:54.493+03:00",
    "url": "https://rabota.by/vacancy/139358433",
    "tracks": [
     "Администрирование"
@@ -5580,7 +5623,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:29:57.543+03:00",
+   "publishedAt": "2026-12-06T10:29:57.543+03:00",
    "url": "https://rabota.by/vacancy/139412867",
    "tracks": [
     "DevOps / Cloud"
@@ -5619,7 +5662,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T14:15:41.078+03:00",
+   "publishedAt": "2026-12-06T14:15:41.078+03:00",
    "url": "https://rabota.by/vacancy/139428006",
    "tracks": [
     "Администрирование"
@@ -6747,7 +6790,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T09:58:38.311+03:00",
+   "publishedAt": "2026-12-06T09:58:38.311+03:00",
    "url": "https://rabota.by/vacancy/139601430",
    "tracks": [
     "Backend / другое",
@@ -6788,7 +6831,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T09:59:31.264+03:00",
+   "publishedAt": "2026-12-06T09:59:31.264+03:00",
    "url": "https://rabota.by/vacancy/139601463",
    "tracks": [
     "Backend / другое",
@@ -6829,7 +6872,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:58:04.187+03:00",
+   "publishedAt": "2026-12-06T10:58:04.187+03:00",
    "url": "https://rabota.by/vacancy/139605150",
    "tracks": [
     "Разработка (общее)"
@@ -6868,7 +6911,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:09:17.897+03:00",
+   "publishedAt": "2026-12-06T11:09:17.897+03:00",
    "url": "https://rabota.by/vacancy/139605945",
    "tracks": [
     "Аналитика"
@@ -6907,7 +6950,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:15:48.111+03:00",
+   "publishedAt": "2026-12-06T11:15:48.111+03:00",
    "url": "https://rabota.by/vacancy/139606336",
    "tracks": [
     "Аналитика"
@@ -6985,7 +7028,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T12:47:23.969+03:00",
+   "publishedAt": "2026-12-06T12:47:23.969+03:00",
    "url": "https://rabota.by/vacancy/139612806",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -9698,7 +9741,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T14:47:12.106+03:00",
+   "publishedAt": "2026-12-06T14:47:12.106+03:00",
    "url": "https://rabota.by/vacancy/139797599",
    "tracks": [
     "Аналитика"
@@ -11743,7 +11786,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:51:53.873+03:00",
+   "publishedAt": "2026-12-06T11:51:53.873+03:00",
    "url": "https://rabota.by/vacancy/139911489",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -11789,7 +11832,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:52:23.791+03:00",
+   "publishedAt": "2026-12-06T11:52:23.791+03:00",
    "url": "https://rabota.by/vacancy/139911525",
    "tracks": [
     "QA / Тестирование"
@@ -11834,7 +11877,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T11:54:34.792+03:00",
+   "publishedAt": "2026-12-06T11:54:34.792+03:00",
    "url": "https://rabota.by/vacancy/139911720",
    "tracks": [
     "Поддержка / Helpdesk",
@@ -12073,7 +12116,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T14:40:23.210+03:00",
+   "publishedAt": "2026-12-06T14:40:23.210+03:00",
    "url": "https://rabota.by/vacancy/139927691",
    "tracks": [
     "Разработка (общее)"
@@ -12478,7 +12521,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T09:46:56.818+03:00",
+   "publishedAt": "2026-12-06T09:46:56.818+03:00",
    "url": "https://rabota.by/vacancy/139966837",
    "tracks": [
     "1С / ERP"
@@ -12558,7 +12601,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:19:51.737+03:00",
+   "publishedAt": "2026-12-06T10:19:51.737+03:00",
    "url": "https://rabota.by/vacancy/139968967",
    "tracks": [
     "Аналитика"
@@ -12598,7 +12641,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:36:23.856+03:00",
+   "publishedAt": "2026-12-06T10:36:23.856+03:00",
    "url": "https://rabota.by/vacancy/139969965",
    "tracks": [
     "Аналитика",
@@ -12640,7 +12683,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:58:46.329+03:00",
+   "publishedAt": "2026-12-06T10:58:46.329+03:00",
    "url": "https://rabota.by/vacancy/139971675",
    "tracks": [
     "1С / ERP",
@@ -12930,7 +12973,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T13:09:06.650+03:00",
+   "publishedAt": "2026-12-06T13:09:06.650+03:00",
    "url": "https://rabota.by/vacancy/139979201",
    "tracks": [
     "Backend / Java",
@@ -12972,7 +13015,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T14:31:38.484+03:00",
+   "publishedAt": "2026-12-06T14:31:38.484+03:00",
    "url": "https://rabota.by/vacancy/139983472",
    "tracks": [
     "Backend / другое",
@@ -15069,7 +15112,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-03T10:29:54.652+03:00",
+   "publishedAt": "2026-12-06T10:29:54.652+03:00",
    "url": "https://rabota.by/vacancy/140108607",
    "tracks": [
     "Администрирование"

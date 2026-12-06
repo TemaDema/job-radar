@@ -1,16 +1,20 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T11:45:32.909Z",
+  "generatedAt": "2026-12-06T11:52:35.144Z",
   "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 52,
+  "newTotal": 53,
   "newEntry": 11,
   "searchErrors": 0,
   "remoteEntry": 1,
   "withSalary": 7,
   "bySource": {
+    "rabota.by": 1,
     "praca.by": 32,
     "belmeta.com": 20
   },

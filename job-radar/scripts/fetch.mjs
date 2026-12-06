@@ -515,7 +515,7 @@ const lines = [];
 lines.push(`# Job Radar — ${today}`);
 lines.push("");
 const reportedSources = [
-  ...new Set([...activeSources, ...sourceCounts.keys()]),
+  ...new Set([...(cfg.sources || []), ...activeSources, ...sourceCounts.keys()]),
 ];
 lines.push(
   `Источники: ${reportedSources.map((s) => SOURCE_LABEL[s] || s).join(" · ")} · окно поиска: последние ${cfg.searchPeriodDays} дн. · запуск: ${startedAt.toISOString()}`
