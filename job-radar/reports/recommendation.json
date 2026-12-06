@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T11:52:35.152Z",
+  "generatedAt": "2026-12-06T23:39:05.736Z",
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-12-06",
+    "start": "2026-11-24",
+    "end": "2026-12-07",
     "days": 14
   },
-  "sample": 513,
+  "sample": 515,
   "top": {
     "track": "QA / Тестирование",
     "score": 68.1,
@@ -137,7 +137,7 @@
     "category": "infra",
     "entry": 8,
     "strict": 7,
-    "total": 88,
+    "total": 89,
     "remote": 1,
     "remotePct": 13,
     "withSalary": 7,
@@ -161,15 +161,6 @@
     ],
     "vacancies": [
       {
-        "name": "Системный администратор",
-        "company": "Доктор Сервер",
-        "area": "Минск",
-        "salary": "от 2 150 BYN",
-        "formats": "разъездная",
-        "url": "https://rabota.by/vacancy/139208770",
-        "experience": "без опыта"
-      },
-      {
         "name": "Администратор сетей",
         "company": "Гомельская городская клиническая поликлиника № 11",
         "area": "Гомель",
@@ -180,11 +171,20 @@
       },
       {
         "name": "Системный администратор",
-        "company": "Единый информационный расчетно-кассовый центр",
-        "area": "Гродно",
-        "salary": "от 2 000 BYN",
-        "formats": "офис",
-        "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
+        "company": "Доктор Сервер",
+        "area": "Минск",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/140125718",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Системный администратор",
+        "company": "Доктор Сервер",
+        "area": "Минск",
+        "salary": "от 2 150 BYN",
+        "formats": "разъездная",
+        "url": "https://rabota.by/vacancy/139208770",
         "experience": "без опыта"
       }
     ]
@@ -321,7 +321,7 @@
       "category": "infra",
       "entry": 8,
       "strict": 7,
-      "total": 88,
+      "total": 89,
       "remote": 1,
       "remotePct": 13,
       "withSalary": 7,
@@ -345,15 +345,6 @@
       ],
       "vacancies": [
         {
-          "name": "Системный администратор",
-          "company": "Доктор Сервер",
-          "area": "Минск",
-          "salary": "от 2 150 BYN",
-          "formats": "разъездная",
-          "url": "https://rabota.by/vacancy/139208770",
-          "experience": "без опыта"
-        },
-        {
           "name": "Администратор сетей",
           "company": "Гомельская городская клиническая поликлиника № 11",
           "area": "Гомель",
@@ -364,11 +355,20 @@
         },
         {
           "name": "Системный администратор",
-          "company": "Единый информационный расчетно-кассовый центр",
-          "area": "Гродно",
-          "salary": "от 2 000 BYN",
-          "formats": "офис",
-          "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/140125718",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Системный администратор",
+          "company": "Доктор Сервер",
+          "area": "Минск",
+          "salary": "от 2 150 BYN",
+          "formats": "разъездная",
+          "url": "https://rabota.by/vacancy/139208770",
           "experience": "без опыта"
         }
       ]
@@ -382,7 +382,7 @@
       "category": "analytics",
       "entry": 15,
       "strict": 11,
-      "total": 80,
+      "total": 81,
       "remote": 2,
       "remotePct": 13,
       "withSalary": 3,
