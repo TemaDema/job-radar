@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-05T14:42:07.909Z",
-  "lastRun": "2026-12-05T05:31:23.148Z",
+  "generatedAt": "2026-12-06T05:31:07.881Z",
+  "lastRun": "2026-12-05T14:42:07.911Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-11-29",
-    "end": "2026-12-05",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
     "days": 7
   },
   "totalInStore": 460,
-  "newAll": 141,
+  "newAll": 140,
   "newEntry": 29,
   "strictNoExperience": 22,
   "remote": 11,
   "withSalary": 12,
   "bySource": {
-    "rabota.by": 115,
+    "rabota.by": 114,
     "linkedin": 16,
     "telegram": 10
   },
