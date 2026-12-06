@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T05:31:14.769Z",
-  "lastRun": "2026-12-06T05:31:07.882Z",
+  "generatedAt": "2026-12-06T11:45:32.921Z",
+  "lastRun": "2026-12-06T11:44:09.366Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,24 +8,26 @@
     "end": "2026-12-06",
     "days": 7
   },
-  "totalInStore": 460,
-  "newAll": 140,
-  "newEntry": 29,
-  "strictNoExperience": 22,
-  "remote": 11,
-  "withSalary": 12,
+  "totalInStore": 512,
+  "newAll": 192,
+  "newEntry": 40,
+  "strictNoExperience": 31,
+  "remote": 12,
+  "withSalary": 19,
   "bySource": {
     "rabota.by": 114,
+    "praca.by": 32,
+    "belmeta.com": 20,
     "linkedin": 16,
     "telegram": 10
   },
   "topSkills": {
-    "JavaScript": 8,
-    "QA": 7,
+    "JavaScript": 9,
+    "QA": 9,
+    "Python": 7,
     "SQL": 6,
     "CI/CD": 5,
     "Machine Learning": 5,
-    "Python": 5,
     "Docker": 4,
     "Node.js": 4,
     "Git": 4,
@@ -33,12 +35,12 @@
     "PostgreSQL": 3,
     "Vue": 3,
     "HTTP": 3,
+    "API": 3,
+    "REST": 3,
+    "1С": 3,
     "GCP": 2,
     "MySQL": 2,
     "GitLab CI": 2,
-    "Angular": 2,
-    "React": 2,
-    "CSS": 2,
-    "HTML": 2
+    "Angular": 2
   }
 }

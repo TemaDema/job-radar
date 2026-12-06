@@ -1,12 +1,14 @@
 import { loadConfig, log } from "../lib.mjs";
 import { collectTelegram } from "../sources/telegram.mjs";
 import { collectLinkedIn } from "../sources/linkedin.mjs";
+import { collectPraca } from "../sources/praca.mjs";
+import { collectBelmeta } from "../sources/belmeta.mjs";
 
 /* Quick check of external sources without writing to the store.
    Usage:
-     node scripts/test-sources.mjs            # both
-     node scripts/test-sources.mjs telegram
-     node scripts/test-sources.mjs linkedin
+     node scripts/test-sources.mjs            # all
+     node scripts/test-sources.mjs telegram praca.by
+     node scripts/test-sources.mjs linkedin belmeta.com
 */
 
 const cfg = loadConfig();
@@ -30,4 +32,14 @@ if (want("telegram")) {
 if (want("linkedin")) {
   const { items, ok } = await collectLinkedIn(cfg, cfg.queries);
   show("linkedin", items, ok);
+}
+
+if (want("praca.by")) {
+  const { items, ok } = await collectPraca(cfg, cfg.queries);
+  show("praca.by", items, ok);
+}
+
+if (want("belmeta.com")) {
+  const { items, ok } = await collectBelmeta(cfg, cfg.queries);
+  show("belmeta.com", items, ok);
 }

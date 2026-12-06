@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T05:31:14.751Z",
+ "updatedAt": "2026-12-06T11:45:32.903Z",
  "vacancies": {
   "125837653": {
    "id": "125837653",
@@ -18774,6 +18774,1731 @@
    ],
    "english": null,
    "descSnippet": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "praca:484469": {
+   "id": "praca:484469",
+   "source": "praca.by",
+   "name": "Mac OS Developer",
+   "company": "ООО \"Тэксод Технолоджиз\"",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/484469/",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Mac OS Developer Проектирование, разработка и сопровождение программного обеспечения для Mac OS. Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:746655": {
+   "id": "praca:746655",
+   "source": "praca.by",
+   "name": "Программист 1С",
+   "company": "ОАО \"БЕЛЭНЕРГОСНАБКОМПЛЕКТ\"",
+   "area": "Минск",
+   "salaryFrom": 4500,
+   "salaryTo": 5000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/746655/",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С Разработка, доработка и сопровождение программного обеспечения на платформе 1с:Предприятие8.3 4 500 - 5 000 руб. до вычета налогов ( надбавка, премия ) Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:638670": {
+   "id": "praca:638670",
+   "source": "praca.by",
+   "name": "Стажёр С++ / Криптоаналитик-программист",
+   "company": "ООО \"БелХард Программинг\"",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/638670/",
+   "tracks": [
+    "Стажировки"
+   ],
+   "queries": [
+    "intern"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Стажёр С++ / Криптоаналитик-программист БелХард приветствует студентов ИТ специальностей со знанием С++ и математики Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:749379": {
+   "id": "praca:749379",
+   "source": "praca.by",
+   "name": "Инженер-программист",
+   "company": "СЗАО \"ЛИПЛАСТ-СПб\"",
+   "area": "Лида",
+   "salaryFrom": 5000,
+   "salaryTo": 6000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/749379/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-программист 5 000 - 6 000 руб. до вычета налогов Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:440134": {
+   "id": "praca:440134",
+   "source": "praca.by",
+   "name": "Стажёр С++ / Криптоаналитик-программист",
+   "company": "ЗАО \"БелХард Групп\"",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/440134/",
+   "tracks": [
+    "Стажировки"
+   ],
+   "queries": [
+    "intern"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Стажёр С++ / Криптоаналитик-программист Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:748555": {
+   "id": "praca:748555",
+   "source": "praca.by",
+   "name": "Программист / Full-stack разработчик",
+   "company": "ООО \"КРИПТОСФЕРА\"",
+   "area": "Минск",
+   "salaryFrom": 1500,
+   "salaryTo": 2000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/748555/",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Программист / Full-stack разработчик Разработка внутренних сервисов NEUROSERVER и проектов для заказчиков с помощью ИИ-агентов. Работа напрямую с основателем, участие в технических решениях. Кабинетный офис в центре Минска. 1 500 - 2 000 руб. на руки ( 1 500–2 000 BYN в месяц на руки на старте. Конкретная сумма зависит от навыков и уровня самостоятельности. Через три месяца обсуждаем дальнейшую оп",
+   "keySkills": []
+  },
+  "praca:509929": {
+   "id": "praca:509929",
+   "source": "praca.by",
+   "name": "Инженер-программист",
+   "company": "Государственное предприятие \"Четырнадцать\"",
+   "area": "Лошница",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/509929/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-программист Обеспечение работоспособности программно-аппаратного обеспечения, средств защиты информации, диагностика отказов и ошибок сетевых устройств и ПО от 2 000 руб. на руки Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:747005": {
+   "id": "praca:747005",
+   "source": "praca.by",
+   "name": "Инженер-программист",
+   "company": "ОАО \"Полесье\"",
+   "area": "Пинск",
+   "salaryFrom": 1500,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/747005/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-программист инженер-программист в отдел интернет-торговли, ведение сайта, программное обеспечение интернет-магазина от 1 500 руб. до вычета налогов ( по результатам собеседования ) Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:443506": {
+   "id": "praca:443506",
+   "source": "praca.by",
+   "name": "Инженер-программист",
+   "company": "ОАО \"Конструкторское бюро \"Дисплей\"",
+   "area": "Витебск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/443506/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-программист Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:566358": {
+   "id": "praca:566358",
+   "source": "praca.by",
+   "name": "Программист 1С",
+   "company": "ООО \"ПКБ \"Витебск\"",
+   "area": "Витебск",
+   "salaryFrom": 2000,
+   "salaryTo": 4000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/566358/",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "keyword:стажировк",
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С Приглашаем 1С-разработчиков с опытом на работу в офис в Витебске. Собеседование -- тестовое задание -- стажировка -- выход на работу. 2 000 - 4 000 руб. до вычета налогов Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:737492": {
+   "id": "praca:737492",
+   "source": "praca.by",
+   "name": "Инженер-программист",
+   "company": "СООО \"Евроавтоматика ФиФ\"",
+   "area": "Брест",
+   "salaryFrom": 3000,
+   "salaryTo": 6000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/737492/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-программист Место работы в г.Лида 3 000 - 6 000 руб. до вычета налогов Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:734784": {
+   "id": "praca:734784",
+   "source": "praca.by",
+   "name": "JavaScript-разработчик (стажировка)",
+   "company": "ООО \"АндерсенБел\"",
+   "area": "Гомель",
+   "salaryFrom": null,
+   "salaryTo": 1600,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/734784/",
+   "tracks": [
+    "Frontend / JS"
+   ],
+   "queries": [
+    "javascript"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "JavaScript"
+   ],
+   "english": null,
+   "descSnippet": "JavaScript-разработчик (стажировка) Начните карьеру JavaScript‑разработчика в Andersen: 4 месяца интенсивного обучения, работа с менторами и трудоустройство после успешного завершения программы. до 1 600 руб. до вычета налогов ( заработная плата начисляется после старта на коммерческом проекте ) Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:723551": {
+   "id": "praca:723551",
+   "source": "praca.by",
+   "name": "Техник-программист (стажер)",
+   "company": "ООО \"Евро-офис Гомель\"",
+   "area": "Гомель",
+   "salaryFrom": 858,
+   "salaryTo": 858,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/723551/",
+   "tracks": [
+    "Стажировки"
+   ],
+   "queries": [
+    "intern"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Техник-программист (стажер) Стажировка по программе приобретения опыта практических работ. ТОЛЬКО для кандидатов с дипломом и БЕЗ ОПЫТА работы. 858 - 858 руб. до вычета налогов ( Оклад в размере минимальной з/п ) Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:452758": {
+   "id": "praca:452758",
+   "source": "praca.by",
+   "name": "Программист станков ЧПУ",
+   "company": "Частное предприятие \"ПрофРекрутингЦентр\"",
+   "area": "Гродно",
+   "salaryFrom": 6000,
+   "salaryTo": 9000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/452758/",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Программист станков ЧПУ Требуются программисты станков ЧПУ фрезерной группы (Fanuc, Siemens). 6 000 - 9 000 руб. на руки ( Заработная плата по результатам собеседования ) Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:452729": {
+   "id": "praca:452729",
+   "source": "praca.by",
+   "name": "Программист станков ЧПУ",
+   "company": "Частное предприятие \"ПрофРекрутингЦентр\"",
+   "area": "Барановичи",
+   "salaryFrom": 6000,
+   "salaryTo": 9000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/452729/",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Программист станков ЧПУ Требуются программисты станков ЧПУ фрезерной группы (Fanuc, Siemens). 6 000 - 9 000 руб. на руки ( Заработная плата по результатам собеседования ) Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:743008": {
+   "id": "praca:743008",
+   "source": "praca.by",
+   "name": "Администратор баз данных (инженер-программист)",
+   "company": "Могилевская областная инспекция Госстандарта",
+   "area": "Могилёв",
+   "salaryFrom": 1586,
+   "salaryTo": 1793,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/743008/",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор баз данных (инженер-программист) 1 586 - 1 793 руб. до вычета налогов Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:734203": {
+   "id": "praca:734203",
+   "source": "praca.by",
+   "name": "Стажер-программист 1C",
+   "company": "ООО \"ПрограМир\"",
+   "area": "Гомель",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/734203/",
+   "tracks": [
+    "Стажировки"
+   ],
+   "queries": [
+    "intern"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Стажер-программист 1C Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:734732": {
+   "id": "praca:734732",
+   "source": "praca.by",
+   "name": "Разработчик 1C",
+   "company": "ОАО \"Гомельский ДСК\"",
+   "area": "Гомель",
+   "salaryFrom": 3500,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/734732/",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Разработчик 1C - Разработка отчётов; - Автоматизация процессов; - Доработка существующего программного обеспечения; - Сопровождение пользователей по вопросам эксплуатации программного обеспечения и др. от 3 500 руб. до вычета налогов Опыт работы от 1 года",
+   "keySkills": []
+  },
+  "praca:725774": {
+   "id": "praca:725774",
+   "source": "praca.by",
+   "name": "Middle C# Developer",
+   "company": "ООО \"Тэксод Технолоджиз\"",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/725774/",
+   "tracks": [
+    "Backend / .NET"
+   ],
+   "queries": [
+    "csharp"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "C#"
+   ],
+   "english": null,
+   "descSnippet": "Middle C# Developer Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:744974": {
+   "id": "praca:744974",
+   "source": "praca.by",
+   "name": "Junior Developer (Backend)",
+   "company": "ООО \"Технологии пользовательских интерфейсов\"",
+   "area": "Минск",
+   "salaryFrom": 1900,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/744974/",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "junior"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "API",
+    "Python",
+    "REST"
+   ],
+   "english": null,
+   "descSnippet": "Junior Developer (Backend) Разработка серверной части приложений на Python, создание REST API, работа с базами данных и интеграция сторонних сервисов. Рассматриваем кандидатов с опытом и без опыта работы. от 1 900 руб. на руки Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:734771": {
+   "id": "praca:734771",
+   "source": "praca.by",
+   "name": "Инженер по мануальному тестированию (стажировка)",
+   "company": "ООО \"АндерсенБел\"",
+   "area": "Гомель",
+   "salaryFrom": null,
+   "salaryTo": 1550,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/734771/",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "QA"
+   ],
+   "english": null,
+   "descSnippet": "Инженер по мануальному тестированию (стажировка) Начните карьеру в IT с Andersen: 4 месяца обучения QA под руководством менторов и трудоустройство на позицию Junior QA Engineer после успешного завершения стажировки. до 1 550 руб. до вычета налогов ( заработная плата начисляется после старта на коммерческом проекте ) Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:386788": {
+   "id": "praca:386788",
+   "source": "praca.by",
+   "name": "Бизнес-аналитик",
+   "company": "ООО \"101 Плюс\"",
+   "area": "Могилёв",
+   "salaryFrom": 800,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/386788/",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Бизнес-аналитик от 800 руб. Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:711663": {
+   "id": "praca:711663",
+   "source": "praca.by",
+   "name": "Бизнес-аналитик / Специалист по внедрению ПО",
+   "company": "ООО \"МигСофт\"",
+   "area": "Гродно",
+   "salaryFrom": 1700,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/711663/",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Бизнес-аналитик / Специалист по внедрению ПО от 1 700 руб. на руки ( зарплата по итогам собеседования (оклад + KPI + премия); ) Опыт работы от 1 года",
+   "keySkills": []
+  },
+  "praca:748622": {
+   "id": "praca:748622",
+   "source": "praca.by",
+   "name": "Системный администратор / DevOps",
+   "company": "ООО \"Горизонт возможностей\"",
+   "area": "Минск",
+   "salaryFrom": 4000,
+   "salaryTo": 4000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/748622/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор / DevOps Работа в кампусе проекта \"Школа 21\" в самом центре Минска. Сопровождение технической инфраструктуры кампуса, включая серверное оборудование. 4 000 - 4 000 руб. до вычета налогов Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:640668": {
+   "id": "praca:640668",
+   "source": "praca.by",
+   "name": "Системный администратор / Компьютерный мастер",
+   "company": "ООО \"Системный администратор\"",
+   "area": "Минск",
+   "salaryFrom": 500,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/640668/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор / Компьютерный мастер Аутсорсинговой IT компании нужен системный администратор (компьютерный мастер) в Минске, по совместительству или на пол ставки, занятость только в рабочее время 9.00 - 18.00 от 500 руб. на руки ( сделка!!! ) Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:747996": {
+   "id": "praca:747996",
+   "source": "praca.by",
+   "name": "Администратор сетей",
+   "company": "5-я городская стоматологическая поликлиника",
+   "area": "Минск",
+   "salaryFrom": 2500,
+   "salaryTo": 2500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/747996/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Windows Server"
+   ],
+   "english": null,
+   "descSnippet": "Администратор сетей Установка, настройка и сопровождение ОС Windows, серверов, виртуальных машин и прикладного ПО; Active Directory; знание принципов резервного копирования; обслуживание компьютерной техники и периферийного оборудования 2 500 - 2 500 руб. на руки Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:713671": {
+   "id": "praca:713671",
+   "source": "praca.by",
+   "name": "Администратор сетей",
+   "company": "Мозырский районный межотраслевой центр",
+   "area": "Мозырь",
+   "salaryFrom": 1400,
+   "salaryTo": 1500,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/713671/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор сетей 1 400 - 1 500 руб. до вычета налогов Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:726460": {
+   "id": "praca:726460",
+   "source": "praca.by",
+   "name": "Администратор сетей",
+   "company": "Гомельская городская клиническая поликлиника № 11",
+   "area": "Гомель",
+   "salaryFrom": 1200,
+   "salaryTo": 1400,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/726460/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор сетей 1 200 - 1 400 руб. на руки Опыт работы не имеет значения",
+   "keySkills": []
+  },
+  "praca:748179": {
+   "id": "praca:748179",
+   "source": "praca.by",
+   "name": "Системный администратор Linux",
+   "company": "ООО \"Тэксод Технолоджиз\"",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/748179/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Linux"
+   ],
+   "english": null,
+   "descSnippet": "Системный администратор Linux Мы активно растущая и развивающаяся IT-компания, резидент ПВТ. Находимся в поиске Системного администратора Linux с опытом от 2 лет. Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:732828": {
+   "id": "praca:732828",
+   "source": "praca.by",
+   "name": "Администратор системный",
+   "company": "Государственный архив Брестской области",
+   "area": "Брест",
+   "salaryFrom": 320,
+   "salaryTo": 320,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/732828/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор системный Имеется вакансия на 0,25 ставки 320 - 320 руб. до вычета налогов Опыт работы от 3 лет",
+   "keySkills": []
+  },
+  "praca:743560": {
+   "id": "praca:743560",
+   "source": "praca.by",
+   "name": "Системный администратор",
+   "company": "РУПРТЦ \"Телерадиокомпания \"Могилев\"",
+   "area": "Могилёв",
+   "salaryFrom": 1600,
+   "salaryTo": 1700,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/743560/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор 1 600 - 1 700 руб. на руки Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "praca:716312": {
+   "id": "praca:716312",
+   "source": "praca.by",
+   "name": "Инженер-системотехник",
+   "company": "ОАО \"Витебский мясокомбинат\"",
+   "area": "Витебск",
+   "salaryFrom": 1500,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://praca.by/vacancy/716312/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер-системотехник от 1 500 руб. на руки ( Заработная плата обсуждается по результатам собеседования ) Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "bm:15806623": {
+   "id": "bm:15806623",
+   "source": "belmeta.com",
+   "name": "Python -разработчик",
+   "company": "Элитсофт",
+   "area": "Гомель",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-03",
+   "url": "https://belmeta.com/jobdesc?id=15806623&src=js",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Python -разработчик Python -разработчик / Backend-разработчик. ООО «ЭЛИТСОФТ» приглашает в команду Python -разработчика с ... программные решения. • Разрабатывать ИИ-агенты. Что мы ожидаем: • Опыт разработки на Python от 2 ...",
+   "keySkills": []
+  },
+  "bm:15508898": {
+   "id": "bm:15508898",
+   "source": "belmeta.com",
+   "name": "Администратор сетей",
+   "company": "Евроопт",
+   "area": "Минск",
+   "salaryFrom": 3900,
+   "salaryTo": 4000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/viewjob?id=15508898&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Администратор сетей (администрирование,настройка сети) Написание скриптов на Python для автоматизации сетевых задач Опыт ... Поддержание сетевой инфраструктуры компании. Решение нестандартных задач. Автоматизация сети ... 3 900 - 4 000 BYN",
+   "keySkills": []
+  },
+  "bm:15809460": {
+   "id": "bm:15809460",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Родительское наследие",
+   "area": "Марьина Горка",
+   "salaryFrom": 1000,
+   "salaryTo": 1500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15809460&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "C#",
+    "C++",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист программирования (C++, Python , C# и др. — в зависимости от ваших задач по автоматизации или разработке ПО ... Опыт работы с системами управления светодиодными экранами (NovaStar, Colorlight, Linsn, Huidu ... 1 000 - 1 500 BYN",
+   "keySkills": []
+  },
+  "bm:15802975": {
+   "id": "bm:15802975",
+   "source": "belmeta.com",
+   "name": "Backend-разработчик (Go / Java)",
+   "company": "Лиссом солюшенс",
+   "area": "Смолевичи",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "USD",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-03",
+   "url": "https://belmeta.com/jobdesc?id=15802975&src=js",
+   "tracks": [
+    "Backend / Java"
+   ],
+   "queries": [
+    "java"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Java",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Backend-разработчик (Go / Java) и настройка каскадирования; Поэтапный перенос монолита с Python на Go под реальными высокими нагрузками ... Ищем сильного бэкенд-разработчика в платежный процессинг для нашего партнера (финтех-проект ... От 2 000$",
+   "keySkills": []
+  },
+  "bm:15809591": {
+   "id": "bm:15809591",
+   "source": "belmeta.com",
+   "name": "Администратор системный",
+   "company": "Энергетическое проектирование - М",
+   "area": "Минск",
+   "salaryFrom": 4000,
+   "salaryTo": 4500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15809591&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Bash",
+    "PowerShell",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Администратор системный внутренних сервисов и ИИ-инструментов) и навыки написания скриптов (PowerShell, Bash или Python ). • Живой ... Полная поддержка офиса и ИТ-инфраструктуры. Помимо ежедневной помощи проектировщикам на местах ... 4 000 - 4 500 BYN",
+   "keySkills": []
+  },
+  "bm:15806636": {
+   "id": "bm:15806636",
+   "source": "belmeta.com",
+   "name": "Аналитик данных (бизнес-аналитик)",
+   "company": "Юнистор групп",
+   "area": "Минский район",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15806636&src=js",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Pandas",
+    "PostgreSQL",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Аналитик данных (бизнес-аналитик) достаточно знания о том, как подключиться к существующему контейнеру PostgreSQL. Python : pandas ... Мы — ЮниСтор Групп , одна из крупнейших торговых компаний Беларуси, которая успешно работает в ...",
+   "keySkills": []
+  },
+  "bm:15809517": {
+   "id": "bm:15809517",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Астон софт",
+   "area": "Минск",
+   "salaryFrom": 1000,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15809517&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист коммерческих проектах. Опыт работы в роли MLOps Engineer от 3 лет. Глубокое владение Python , понимание ... Основные обязанности: -Проектировать, внедрять и сопровождать инфраструктуру для ML-решений ... 1 000 BYN",
+   "keySkills": []
+  },
+  "bm:15807738": {
+   "id": "bm:15807738",
+   "source": "belmeta.com",
+   "name": "Junior QA Engineer",
+   "company": "Финмаркет Софт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15807738&src=js",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "keyword:junior",
+   "skills": [
+    "PowerShell",
+    "Python",
+    "QA"
+   ],
+   "english": null,
+   "descSnippet": "Junior QA Engineer нужную ветку и забрать изменения». Больше не потребуется. Будет плюсом: Python или PowerShell для ... Finmarket Soft - современная IT компания, специализирующаяся на разработке высокотехнологичных ...",
+   "keySkills": []
+  },
+  "bm:15800965": {
+   "id": "bm:15800965",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Филиал Завод Химволокно ОАО Гродно Азот",
+   "area": "Гродно",
+   "salaryFrom": 2850,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-01",
+   "url": "https://belmeta.com/jobdesc?id=15800965&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист сторон и ограничений , опыт работы с RAG, базовые знания Python Дополнительно: Анкету претендента ... Разработка AI-агентов под различные бизнес-задачи Сравнение результатов различных моделей и выбор ... 2 850 BYN",
+   "keySkills": []
+  },
+  "bm:15800613": {
+   "id": "bm:15800613",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Открытое акционерное общество \"Конструкторское бюро системного программирования\"",
+   "area": "Гомель",
+   "salaryFrom": 600,
+   "salaryTo": 1500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-01",
+   "url": "https://belmeta.com/jobdesc?id=15800613&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "C++",
+    "NumPy",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист шумов,фильтрация и сопровождение траекторий Навыки переноса алгоритмов из MATLAB/ Python (NumPy/SciPy ... Уверен.владение C(C99/C11) и C++(11/14/17/20) Опыт разработки систем жёсткого реального времени ... 600 - 1 500 BYN",
+   "keySkills": []
+  },
+  "bm:15798027": {
+   "id": "bm:15798027",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Совместное белорусско-российское Закрытое акционерное общество \"ЛИПЛАСТ-СПб\"",
+   "area": "Лида",
+   "salaryFrom": 5000,
+   "salaryTo": 6000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-11-30",
+   "url": "https://belmeta.com/jobdesc?id=15798027&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист преимуществом: Знание Python (для написания вспомогательных скриптов и автоматизации). Написание ... Разработка нового и оптимизация существующего встраиваемого ПО для электронных устройств на базе ... 5 000 - 6 000 BYN",
+   "keySkills": []
+  },
+  "bm:15800063": {
+   "id": "bm:15800063",
+   "source": "belmeta.com",
+   "name": "Специалист по оптимизации бизнес-процессов/администратор Bitrix",
+   "company": "Сеть гипермаркетов ГИППО / БелВиллесден",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/jobdesc?id=15800063&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Bitrix"
+   ],
+   "english": null,
+   "descSnippet": "Специалист по оптимизации бизнес-процессов/администратор Bitrix ИУП \"БелВиллесден\" приглашает на работу Специалиста по оптимизации бизнес-процессов. Чем предстоит заниматься: Анализировать и улучшать процессы. Проводить анализ текущих бизнес-процессов (as-is ...",
+   "keySkills": []
+  },
+  "bm:15799199": {
+   "id": "bm:15799199",
+   "source": "belmeta.com",
+   "name": "BI-разработчик",
+   "company": "Мегатоп",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/jobdesc?id=15799199&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "BI-разработчик Компания Megatop приглашает BI-разработчика в службу информационных технологий . Какие задачи предстоит решать: Выявление потребностей бизнеса, определение ключевых задач и разработка аналитических ...",
+   "keySkills": []
+  },
+  "bm:15283315": {
+   "id": "bm:15283315",
+   "source": "belmeta.com",
+   "name": "Администратор системный",
+   "company": "Евроопт",
+   "area": "Могилёв",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/viewjob?id=15283315&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор системный Установка, настройка кассового оборудования Установка, настройка оргтехники для сотрудников магазинов и офиса Проверка и поддержание технического состояния IT оборудования в рабочем состоянии ... От 2 000 BYN",
+   "keySkills": []
+  },
+  "bm:15808522": {
+   "id": "bm:15808522",
+   "source": "belmeta.com",
+   "name": "Инженер-программист (ведущий)",
+   "company": "Белгослес",
+   "area": "Минск",
+   "salaryFrom": 2167,
+   "salaryTo": 6499,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15808522&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "API",
+    "JavaScript",
+    "Next.js",
+    "Node.js",
+    "PostgreSQL",
+    "React",
+    "SQL",
+    "TypeScript"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист (ведущий) Выплаты согласно коллективному договору и др. Основной стек: - TypeScript, Node.js — серверная часть и API. - React, Next.js — интерфейс системы. - PostgreSQL, SQL — проектирование базы, сложные ... 2 167 - 6 499 BYN",
+   "keySkills": []
+  },
+  "bm:13480940": {
+   "id": "bm:13480940",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Евроопт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/viewjob?id=13480940&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист Проектирование, разработка ПО на базе платформы 1С 8 х Разработка обменов данными, механизмов интеграции Разработка проектной документации (технические задания,спецификации) От 3 лет программирование ...",
+   "keySkills": []
+  },
+  "bm:14576524": {
+   "id": "bm:14576524",
+   "source": "belmeta.com",
+   "name": "Системный аналитик",
+   "company": "Евроопт",
+   "area": "Минск",
+   "salaryFrom": 4000,
+   "salaryTo": 6500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/viewjob?id=14576524&src=js",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "system-analyst"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "API"
+   ],
+   "english": null,
+   "descSnippet": "Системный аналитик Обязанности Выявлять потребности бизнеса, анализировать их и разрабатывать предложения по улучшению системы Составлять требования к доработке POS-систем Описывать новые методы API и изменения в ... 4 000 - 6 500 BYN",
+   "keySkills": []
+  },
+  "bm:14817818": {
+   "id": "bm:14817818",
+   "source": "belmeta.com",
+   "name": "Ведущий инженер-программист",
+   "company": "Евроопт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/viewjob?id=14817818&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Ведущий инженер-программист Разрабатывать и сопровождать приложения класса ERP, WMS, CRM, POS Проектировать и исследовать архитектуру для новых требований бизнеса Интегрировать внутренние и внешние системы Оптимизировать ...",
+   "keySkills": []
+  },
+  "bm:15796614": {
+   "id": "bm:15796614",
+   "source": "belmeta.com",
+   "name": "SQL-разработчик/Администратор баз данных",
+   "company": "Мегатоп",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-06",
+   "url": "https://belmeta.com/jobdesc?id=15796614&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "SQL",
+    "SQL Server"
+   ],
+   "english": null,
+   "descSnippet": "SQL-разработчик/Администратор баз данных Компания Megatop в связи с расширением направления приглашает SQL-разработчика. Обязанности: Разработка и сопровождение SQL-решений на базе MS SQL Server и ClickHouse. Проектирование структур баз ...",
+   "keySkills": []
+  },
+  "bm:15806512": {
+   "id": "bm:15806512",
+   "source": "belmeta.com",
+   "name": "Системный администратор",
+   "company": "Единый информационный расчетно-кассовый центр",
+   "area": "Гродно",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-04",
+   "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
+   "entry": true,
+   "entryReason": "filter:no_experience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор Обязанности: обеспечение бесперебойной работы ИТ-инфраструктуры; обеспечение сетевой безопасности, резервного копирования; установка и настройка Windows 10, Windows 11, MS Office и другого ПО ... 2 000 BYN",
    "keySkills": []
   }
  }

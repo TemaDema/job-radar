@@ -62,6 +62,8 @@ const SOURCE_LABEL = {
   "rabota.by": "rabota.by",
   telegram: "Telegram",
   linkedin: "LinkedIn",
+  "praca.by": "praca.by",
+  "belmeta.com": "belmeta.com",
 };
 
 function readDailySeries(limit = 14) {

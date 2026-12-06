@@ -1,18 +1,76 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T05:31:14.754Z",
+  "generatedAt": "2026-12-06T11:45:32.909Z",
   "sources": [
-    "rabota.by",
-    "telegram",
-    "linkedin"
+    "praca.by",
+    "belmeta.com"
   ],
-  "newTotal": 0,
-  "newEntry": 0,
+  "newTotal": 52,
+  "newEntry": 11,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 0,
-  "bySource": {},
-  "byTrack": {},
-  "topSkills": {},
-  "topCompanies": {}
+  "remoteEntry": 1,
+  "withSalary": 7,
+  "bySource": {
+    "praca.by": 32,
+    "belmeta.com": 20
+  },
+  "byTrack": {
+    "Стажировки": {
+      "count": 4,
+      "strict": 4,
+      "salaryMedian": 858,
+      "withSalary": 1
+    },
+    "1С / ERP": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": 3000,
+      "withSalary": 1
+    },
+    "Frontend / JS": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1600,
+      "withSalary": 1
+    },
+    "Backend / Python": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1900,
+      "withSalary": 1
+    },
+    "QA / Тестирование": {
+      "count": 2,
+      "strict": 1,
+      "salaryMedian": 1550,
+      "withSalary": 1
+    },
+    "Администрирование": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 1650,
+      "withSalary": 2
+    }
+  },
+  "topSkills": {
+    "1С": 2,
+    "Python": 2,
+    "QA": 2,
+    "JavaScript": 1,
+    "API": 1,
+    "REST": 1,
+    "PowerShell": 1
+  },
+  "topCompanies": {
+    "ООО \"АндерсенБел\"": 2,
+    "ООО \"БелХард Программинг\"": 1,
+    "ЗАО \"БелХард Групп\"": 1,
+    "ООО \"ПКБ \"Витебск\"": 1,
+    "ООО \"Евро-офис Гомель\"": 1,
+    "ООО \"ПрограМир\"": 1,
+    "ООО \"Технологии пользовательских интерфейсов\"": 1,
+    "Гомельская городская клиническая поликлиника № 11": 1,
+    "Финмаркет Софт": 1,
+    "Единый информационный расчетно-кассовый центр": 1
+  }
 }

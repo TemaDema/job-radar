@@ -108,6 +108,8 @@ const SOURCE_LABEL = {
   "rabota.by": "rabota.by",
   telegram: "Telegram",
   linkedin: "LinkedIn",
+  "praca.by": "praca.by",
+  "belmeta.com": "belmeta.com",
 };
 const bySource = countBy(cur, (v) => v.source || "rabota.by");
 const sourceText = bySource

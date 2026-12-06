@@ -10,8 +10,8 @@
   "maxDescriptionsPerRun": 40,
   "exportDays": 7,
   "recommendDays": 14,
-  "coordinationWindowMinutes": 240,
-  "sources": ["rabota.by", "telegram", "linkedin"],
+  "coordinationWindowMinutes": 900,
+  "sources": ["rabota.by", "telegram", "linkedin", "praca.by", "belmeta.com"],
   "telegram": {
     "channels": ["team_inno_jobs", "jobforjunior", "forallqa"],
     "maxPostsPerChannel": 40,
@@ -27,6 +27,40 @@
     "maxKeywordsPerRun": 3,
     "maxPerRun": 40,
     "delayMs": 3000
+  },
+  "praca": {
+    "enabled": true,
+    "delayMs": 1500,
+    "maxPerRun": 150,
+    "professions": [
+      { "slug": "programmist", "track": "Разработка (общее)" },
+      { "slug": "inzhener-programmist", "track": "Backend / другое" },
+      { "slug": "programmist-1s", "track": "1С / ERP" },
+      { "slug": "c-developer", "track": "Backend / .NET" },
+      { "slug": "full-stack-razrabotchik", "track": "Разработка (общее)" },
+      { "slug": "backend-razrabotcik", "track": "Backend / другое" },
+      { "slug": "javascript-programmist", "track": "Frontend / JS" },
+      { "slug": "html-verstalshchik", "track": "Frontend / JS" },
+      { "slug": "mobile-developer", "track": "Разработка (общее)" },
+      { "slug": "qa-inzhener", "track": "QA / Тестирование" },
+      { "slug": "spetsialist-po-testirovaniyu-po-testirovshchik", "track": "QA / Тестирование" },
+      { "slug": "test-automation-engineer", "track": "QA / Тестирование" },
+      { "slug": "biznes-analitik-sistemnyy-analitik", "track": "Аналитика" },
+      { "slug": "analitik", "track": "Аналитика" },
+      { "slug": "sistemnyj-administrator", "track": "Администрирование" },
+      { "slug": "administrator-sistemnyy", "track": "Администрирование" },
+      { "slug": "devops-engineer", "track": "DevOps / Cloud" },
+      { "slug": "ui-ux-dizajner", "track": "UI/UX дизайн" }
+    ]
+  },
+  "belmeta": {
+    "enabled": true,
+    "queries": ["qa", "тестировщик", "junior developer", "python", "javascript", "стажер", "аналитик"],
+    "maxQueriesPerRun": 3,
+    "periodDays": 7,
+    "maxPerRun": 60,
+    "delayMs": 3000,
+    "noExperiencePass": true
   },
   "profile": {
     "directions": ["QA / тестирование", "Разработка"],

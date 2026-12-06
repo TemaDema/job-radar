@@ -84,6 +84,7 @@ export function isNonJobTitle(title) {
 const CURRENCY_MAP = {
   byn: "BYN",
   руб: "BYN",
+  "р": "BYN",
   "р.": "BYN",
   usd: "USD",
   $: "USD",
@@ -105,7 +106,8 @@ export function parseSalary(text) {
   const prefix = m[1];
   const first = toNum(m[2]);
   const second = m[3] ? toNum(m[3]) : null;
-  const currency = CURRENCY_MAP[m[4].toLowerCase()] || null;
+  const currencyKey = m[4].toLowerCase().replace(/\.+$/, "");
+  const currency = CURRENCY_MAP[currencyKey] || null;
 
   let from = null;
   let to = null;

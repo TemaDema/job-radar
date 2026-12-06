@@ -28,6 +28,8 @@ import {
 } from "../lib.mjs";
 import { collectTelegram } from "../sources/telegram.mjs";
 import { collectLinkedIn } from "../sources/linkedin.mjs";
+import { collectPraca } from "../sources/praca.mjs";
+import { collectBelmeta } from "../sources/belmeta.mjs";
 import { generateExports } from "./export.mjs";
 import {
   runEnv,
@@ -331,6 +333,28 @@ if (runSources.includes("linkedin")) {
     log(`linkedin: ERROR ${e.message}`);
   }
 }
+if (runSources.includes("praca.by")) {
+  try {
+    const { items, ok } = await collectPraca(cfg, cfg.queries);
+    external.push(...items);
+    (ok ? sourcesOk : sourcesFailed).push("praca.by");
+    log(`praca.by: collected=${items.length} ok=${ok}`);
+  } catch (e) {
+    sourcesFailed.push("praca.by");
+    log(`praca.by: ERROR ${e.message}`);
+  }
+}
+if (runSources.includes("belmeta.com")) {
+  try {
+    const { items, ok } = await collectBelmeta(cfg, cfg.queries);
+    external.push(...items);
+    (ok ? sourcesOk : sourcesFailed).push("belmeta.com");
+    log(`belmeta.com: collected=${items.length} ok=${ok}`);
+  } catch (e) {
+    sourcesFailed.push("belmeta.com");
+    log(`belmeta.com: ERROR ${e.message}`);
+  }
+}
 
 let externalNew = 0;
 for (const v of external) {
@@ -436,6 +460,8 @@ const SOURCE_LABEL = {
   "rabota.by": "rabota.by",
   telegram: "Telegram",
   linkedin: "LinkedIn",
+  "praca.by": "praca.by",
+  "belmeta.com": "belmeta.com",
 };
 
 const sourceCounts = new Map();
@@ -559,7 +585,7 @@ if (todaysEntry.length > MAX_SHOWN) {
 const externalToday = todays.filter((v) => v.source && v.source !== "rabota.by");
 const externalNotEntry = externalToday.filter((v) => !v.entry);
 if (externalNotEntry.length) {
-  lines.push("## Внешние источники — прочие вакансии (Telegram / LinkedIn)");
+  lines.push("## Внешние источники — прочие вакансии");
   lines.push("");
   lines.push(
     `_${externalNotEntry.length} шт. без явного entry-маркера — просмотрите вручную, часть может подойти._`
@@ -567,7 +593,10 @@ if (externalNotEntry.length) {
   lines.push("");
   const MAX_EXT = 40;
   for (const v of externalNotEntry.slice(0, MAX_EXT)) {
-    const badge = v.source === "telegram" ? "TG" : "LI";
+    const badge =
+      { telegram: "TG", linkedin: "LI", "praca.by": "PR", "belmeta.com": "BM" }[
+        v.source
+      ] || "EXT";
     const bits = [
       v.company,
       v.area || null,
