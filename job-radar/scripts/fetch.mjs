@@ -46,6 +46,76 @@ import {
 const cfg = loadConfig();
 ensureDirs();
 
+/* ------------------------------------------------------------------ */
+/* Run lock: не даём двум запускам (Планировщик + старое расписание)   */
+/* собирать данные одновременно и конфликтовать при push.              */
+/* ------------------------------------------------------------------ */
+
+const LOCK_PATH = path.join(ROOT, "data", ".run.lock");
+const LOCK_TTL_MIN = 120;
+
+function pidAlive(pid) {
+  if (!pid) return false;
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function acquireRunLock() {
+  const tryAcquire = () => {
+    const fd = fs.openSync(LOCK_PATH, "wx");
+    fs.writeFileSync(
+      fd,
+      JSON.stringify({ pid: process.pid, at: new Date().toISOString() })
+    );
+    fs.closeSync(fd);
+  };
+
+  try {
+    tryAcquire();
+    return true;
+  } catch (e) {
+    if (e.code !== "EEXIST") throw e;
+  }
+
+  // Замок уже есть: снимаем, если он старый или процесс-владелец умер.
+  let stale = false;
+  try {
+    const stat = fs.statSync(LOCK_PATH);
+    const ageMin = (Date.now() - stat.mtimeMs) / 60000;
+    let owner = null;
+    try {
+      owner = JSON.parse(
+        fs.readFileSync(LOCK_PATH, "utf8").replace(/^\uFEFF/, "")
+      );
+    } catch {}
+    stale = ageMin > LOCK_TTL_MIN || !pidAlive(owner?.pid);
+    if (stale) {
+      log(`run lock: снимаю устаревший (pid ${owner?.pid ?? "?"}, ${Math.round(ageMin)} мин)`);
+      fs.unlinkSync(LOCK_PATH);
+      tryAcquire();
+      return true;
+    }
+    log(
+      `run lock: уже идёт другой запуск (pid ${owner?.pid ?? "?"}, ${Math.round(ageMin)} мин) — выхожу`
+    );
+    return false;
+  } catch (e) {
+    log(`run lock: ERROR ${e.message}`);
+    return false;
+  }
+}
+
+if (!acquireRunLock()) process.exit(0);
+process.on("exit", () => {
+  try {
+    fs.unlinkSync(LOCK_PATH);
+  } catch {}
+});
+
 const today = dateKey();
 const startedAt = new Date();
 const env = runEnv();
