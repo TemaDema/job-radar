@@ -1,0 +1,724 @@
+{
+  "week": "2026-W50",
+  "window": {
+    "start": "2026-12-01",
+    "end": "2026-12-07",
+    "days": 7,
+    "prevStart": "2026-11-24",
+    "prevEnd": "2026-11-30"
+  },
+  "totals": {
+    "newAll": 208,
+    "newEntry": 46,
+    "prevAll": 355,
+    "prevEntry": 52,
+    "strictNoExperience": 37,
+    "remote": 11,
+    "withSalary": 17,
+    "marketEntryShare": 22,
+    "bySource": {
+      "rabota.by": 122,
+      "belmeta.com": 34,
+      "praca.by": 33,
+      "linkedin": 10,
+      "telegram": 9
+    }
+  },
+  "byTrack": {
+    "Backend / Python": {
+      "newAll": 6,
+      "newEntry": 2,
+      "prevEntry": 1,
+      "salary": {
+        "n": 1,
+        "median": 1900,
+        "p25": 1900,
+        "p75": 1900,
+        "min": 1900,
+        "max": 1900
+      }
+    },
+    "Frontend / JS": {
+      "newAll": 9,
+      "newEntry": 3,
+      "prevEntry": 2,
+      "salary": {
+        "n": 1,
+        "median": 1600,
+        "p25": 1600,
+        "p75": 1600,
+        "min": 1600,
+        "max": 1600
+      }
+    },
+    "Backend / Java": {
+      "newAll": 4,
+      "newEntry": 1,
+      "prevEntry": 2,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / .NET": {
+      "newAll": 5,
+      "newEntry": 2,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / PHP": {
+      "newAll": 3,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "QA / Тестирование": {
+      "newAll": 13,
+      "newEntry": 6,
+      "prevEntry": 8,
+      "salary": {
+        "n": 3,
+        "median": 1550,
+        "p25": 1550,
+        "p75": 3000,
+        "min": 1550,
+        "max": 3000
+      }
+    },
+    "Аналитика": {
+      "newAll": 31,
+      "newEntry": 1,
+      "prevEntry": 1,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Data / ML": {
+      "newAll": 3,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Администрирование": {
+      "newAll": 30,
+      "newEntry": 4,
+      "prevEntry": 3,
+      "salary": {
+        "n": 4,
+        "median": 2075,
+        "p25": 2000,
+        "p75": 2150,
+        "min": 1300,
+        "max": 2600
+      }
+    },
+    "Поддержка / Helpdesk": {
+      "newAll": 6,
+      "newEntry": 2,
+      "prevEntry": 6,
+      "salary": {
+        "n": 1,
+        "median": 1700,
+        "p25": 1700,
+        "p75": 1700,
+        "min": 1700,
+        "max": 1700
+      }
+    },
+    "DevOps / Cloud": {
+      "newAll": 5,
+      "newEntry": 0,
+      "prevEntry": 2,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "1С / ERP": {
+      "newAll": 12,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 1,
+        "median": 3000,
+        "p25": 3000,
+        "p75": 3000,
+        "min": 3000,
+        "max": 3000
+      }
+    },
+    "Backend / другое": {
+      "newAll": 20,
+      "newEntry": 0,
+      "prevEntry": 2,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Стажировки": {
+      "newAll": 10,
+      "newEntry": 10,
+      "prevEntry": 7,
+      "salary": {
+        "n": 2,
+        "median": 929,
+        "p25": 858,
+        "p75": 1000,
+        "min": 858,
+        "max": 1000
+      }
+    },
+    "Junior": {
+      "newAll": 5,
+      "newEntry": 5,
+      "prevEntry": 12,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Разработка (общее)": {
+      "newAll": 19,
+      "newEntry": 7,
+      "prevEntry": 2,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Telegram / чаты": {
+      "newAll": 2,
+      "newEntry": 2,
+      "prevEntry": 2,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "LinkedIn": {
+      "newAll": 8,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Другое": {
+      "newAll": 17,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    }
+  },
+  "topSkills": [
+    {
+      "name": "SQL",
+      "count": 11,
+      "prev": 5
+    },
+    {
+      "name": "JavaScript",
+      "count": 10,
+      "prev": 5
+    },
+    {
+      "name": "Git",
+      "count": 10,
+      "prev": 7
+    },
+    {
+      "name": "REST",
+      "count": 9,
+      "prev": 3
+    },
+    {
+      "name": "Python",
+      "count": 8,
+      "prev": 6
+    },
+    {
+      "name": "API",
+      "count": 8,
+      "prev": 5
+    },
+    {
+      "name": "Machine Learning",
+      "count": 7,
+      "prev": 4
+    },
+    {
+      "name": "QA",
+      "count": 7,
+      "prev": 9
+    },
+    {
+      "name": "Docker",
+      "count": 6,
+      "prev": 4
+    },
+    {
+      "name": "React",
+      "count": 6,
+      "prev": 1
+    },
+    {
+      "name": "Node.js",
+      "count": 5,
+      "prev": 2
+    },
+    {
+      "name": "CI/CD",
+      "count": 4,
+      "prev": 5
+    },
+    {
+      "name": "PostgreSQL",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "Angular",
+      "count": 4,
+      "prev": 0
+    },
+    {
+      "name": "TypeScript",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "Vue",
+      "count": 4,
+      "prev": 0
+    },
+    {
+      "name": "HTTP",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "C#",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "Java",
+      "count": 4,
+      "prev": 5
+    },
+    {
+      "name": "GCP",
+      "count": 3,
+      "prev": 2
+    },
+    {
+      "name": "MySQL",
+      "count": 3,
+      "prev": 2
+    },
+    {
+      "name": "CSS",
+      "count": 3,
+      "prev": 0
+    },
+    {
+      "name": "HTML",
+      "count": 3,
+      "prev": 0
+    },
+    {
+      "name": "Django",
+      "count": 3,
+      "prev": 0
+    },
+    {
+      "name": "FastAPI",
+      "count": 3,
+      "prev": 1
+    },
+    {
+      "name": "Agile",
+      "count": 3,
+      "prev": 2
+    },
+    {
+      "name": "1С",
+      "count": 3,
+      "prev": 1
+    },
+    {
+      "name": ".NET",
+      "count": 3,
+      "prev": 1
+    },
+    {
+      "name": "AWS",
+      "count": 2,
+      "prev": 2
+    },
+    {
+      "name": "Azure",
+      "count": 2,
+      "prev": 1
+    }
+  ],
+  "topCompanies": [
+    [
+      "Team.Inno / Фабрика инноваций и решений",
+      7
+    ],
+    [
+      "@jobforjunior",
+      6
+    ],
+    [
+      "Aston",
+      3
+    ],
+    [
+      "Andersen",
+      3
+    ],
+    [
+      "Финмаркет Софт",
+      2
+    ],
+    [
+      "Брайт Эйдженси",
+      2
+    ],
+    [
+      "IDT Technologies",
+      2
+    ],
+    [
+      "ООО \"АндерсенБел\"",
+      2
+    ],
+    [
+      "Белгазпромбанк",
+      1
+    ],
+    [
+      "Горбунов Валерий Геннадьевич",
+      1
+    ],
+    [
+      "Управляющая компания Легарис",
+      1
+    ],
+    [
+      "Воронов Егор Олегович",
+      1
+    ]
+  ],
+  "formats": [
+    [
+      "ON_SITE",
+      22
+    ],
+    [
+      "HYBRID",
+      12
+    ],
+    [
+      "REMOTE",
+      11
+    ],
+    [
+      "FIELD_WORK",
+      1
+    ]
+  ],
+  "experienceDist": [
+    [
+      "без опыта",
+      37
+    ],
+    [
+      "1–3 года",
+      1
+    ]
+  ],
+  "topVacancies": [
+    {
+      "id": "140061435",
+      "name": "Тестировщик ПО (Junior QA)",
+      "company": "Управляющая компания Легарис",
+      "area": "Барановичи",
+      "salary": "от 3 000 BYN",
+      "salaryMid": 3000,
+      "url": "https://rabota.by/vacancy/140061435",
+      "skills": [
+        "CSS",
+        "DevTools",
+        "HTML",
+        "HTTP",
+        "Manual QA",
+        "QA"
+      ],
+      "formats": [
+        "REMOTE",
+        "HYBRID"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-02T08:50:06.866+03:00"
+    },
+    {
+      "id": "praca:566358",
+      "name": "Программист 1С",
+      "company": "ООО \"ПКБ \"Витебск\"",
+      "area": "Витебск",
+      "salary": "2 000–4 000 BYN",
+      "salaryMid": 3000,
+      "url": "https://praca.by/vacancy/566358/",
+      "skills": [
+        "1С"
+      ],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": null,
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "140111247",
+      "name": "Администратор компьютерного сервиса",
+      "company": "Давидович Евгений Николаевич",
+      "area": "Брест",
+      "salary": "2 200–3 000 BYN",
+      "salaryMid": 2600,
+      "url": "https://rabota.by/vacancy/140111247",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-03T11:11:30.198+03:00"
+    },
+    {
+      "id": "140125718",
+      "name": "Системный администратор",
+      "company": "Доктор Сервер",
+      "area": "Минск",
+      "salary": "от 2 150 BYN",
+      "salaryMid": 2150,
+      "url": "https://rabota.by/vacancy/140125718",
+      "skills": [],
+      "formats": [
+        "FIELD_WORK"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-06T16:17:34.318+03:00"
+    },
+    {
+      "id": "bm:15806512",
+      "name": "Системный администратор",
+      "company": "Единый информационный расчетно-кассовый центр",
+      "area": "Гродно",
+      "salary": "от 2 000 BYN",
+      "salaryMid": 2000,
+      "url": "https://belmeta.com/jobdesc?id=15806512&src=js",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "praca:744974",
+      "name": "Junior Developer (Backend)",
+      "company": "ООО \"Технологии пользовательских интерфейсов\"",
+      "area": "Минск",
+      "salary": "от 1 900 BYN",
+      "salaryMid": 1900,
+      "url": "https://praca.by/vacancy/744974/",
+      "skills": [
+        "API",
+        "Python",
+        "REST"
+      ],
+      "formats": [
+        "REMOTE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "140122899",
+      "name": "Специалист по технической поддержке",
+      "company": "Дарида, Частное предприятие",
+      "area": "Минск",
+      "salary": "от 1 700 BYN",
+      "salaryMid": 1700,
+      "url": "https://rabota.by/vacancy/140122899",
+      "skills": [
+        "1С",
+        "Excel"
+      ],
+      "formats": [
+        "HYBRID"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-03T15:13:00.994+03:00"
+    },
+    {
+      "id": "praca:734784",
+      "name": "JavaScript-разработчик (стажировка)",
+      "company": "ООО \"АндерсенБел\"",
+      "area": "Гомель",
+      "salary": "до 1 600 BYN",
+      "salaryMid": 1600,
+      "url": "https://praca.by/vacancy/734784/",
+      "skills": [
+        "JavaScript"
+      ],
+      "formats": [],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "140151604",
+      "name": "QA Automation Trainee",
+      "company": "Andersen",
+      "area": "Минск",
+      "salary": "1 550–1 550 BYN",
+      "salaryMid": 1550,
+      "url": "https://rabota.by/vacancy/140151604",
+      "skills": [
+        "C#",
+        "CI/CD",
+        "Java",
+        "JavaScript",
+        "Python",
+        "QA"
+      ],
+      "formats": [
+        "ON_SITE",
+        "REMOTE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-04T12:54:07.495+03:00"
+    },
+    {
+      "id": "praca:734771",
+      "name": "Инженер по мануальному тестированию (стажировка)",
+      "company": "ООО \"АндерсенБел\"",
+      "area": "Гомель",
+      "salary": "до 1 550 BYN",
+      "salaryMid": 1550,
+      "url": "https://praca.by/vacancy/734771/",
+      "skills": [
+        "QA"
+      ],
+      "formats": [],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "praca:726460",
+      "name": "Администратор сетей",
+      "company": "Гомельская городская клиническая поликлиника № 11",
+      "area": "Гомель",
+      "salary": "1 200–1 400 BYN",
+      "salaryMid": 1300,
+      "url": "https://praca.by/vacancy/726460/",
+      "skills": [],
+      "formats": [],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "140163745",
+      "name": "Менеджер проектов в направлении кибербезопасности (intern)",
+      "company": "Andersen",
+      "area": "Минск",
+      "salary": "от 1 000 BYN",
+      "salaryMid": 1000,
+      "url": "https://rabota.by/vacancy/140163745",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-04T17:30:08.601+03:00"
+    },
+    {
+      "id": "praca:723551",
+      "name": "Техник-программист (стажер)",
+      "company": "ООО \"Евро-офис Гомель\"",
+      "area": "Гомель",
+      "salary": "858–858 BYN",
+      "salaryMid": 858,
+      "url": "https://praca.by/vacancy/723551/",
+      "skills": [],
+      "formats": [],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-07"
+    }
+  ]
+}
