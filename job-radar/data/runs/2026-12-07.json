@@ -3,7 +3,7 @@
   "runs": [
     {
       "env": "ci",
-      "at": "2026-12-06T23:39:05.723Z",
+      "at": "2026-12-07T17:32:37.587Z",
       "sourcesOk": [
         "rabota.by",
         "telegram",
@@ -13,8 +13,8 @@
       "sourcesFailed": [
         "linkedin"
       ],
-      "newTotal": 2,
-      "newEntry": 0,
+      "newTotal": 50,
+      "newEntry": 11,
       "captcha": false
     }
   ]

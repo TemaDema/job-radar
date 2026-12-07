@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T23:39:05.723Z",
+  "generatedAt": "2026-12-07T17:32:37.586Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,16 +8,74 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 2,
-  "newEntry": 0,
+  "newTotal": 50,
+  "newEntry": 11,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 0,
+  "remoteEntry": 4,
+  "withSalary": 2,
   "bySource": {
+    "rabota.by": 34,
     "praca.by": 1,
-    "belmeta.com": 1
+    "belmeta.com": 14,
+    "telegram": 1
   },
-  "byTrack": {},
-  "topSkills": {},
-  "topCompanies": {}
+  "byTrack": {
+    "Разработка (общее)": {
+      "count": 4,
+      "strict": 4,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / .NET": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Стажировки": {
+      "count": 3,
+      "strict": 3,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / Java": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Git": 6,
+    "REST": 6,
+    "SQL": 5,
+    "API": 5,
+    "React": 4,
+    ".NET": 3,
+    "C#": 3,
+    "Java": 3,
+    "Angular": 2,
+    "CI/CD": 2,
+    "JavaScript": 2,
+    "Machine Learning": 2,
+    "Agile": 2,
+    "Docker": 2,
+    "Vue": 1
+  },
+  "topCompanies": {
+    "Брайт Эйдженси": 2,
+    "Team.Inno / Фабрика инноваций и решений": 2,
+    "IDT Technologies": 2,
+    "Белгазпромбанк": 1,
+    "Модсен // MODSEN": 1,
+    "Aston": 1,
+    "Новера девелоп": 1,
+    "@jobforjunior": 1
+  }
 }
