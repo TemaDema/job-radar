@@ -30,6 +30,8 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -51,22 +53,26 @@ jobs:
           node job-radar/scripts/render-market.mjs
 
       - name: Commit results
+        id: commit
         run: |
           git config user.name "job-radar-bot"
           git config user.email "actions@users.noreply.github.com"
           git add job-radar/data job-radar/reports
           if git diff --cached --quiet; then
             echo "No changes to commit"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "job-radar: $(date -u +%F)"
             git pull --rebase origin main
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
   # Публикация встроена в этот же workflow: коммиты, сделанные через
   # GITHUB_TOKEN, не запускают другие workflow (pages.yml) по push.
   deploy:
     needs: run
+    if: needs.run.outputs.changed == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
