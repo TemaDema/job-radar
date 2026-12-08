@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T00:48:23.198Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 6,
+  "newEntry": 1,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 1,
+    "belmeta.com": 5
+  },
+  "byTrack": {
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": 3000,
+      "withSalary": 1
+    }
+  },
+  "topSkills": {
+    "Manual QA": 1,
+    "QA": 1
+  },
+  "topCompanies": {
+    "Управляющая компания Легарис": 1
+  }
+}

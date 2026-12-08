@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-07T17:59:52.822Z",
+  "generatedAt": "2026-12-08T00:48:23.209Z",
   "window": {
-    "start": "2026-11-24",
-    "end": "2026-12-07",
+    "start": "2026-11-25",
+    "end": "2026-12-08",
     "days": 14
   },
-  "sample": 563,
+  "sample": 569,
   "top": {
     "track": "QA / Тестирование",
-    "score": 62.2,
+    "score": 66.4,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
     "category": "qa",
-    "entry": 14,
+    "entry": 15,
     "strict": 9,
-    "total": 47,
+    "total": 51,
     "remote": 5,
-    "remotePct": 36,
-    "withSalary": 5,
-    "salaryMedian": 1550,
+    "remotePct": 33,
+    "withSalary": 6,
+    "salaryMedian": 2025,
     "salaryP25": 1550,
-    "salaryP75": 2500,
+    "salaryP75": 3000,
     "learnSkills": [
       "QA",
       "тест-кейсы",
@@ -31,10 +31,10 @@
       "Postman"
     ],
     "reasons": [
-      "14 entry-level вакансий за 14 дн.",
+      "15 entry-level вакансий за 14 дн.",
       "9 строго «без опыта»",
-      "удалёнка в 36%",
-      "медиана 1 550 BYN (n=5)",
+      "удалёнка в 33%",
+      "медиана 2 025 BYN (n=6)",
       "типичный срок входа: 3–6 месяцев"
     ],
     "vacancies": [
@@ -76,7 +76,7 @@
     "category": "analytics",
     "entry": 19,
     "strict": 15,
-    "total": 97,
+    "total": 99,
     "remote": 4,
     "remotePct": 21,
     "withSalary": 3,
@@ -192,20 +192,20 @@
   "ranked": [
     {
       "track": "QA / Тестирование",
-      "score": 62.2,
+      "score": 66.4,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
       "category": "qa",
-      "entry": 14,
+      "entry": 15,
       "strict": 9,
-      "total": 47,
+      "total": 51,
       "remote": 5,
-      "remotePct": 36,
-      "withSalary": 5,
-      "salaryMedian": 1550,
+      "remotePct": 33,
+      "withSalary": 6,
+      "salaryMedian": 2025,
       "salaryP25": 1550,
-      "salaryP75": 2500,
+      "salaryP75": 3000,
       "learnSkills": [
         "QA",
         "тест-кейсы",
@@ -215,10 +215,10 @@
         "Postman"
       ],
       "reasons": [
-        "14 entry-level вакансий за 14 дн.",
+        "15 entry-level вакансий за 14 дн.",
         "9 строго «без опыта»",
-        "удалёнка в 36%",
-        "медиана 1 550 BYN (n=5)",
+        "удалёнка в 33%",
+        "медиана 2 025 BYN (n=6)",
         "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
@@ -260,7 +260,7 @@
       "category": "analytics",
       "entry": 19,
       "strict": 15,
-      "total": 97,
+      "total": 99,
       "remote": 4,
       "remotePct": 21,
       "withSalary": 3,

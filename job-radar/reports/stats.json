@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-07T17:59:52.831Z",
+  "generatedAt": "2026-12-08T00:48:23.216Z",
   "lastRun": "2026-12-07T17:59:44.776Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-07",
+    "start": "2026-12-02",
+    "end": "2026-12-08",
     "days": 7
   },
-  "totalInStore": 563,
-  "newAll": 208,
+  "totalInStore": 569,
+  "newAll": 211,
   "newEntry": 46,
-  "strictNoExperience": 37,
-  "remote": 11,
+  "strictNoExperience": 36,
+  "remote": 10,
   "withSalary": 17,
   "bySource": {
-    "rabota.by": 122,
-    "belmeta.com": 34,
+    "rabota.by": 121,
+    "belmeta.com": 39,
     "praca.by": 33,
-    "linkedin": 10,
-    "telegram": 9
+    "telegram": 9,
+    "linkedin": 9
   },
   "topSkills": {
     "SQL": 11,
@@ -27,9 +27,9 @@
     "Git": 10,
     "REST": 9,
     "Python": 8,
+    "QA": 8,
     "API": 8,
     "Machine Learning": 7,
-    "QA": 7,
     "Docker": 6,
     "React": 6,
     "Node.js": 5,
