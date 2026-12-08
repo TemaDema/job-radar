@@ -62,3 +62,39 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+
+  # Публикация встроена в этот же workflow: коммиты, сделанные через
+  # GITHUB_TOKEN, не запускают другие workflow (pages.yml) по push.
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Prepare site
+        run: cp job-radar/reports/dashboard.html job-radar/reports/index.html
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: job-radar/reports
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
