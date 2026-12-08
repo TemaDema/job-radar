@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T22:06:39.761Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 31,
+  "newEntry": 11,
+  "searchErrors": 0,
+  "remoteEntry": 3,
+  "withSalary": 8,
+  "bySource": {
+    "rabota.by": 30,
+    "praca.by": 1
+  },
+  "byTrack": {
+    "Стажировки": {
+      "count": 6,
+      "strict": 6,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2000,
+      "withSalary": 1
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Аналитика": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2000,
+      "withSalary": 1
+    },
+    "Frontend / JS": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Git": 4,
+    "SQL": 3,
+    "QA": 2,
+    "Excel": 2,
+    "API": 2,
+    "Docker": 2,
+    "Linux": 2,
+    "REST": 2,
+    "Scrum": 2,
+    "Android": 2,
+    "Agile": 1,
+    "Go": 1,
+    "CSS": 1,
+    "DevTools": 1,
+    "Grafana": 1
+  },
+  "topCompanies": {
+    "IDT Technologies": 5,
+    "Брайт Эйдженси": 1,
+    "ВиПи Е-Ком": 1,
+    "СтаркГеймз": 1,
+    "Aston": 1,
+    "Брестский мясокомбинат": 1,
+    "Айдолон": 1
+  }
+}
