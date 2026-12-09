@@ -19,13 +19,18 @@
     },
     {
       "env": "ci",
-      "at": "2026-12-09T02:53:28.800Z",
-      "sourcesOk": [],
+      "at": "2026-12-09T19:26:35.551Z",
+      "sourcesOk": [
+        "rabota.by",
+        "telegram",
+        "praca.by",
+        "belmeta.com"
+      ],
       "sourcesFailed": [
         "linkedin"
       ],
-      "newTotal": 31,
-      "newEntry": 11,
+      "newTotal": 72,
+      "newEntry": 22,
       "captcha": false
     }
   ]

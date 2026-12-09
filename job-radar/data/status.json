@@ -1,17 +1,26 @@
 {
-  "lastRunAt": "2026-12-09T02:53:28.394Z",
-  "lastSuccessAt": "2026-12-09T02:53:28.883Z",
+  "lastRunAt": "2026-12-09T19:24:14.936Z",
+  "lastSuccessAt": "2026-12-09T19:26:35.569Z",
   "today": "2026-12-09",
   "env": "ci",
   "sources": [
-    "linkedin"
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
   ],
-  "sourcesOk": [],
+  "sourcesOk": [
+    "rabota.by",
+    "telegram",
+    "praca.by",
+    "belmeta.com"
+  ],
   "sourcesFailed": [
     "linkedin"
   ],
-  "newTotal": 31,
-  "newEntry": 11,
+  "newTotal": 72,
+  "newEntry": 22,
   "searchErrors": 0,
   "captcha": false,
   "backfilled": 0,
@@ -467,6 +476,19 @@
       "today": "2026-12-09",
       "newTotal": 31,
       "newEntry": 11,
+      "sources": [
+        "rabota.by",
+        "telegram",
+        "linkedin",
+        "praca.by",
+        "belmeta.com"
+      ]
+    },
+    {
+      "at": "2026-12-09T19:26:35.569Z",
+      "today": "2026-12-09",
+      "newTotal": 72,
+      "newEntry": 22,
       "sources": [
         "rabota.by",
         "telegram",

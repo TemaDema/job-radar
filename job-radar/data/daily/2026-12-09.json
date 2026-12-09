@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T02:53:28.791Z",
+  "generatedAt": "2026-12-09T19:26:35.550Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,37 +8,40 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 31,
-  "newEntry": 11,
+  "newTotal": 72,
+  "newEntry": 22,
   "searchErrors": 0,
-  "remoteEntry": 3,
-  "withSalary": 8,
+  "remoteEntry": 6,
+  "withSalary": 11,
   "bySource": {
-    "rabota.by": 30,
-    "praca.by": 1
+    "rabota.by": 55,
+    "praca.by": 2,
+    "telegram": 5,
+    "linkedin": 4,
+    "belmeta.com": 6
   },
   "byTrack": {
     "Стажировки": {
-      "count": 6,
-      "strict": 6,
+      "count": 9,
+      "strict": 8,
       "salaryMedian": null,
       "withSalary": 0
     },
     "Поддержка / Helpdesk": {
-      "count": 1,
-      "strict": 1,
-      "salaryMedian": 2000,
-      "withSalary": 1
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 2250,
+      "withSalary": 2
     },
     "Junior": {
-      "count": 1,
+      "count": 2,
       "strict": 1,
       "salaryMedian": null,
       "withSalary": 0
     },
     "Аналитика": {
-      "count": 1,
-      "strict": 1,
+      "count": 3,
+      "strict": 2,
       "salaryMedian": 2000,
       "withSalary": 1
     },
@@ -49,36 +52,51 @@
       "withSalary": 0
     },
     "QA / Тестирование": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 1550,
+      "withSalary": 1
+    },
+    "Telegram / чаты": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "UI/UX дизайн": {
       "count": 1,
-      "strict": 1,
+      "strict": 0,
       "salaryMedian": null,
       "withSalary": 0
     }
   },
   "topSkills": {
-    "Git": 4,
-    "SQL": 3,
-    "QA": 2,
+    "Git": 5,
+    "SQL": 5,
+    "QA": 4,
+    "REST": 3,
+    "API": 3,
+    "Linux": 3,
+    "Agile": 2,
+    "JSON": 2,
     "Excel": 2,
-    "API": 2,
     "Docker": 2,
-    "Linux": 2,
-    "REST": 2,
-    "Scrum": 2,
-    "Android": 2,
-    "Agile": 1,
-    "Go": 1,
-    "CSS": 1,
-    "DevTools": 1,
-    "Grafana": 1
+    "JavaScript": 2,
+    "Node.js": 2,
+    "Confluence": 2,
+    "Jira": 2,
+    "Scrum": 2
   },
   "topCompanies": {
-    "IDT Technologies": 5,
-    "Брайт Эйдженси": 1,
+    "IDT Technologies": 6,
+    "@jobforjunior": 4,
+    "Брайт Эйдженси": 2,
     "ВиПи Е-Ком": 1,
     "СтаркГеймз": 1,
     "Aston": 1,
     "Брестский мясокомбинат": 1,
-    "Айдолон": 1
+    "Айдолон": 1,
+    "Центр банковских технологий": 1,
+    "ФП ТРЭЙД": 1
   }
 }
