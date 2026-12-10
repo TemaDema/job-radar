@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T21:20:42.457Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 35,
+  "newEntry": 3,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 0,
+  "bySource": {
+    "rabota.by": 25,
+    "telegram": 4,
+    "belmeta.com": 6
+  },
+  "byTrack": {
+    "Стажировки": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "QA": 1,
+    "Confluence": 1,
+    "HTTP": 1,
+    "Jira": 1
+  },
+  "topCompanies": {
+    "Брайт Эйдженси": 1,
+    "LeverX": 1,
+    "@jobforjunior": 1
+  }
+}
