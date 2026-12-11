@@ -2,17 +2,6 @@
   "date": "2026-12-11",
   "runs": [
     {
-      "env": "local",
-      "at": "2026-12-11T05:30:10.022Z",
-      "sourcesOk": [],
-      "sourcesFailed": [
-        "linkedin"
-      ],
-      "newTotal": 42,
-      "newEntry": 3,
-      "captcha": false
-    },
-    {
       "env": "ci",
       "at": "2026-12-11T08:40:03.987Z",
       "sourcesOk": [
@@ -21,6 +10,17 @@
         "praca.by",
         "belmeta.com"
       ],
+      "sourcesFailed": [
+        "linkedin"
+      ],
+      "newTotal": 42,
+      "newEntry": 3,
+      "captcha": false
+    },
+    {
+      "env": "local",
+      "at": "2026-12-11T09:00:06.807Z",
+      "sourcesOk": [],
       "sourcesFailed": [
         "linkedin"
       ],
