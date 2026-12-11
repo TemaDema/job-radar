@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T09:00:06.799Z",
+ "updatedAt": "2026-12-11T22:24:23.630Z",
  "vacancies": {
   "124768153": {
    "id": "124768153",
@@ -32,7 +32,7 @@
     "data-scientist"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -143,7 +143,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-04T17:04:54.667+03:00",
+   "publishedAt": "2026-12-11T14:35:17.376+03:00",
    "url": "https://rabota.by/vacancy/128906350",
    "tracks": [
     "Разработка (общее)"
@@ -152,7 +152,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -192,7 +192,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -231,7 +231,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -270,7 +270,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -409,7 +409,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -635,7 +635,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -674,7 +674,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -748,7 +748,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:41:26.397+03:00",
+   "publishedAt": "2026-12-11T15:41:26.397+03:00",
    "url": "https://rabota.by/vacancy/135319576",
    "tracks": [
     "Backend / Python",
@@ -761,7 +761,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1163,7 +1163,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T11:08:00.761+03:00",
+   "publishedAt": "2026-12-11T11:08:00.761+03:00",
    "url": "https://rabota.by/vacancy/136720246",
    "tracks": [
     "Администрирование"
@@ -1172,7 +1172,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1213,7 +1213,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1503,7 +1503,7 @@
     "data-scientist"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1543,7 +1543,89 @@
     "devops"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "137378807": {
+   "id": "137378807",
+   "source": "rabota.by",
+   "name": "DevOps инженер департамента информационных технологий",
+   "company": "Белгазпромбанк",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      114
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T16:10:40.460+03:00",
+   "url": "https://rabota.by/vacancy/137378807",
+   "tracks": [
+    "DevOps / Cloud"
+   ],
+   "queries": [
+    "devops"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "137384583": {
+   "id": "137384583",
+   "source": "rabota.by",
+   "name": ".NET Developer",
+   "company": "Team.Inno / Фабрика инноваций и решений",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:52:05.099+03:00",
+   "url": "https://rabota.by/vacancy/137384583",
+   "tracks": [
+    "Backend / .NET",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dotnet",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2060,6 +2142,46 @@
    "descSnippet": "",
    "keySkills": []
   },
+  "138408181": {
+   "id": "138408181",
+   "source": "rabota.by",
+   "name": "DevOps-инженер",
+   "company": "Научсофт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      113
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:24:06.255+03:00",
+   "url": "https://rabota.by/vacancy/138408181",
+   "tracks": [
+    "DevOps / Cloud"
+   ],
+   "queries": [
+    "devops"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
   "138442034": {
    "id": "138442034",
    "source": "rabota.by",
@@ -2092,7 +2214,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2122,7 +2244,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-10T09:12:43.380+03:00",
+   "publishedAt": "2026-12-11T09:45:25.123+03:00",
    "url": "https://rabota.by/vacancy/138458194",
    "tracks": [
     "Администрирование"
@@ -2131,7 +2253,47 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "138462123": {
+   "id": "138462123",
+   "source": "rabota.by",
+   "name": "Бизнес-аналитик (СМК)",
+   "company": "Группа Компаний Армтек. Офис",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T13:08:33.793+03:00",
+   "url": "https://rabota.by/vacancy/138462123",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2170,7 +2332,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2496,7 +2658,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2595,7 +2757,7 @@
     "support"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2638,7 +2800,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2718,7 +2880,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2951,7 +3113,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-09T09:06:49.069+03:00",
+   "publishedAt": "2026-12-11T07:07:47.737+03:00",
    "url": "https://rabota.by/vacancy/138907889",
    "tracks": [
     "Стажировки"
@@ -2960,7 +3122,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -3172,7 +3334,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3202,7 +3364,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T11:48:28.992+03:00",
+   "publishedAt": "2026-12-11T11:48:28.992+03:00",
    "url": "https://rabota.by/vacancy/138973849",
    "tracks": [
     "Администрирование"
@@ -3211,7 +3373,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3444,7 +3606,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T08:27:53.403+03:00",
+   "publishedAt": "2026-12-11T08:26:11.959+03:00",
    "url": "https://rabota.by/vacancy/139011171",
    "tracks": [
     "1С / ERP",
@@ -3457,7 +3619,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-01",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3538,7 +3700,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3817,7 +3979,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -4907,7 +5069,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -5025,7 +5187,7 @@
     "testing"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5064,7 +5226,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5264,7 +5426,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5303,7 +5465,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5426,7 +5588,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5623,7 +5785,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5662,7 +5824,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -5779,7 +5941,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-04T07:03:59.288+03:00",
+   "publishedAt": "2026-12-11T07:07:47.785+03:00",
    "url": "https://rabota.by/vacancy/139404886",
    "tracks": [
     "Стажировки"
@@ -5788,7 +5950,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -5835,7 +5997,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [],
@@ -5875,7 +6037,50 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "139418559": {
+   "id": "139418559",
+   "source": "rabota.by",
+   "name": "Старший C#-разработчик, Финансовые сервисы",
+   "company": "Ozon Tech",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T18:04:09.976+03:00",
+   "url": "https://rabota.by/vacancy/139418559",
+   "tracks": [
+    "Backend / .NET",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "csharp",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5914,7 +6119,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5953,7 +6158,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5992,7 +6197,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [],
@@ -6076,7 +6281,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6119,7 +6324,49 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "139464824": {
+   "id": "139464824",
+   "source": "rabota.by",
+   "name": "Senior/Lead AQA Engineer (Python, С++)",
+   "company": "Научсофт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "REMOTE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:27:40.773+03:00",
+   "url": "https://rabota.by/vacancy/139464824",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6158,7 +6405,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6322,7 +6569,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6352,7 +6599,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T17:21:06.447+03:00",
+   "publishedAt": "2026-12-11T17:21:06.447+03:00",
    "url": "https://rabota.by/vacancy/139494925",
    "tracks": [
     "Backend / Python",
@@ -6363,7 +6610,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6404,7 +6651,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6483,7 +6730,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6562,7 +6809,7 @@
     "support"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6605,7 +6852,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6644,7 +6891,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6713,7 +6960,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T09:15:18.502+03:00",
+   "publishedAt": "2026-12-11T09:15:18.502+03:00",
    "url": "https://rabota.by/vacancy/139559163",
    "tracks": [
     "Аналитика"
@@ -6722,7 +6969,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6752,7 +6999,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T09:55:00.657+03:00",
+   "publishedAt": "2026-12-11T09:55:00.657+03:00",
    "url": "https://rabota.by/vacancy/139561984",
    "tracks": [
     "Администрирование"
@@ -6761,7 +7008,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6791,7 +7038,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-29T10:23:28.461+03:00",
+   "publishedAt": "2026-12-11T10:23:28.461+03:00",
    "url": "https://rabota.by/vacancy/139563822",
    "tracks": [
     "QA / Тестирование"
@@ -6800,7 +7047,7 @@
     "qa-testirovshik"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6831,7 +7078,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T11:01:04.085+03:00",
+   "publishedAt": "2026-12-11T11:01:04.085+03:00",
    "url": "https://rabota.by/vacancy/139566222",
    "tracks": [
     "Аналитика"
@@ -6840,7 +7087,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6870,7 +7117,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T14:44:55.821+03:00",
+   "publishedAt": "2026-12-11T14:44:55.821+03:00",
    "url": "https://rabota.by/vacancy/139579216",
    "tracks": [
     "Backend / другое",
@@ -6881,7 +7128,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6912,7 +7159,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T17:00:34.021+03:00",
+   "publishedAt": "2026-12-11T17:00:34.021+03:00",
    "url": "https://rabota.by/vacancy/139585794",
    "tracks": [
     "UI/UX дизайн"
@@ -6921,7 +7168,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6951,7 +7198,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T17:30:03.737+03:00",
+   "publishedAt": "2026-12-11T17:30:03.737+03:00",
    "url": "https://rabota.by/vacancy/139586985",
    "tracks": [
     "1С / ERP",
@@ -6962,7 +7209,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6993,7 +7240,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T19:06:33.369+03:00",
+   "publishedAt": "2026-12-11T19:06:33.369+03:00",
    "url": "https://rabota.by/vacancy/139589107",
    "tracks": [
     "Аналитика"
@@ -7002,7 +7249,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7043,7 +7290,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7084,7 +7331,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7123,7 +7370,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7162,7 +7409,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7201,7 +7448,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7279,7 +7526,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7320,7 +7567,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7398,7 +7645,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7559,7 +7806,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7800,7 +8047,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7960,7 +8207,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8000,7 +8247,7 @@
     "junior"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -8406,7 +8653,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T13:14:03.833+03:00",
+   "publishedAt": "2026-12-11T13:14:03.833+03:00",
    "url": "https://rabota.by/vacancy/139693925",
    "tracks": [
     "DevOps / Cloud"
@@ -8415,7 +8662,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8491,7 +8738,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:24:08.117+03:00",
+   "publishedAt": "2026-12-11T15:24:08.117+03:00",
    "url": "https://rabota.by/vacancy/139700752",
    "tracks": [
     "1С / ERP",
@@ -8502,7 +8749,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8915,7 +9162,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T07:49:22.553+03:00",
+   "publishedAt": "2026-12-11T07:49:22.553+03:00",
    "url": "https://rabota.by/vacancy/139724074",
    "tracks": [
     "Администрирование",
@@ -8926,7 +9173,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8995,7 +9242,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T09:06:50.676+03:00",
+   "publishedAt": "2026-12-11T09:06:50.676+03:00",
    "url": "https://rabota.by/vacancy/139727623",
    "tracks": [
     "Администрирование"
@@ -9004,7 +9251,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9046,7 +9293,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9235,7 +9482,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T12:35:25.038+03:00",
+   "publishedAt": "2026-12-11T12:35:25.038+03:00",
    "url": "https://rabota.by/vacancy/139741922",
    "tracks": [
     "Frontend / JS"
@@ -9244,7 +9491,7 @@
     "verstalshchik"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9436,7 +9683,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T16:05:01.595+03:00",
+   "publishedAt": "2026-12-11T16:05:01.595+03:00",
    "url": "https://rabota.by/vacancy/139761190",
    "tracks": [
     "Аналитика"
@@ -9445,7 +9692,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9993,7 +10240,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10073,7 +10320,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -10120,7 +10367,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10287,7 +10534,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10367,7 +10614,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10877,7 +11124,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10916,7 +11163,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10957,7 +11204,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11410,7 +11657,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T12:03:03.202+03:00",
+   "publishedAt": "2026-12-11T12:03:03.202+03:00",
    "url": "https://rabota.by/vacancy/139877520",
    "tracks": [
     "Администрирование"
@@ -11419,7 +11666,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11488,7 +11735,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T14:20:58.293+03:00",
+   "publishedAt": "2026-12-11T14:20:58.293+03:00",
    "url": "https://rabota.by/vacancy/139885251",
    "tracks": [
     "UI/UX дизайн"
@@ -11497,7 +11744,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11527,7 +11774,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T14:29:24.634+03:00",
+   "publishedAt": "2026-12-11T14:29:24.634+03:00",
    "url": "https://rabota.by/vacancy/139885531",
    "tracks": [
     "Backend / другое"
@@ -11536,7 +11783,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11566,7 +11813,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T14:44:06.891+03:00",
+   "publishedAt": "2026-12-11T14:44:06.891+03:00",
    "url": "https://rabota.by/vacancy/139886196",
    "tracks": [
     "Администрирование"
@@ -11575,7 +11822,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11605,7 +11852,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:20:00.550+03:00",
+   "publishedAt": "2026-12-11T15:20:00.550+03:00",
    "url": "https://rabota.by/vacancy/139888024",
    "tracks": [
     "QA / Тестирование"
@@ -11615,7 +11862,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11645,7 +11892,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:41:48.385+03:00",
+   "publishedAt": "2026-12-11T15:41:48.385+03:00",
    "url": "https://rabota.by/vacancy/139888964",
    "tracks": [
     "Backend / Java",
@@ -11656,7 +11903,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11728,7 +11975,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T17:11:14.008+03:00",
+   "publishedAt": "2026-12-11T17:11:14.008+03:00",
    "url": "https://rabota.by/vacancy/139892470",
    "tracks": [
     "Backend / другое",
@@ -11739,7 +11986,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12037,7 +12284,7 @@
     "support"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -12084,7 +12331,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -12130,7 +12377,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12169,7 +12416,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12367,7 +12614,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12772,7 +13019,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12852,7 +13099,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12936,7 +13183,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13226,7 +13473,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13268,7 +13515,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13444,7 +13691,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13634,7 +13881,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13717,7 +13964,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13757,7 +14004,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14005,7 +14252,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14088,7 +14335,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14130,7 +14377,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14252,7 +14499,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14296,7 +14543,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14864,7 +15111,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:37:28.871+03:00",
+   "publishedAt": "2026-12-11T15:37:28.871+03:00",
    "url": "https://rabota.by/vacancy/140085896",
    "tracks": [
     "1С / ERP",
@@ -14875,7 +15122,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14906,7 +15153,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T15:52:38.201+03:00",
+   "publishedAt": "2026-12-11T15:52:38.201+03:00",
    "url": "https://rabota.by/vacancy/140086566",
    "tracks": [
     "Администрирование"
@@ -14915,7 +15162,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15026,7 +15273,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T16:20:31.674+03:00",
+   "publishedAt": "2026-12-11T16:20:31.674+03:00",
    "url": "https://rabota.by/vacancy/140087959",
    "tracks": [
     "QA / Тестирование"
@@ -15036,7 +15283,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15363,7 +15610,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15701,7 +15948,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -15742,7 +15989,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16299,6 +16546,114 @@
    "descSnippet": "",
    "keySkills": []
   },
+  "140154175": {
+   "id": "140154175",
+   "source": "rabota.by",
+   "name": "Стажер Android Developer (Минск офис)",
+   "company": "IDT Technologies",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": 600,
+   "currency": "USD",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T13:07:38.632+03:00",
+   "url": "https://rabota.by/vacancy/140154175",
+   "tracks": [
+    "Стажировки",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "intern",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "Android",
+    "Git",
+    "Kotlin",
+    "Scrum"
+   ],
+   "english": "B1",
+   "descSnippet": "IDT Technologies is offering a paid internship for an Intern Android Developer! We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team. Please submit your CV (in English) to apply for this opportunity! The internship program will start in February 2027. We're looking for candidates who: Join our ",
+   "keySkills": [
+    "Android fundamentals",
+    "Git",
+    "Kotlin"
+   ],
+   "detailsFetchedAt": "2026-12-11T22:24:19.288Z"
+  },
+  "140154353": {
+   "id": "140154353",
+   "source": "rabota.by",
+   "name": "Стажер C++ разработчик с переходом на Go",
+   "company": "IDT Technologies",
+   "area": "Минск",
+   "salaryFrom": 600,
+   "salaryTo": 600,
+   "currency": "USD",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:12:55.132+03:00",
+   "url": "https://rabota.by/vacancy/140154353",
+   "tracks": [
+    "Стажировки",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "intern",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "AWS",
+    "C++",
+    "Git",
+    "Java",
+    "Kubernetes",
+    "Linux",
+    "SQL",
+    "TCP/IP"
+   ],
+   "english": "B1",
+   "descSnippet": "IDT Technologies is offering a paid internship for an Intern C++ Developer with possibility to work with Go in the future! We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team. Please submit your CV (in English) to apply for this opportunity! The internship program will start in February 2027. ",
+   "keySkills": [
+    "C++",
+    "Linux",
+    "OOP"
+   ],
+   "detailsFetchedAt": "2026-12-11T22:24:21.629Z"
+  },
   "140156403": {
    "id": "140156403",
    "source": "rabota.by",
@@ -16572,7 +16927,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16612,7 +16967,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16654,7 +17009,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16696,7 +17051,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16737,7 +17092,7 @@
     "support"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16778,7 +17133,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16821,7 +17176,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16863,7 +17218,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16905,7 +17260,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16985,7 +17340,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17027,7 +17382,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17123,7 +17478,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-10T09:41:11.950+03:00",
+   "publishedAt": "2026-12-11T16:11:35.649+03:00",
    "url": "https://rabota.by/vacancy/140210740",
    "tracks": [
     "Стажировки"
@@ -17132,7 +17487,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17178,7 +17533,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17220,7 +17575,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -17262,7 +17617,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17324,7 +17679,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -17365,7 +17720,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17418,7 +17773,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17458,7 +17813,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17504,7 +17859,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17546,7 +17901,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17586,7 +17941,7 @@
     "data-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17628,7 +17983,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17672,7 +18027,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17727,7 +18082,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17901,7 +18256,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17953,7 +18308,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17995,7 +18350,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -18035,7 +18390,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T00:32:35.327+03:00",
+   "publishedAt": "2026-12-11T00:32:35.327+03:00",
    "url": "https://rabota.by/vacancy/140237772",
    "tracks": [
     "Аналитика"
@@ -18044,7 +18399,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18084,7 +18439,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18125,7 +18480,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18156,7 +18511,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T09:53:17.846+03:00",
+   "publishedAt": "2026-12-11T09:53:17.846+03:00",
    "url": "https://rabota.by/vacancy/140246764",
    "tracks": [
     "1С / ERP",
@@ -18169,7 +18524,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18211,7 +18566,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18251,7 +18606,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18283,7 +18638,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-10T09:41:16.506+03:00",
+   "publishedAt": "2026-12-11T16:11:33.632+03:00",
    "url": "https://rabota.by/vacancy/140248633",
    "tracks": [
     "Стажировки"
@@ -18292,7 +18647,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -18379,7 +18734,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18419,7 +18774,7 @@
     "support"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -18442,7 +18797,7 @@
    "experience": "noExperience",
    "employment": "PART",
    "workFormats": [
-    "REMOTE"
+    "ON_SITE"
    ],
    "professionalRoleIds": [
     {
@@ -18460,7 +18815,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -18508,7 +18863,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -18597,7 +18952,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18628,7 +18983,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T13:23:52.743+03:00",
+   "publishedAt": "2026-12-11T13:23:52.743+03:00",
    "url": "https://rabota.by/vacancy/140257783",
    "tracks": [
     "Backend / .NET"
@@ -18637,7 +18992,7 @@
     "csharp"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18668,7 +19023,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T14:18:01.004+03:00",
+   "publishedAt": "2026-12-11T14:18:01.004+03:00",
    "url": "https://rabota.by/vacancy/140260411",
    "tracks": [
     "1С / ERP",
@@ -18679,7 +19034,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18721,7 +19076,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -18774,7 +19129,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18815,7 +19170,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18896,7 +19251,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18944,7 +19299,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19007,7 +19362,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19049,7 +19404,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19089,7 +19444,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19130,7 +19485,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T16:51:54.737+03:00",
+   "publishedAt": "2026-12-11T12:50:11.906+03:00",
    "url": "https://rabota.by/vacancy/140267913",
    "tracks": [
     "Стажировки",
@@ -19141,7 +19496,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19186,7 +19541,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-08T17:16:29.032+03:00",
+   "publishedAt": "2026-12-11T12:49:27.040+03:00",
    "url": "https://rabota.by/vacancy/140269254",
    "tracks": [
     "Стажировки",
@@ -19197,7 +19552,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19246,7 +19601,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19287,7 +19642,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19328,7 +19683,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19382,7 +19737,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19424,7 +19779,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19465,7 +19820,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19505,7 +19860,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19545,7 +19900,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19586,7 +19941,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -19637,7 +19992,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19677,7 +20032,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19717,7 +20072,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19759,7 +20114,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19816,7 +20171,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19871,7 +20226,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19911,7 +20266,7 @@
     "support"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19951,7 +20306,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19993,7 +20348,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20025,7 +20380,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-10T09:41:18.832+03:00",
+   "publishedAt": "2026-12-11T16:10:41.577+03:00",
    "url": "https://rabota.by/vacancy/140300813",
    "tracks": [
     "Стажировки"
@@ -20034,7 +20389,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -20082,7 +20437,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20122,7 +20477,7 @@
     "verstalshchik"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20162,7 +20517,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20204,7 +20559,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20245,7 +20600,7 @@
     "support"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -20293,7 +20648,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20333,7 +20688,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20375,7 +20730,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20419,7 +20774,7 @@
     "testing"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20461,7 +20816,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20499,7 +20854,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20531,7 +20886,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-10T10:04:58.780+03:00",
+   "publishedAt": "2026-12-11T16:11:27.036+03:00",
    "url": "https://rabota.by/vacancy/140337577",
    "tracks": [
     "Стажировки"
@@ -20540,7 +20895,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -20590,7 +20945,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20633,7 +20988,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20675,7 +21030,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20715,7 +21070,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20755,7 +21110,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20795,7 +21150,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20835,7 +21190,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20875,7 +21230,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20917,7 +21272,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20959,7 +21314,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21000,7 +21355,7 @@
     "qa-testirovshik"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21041,7 +21396,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21081,7 +21436,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -21131,7 +21486,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21171,7 +21526,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21211,7 +21566,7 @@
     "support"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21225,10 +21580,10 @@
    "name": "Frontend Software Engineer",
    "company": "Аксис Кор Тех",
    "area": "Минск",
-   "salaryFrom": null,
-   "salaryTo": null,
-   "currency": null,
-   "gross": null,
+   "salaryFrom": 1600,
+   "salaryTo": 2800,
+   "currency": "USD",
+   "gross": true,
    "salaryMode": null,
    "experience": "between3And6",
    "employment": "FULL",
@@ -21254,7 +21609,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21294,7 +21649,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21344,7 +21699,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21384,7 +21739,602 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140370169": {
+   "id": "140370169",
+   "source": "rabota.by",
+   "name": "Frontend Engineer (React)",
+   "company": "Софтнетикс",
+   "area": "Минск",
+   "salaryFrom": 600,
+   "salaryTo": 3500,
+   "currency": "USD",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:04:19.189+03:00",
+   "url": "https://rabota.by/vacancy/140370169",
+   "tracks": [
+    "Frontend / JS",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "frontend",
+    "front-end",
+    "react",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140370450": {
+   "id": "140370450",
+   "source": "rabota.by",
+   "name": "Business Analyst",
+   "company": "КлеверДев Софтваре",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:12:22.567+03:00",
+   "url": "https://rabota.by/vacancy/140370450",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140371161": {
+   "id": "140371161",
+   "source": "rabota.by",
+   "name": "Инженер-программист",
+   "company": "ГИПК ГАЗ-ИНСТИТУТ",
+   "area": "Минск",
+   "salaryFrom": 1852,
+   "salaryTo": 1852,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T10:29:46.999+03:00",
+   "url": "https://rabota.by/vacancy/140371161",
+   "tracks": [
+    "Backend / другое",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "engineer-programmer",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140373980": {
+   "id": "140373980",
+   "source": "rabota.by",
+   "name": "Руководитель отдела технической поддержки",
+   "company": "Крупная IT-компания",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      116
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T11:27:37.438+03:00",
+   "url": "https://rabota.by/vacancy/140373980",
+   "tracks": [
+    "Поддержка / Helpdesk"
+   ],
+   "queries": [
+    "support"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140375892": {
+   "id": "140375892",
+   "source": "rabota.by",
+   "name": "Senior Full-Stack разработчик (PHP + Golang + Frontend)",
+   "company": "Евроторг",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T12:08:28.110+03:00",
+   "url": "https://rabota.by/vacancy/140375892",
+   "tracks": [
+    "Frontend / JS",
+    "Backend / PHP",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "frontend",
+    "front-end",
+    "php",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140378371": {
+   "id": "140378371",
+   "source": "rabota.by",
+   "name": "Бизнес-системный аналитик",
+   "company": "Евроторг",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T12:47:36.736+03:00",
+   "url": "https://rabota.by/vacancy/140378371",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst",
+    "system-analyst"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140385758": {
+   "id": "140385758",
+   "source": "rabota.by",
+   "name": "Ведущий специалист по развитию СДБО для юридических лиц (тестирование)",
+   "company": "Банк ВТБ (Беларусь). Корпоративный бизнес ",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      40
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T13:40:03.801+03:00",
+   "url": "https://rabota.by/vacancy/140385758",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "testing"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140399638": {
+   "id": "140399638",
+   "source": "rabota.by",
+   "name": "Разработчик 1С ЗУП",
+   "company": "Системный Интегратор Плюс",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T15:14:23.808+03:00",
+   "url": "https://rabota.by/vacancy/140399638",
+   "tracks": [
+    "1С / ERP",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "1c",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140399675": {
+   "id": "140399675",
+   "source": "rabota.by",
+   "name": "Разработчик-аналитик 1С ЗУП",
+   "company": "Системный Интегратор Плюс",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      10
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T15:15:13.255+03:00",
+   "url": "https://rabota.by/vacancy/140399675",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140399866": {
+   "id": "140399866",
+   "source": "rabota.by",
+   "name": "Системный администратор / системный инженер",
+   "company": "Сайко Д.В",
+   "area": "Брест",
+   "salaryFrom": 2000,
+   "salaryTo": 2100,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      114
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T15:21:07.037+03:00",
+   "url": "https://rabota.by/vacancy/140399866",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140400760": {
+   "id": "140400760",
+   "source": "rabota.by",
+   "name": "Full Stack Test Engineer Trainee",
+   "company": "Andersen",
+   "area": "Витебск",
+   "salaryFrom": null,
+   "salaryTo": 1550,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T15:44:51.151+03:00",
+   "url": "https://rabota.by/vacancy/140400760",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "testing"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "QA",
+    "SQL"
+   ],
+   "english": null,
+   "descSnippet": "Andersen — международная IT-компания, один из лидеров outsource-разработки. Мы создаём цифровые продукты для клиентов по всему миру и знаем, что качество продукта рождается благодаря вниманию к деталям на каждом этапе разработки. Стажировка — это не просто обучение. Это возможность погрузиться в процессы обеспечения качества на всех этапах разработки, получить практический опыт и начать карьеру в ",
+   "keySkills": [
+    "Check-list",
+    "Git",
+    "REST",
+    "SQL",
+    "Unit Testing",
+    "Автоматизированное тестирование",
+    "Английский язык",
+    "Немецкий — B1 — Средний",
+    "Ручное тестирование",
+    "Тестирование",
+    "Тестирование ПО",
+    "Функциональное тестирование"
+   ],
+   "detailsFetchedAt": "2026-12-11T22:24:16.888Z"
+  },
+  "140408199": {
+   "id": "140408199",
+   "source": "rabota.by",
+   "name": "Middle Бизнес-аналитик",
+   "company": "СИСТЕМНЫЕ ТЕХНОЛОГИИ",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T17:02:53.953+03:00",
+   "url": "https://rabota.by/vacancy/140408199",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140408957": {
+   "id": "140408957",
+   "source": "rabota.by",
+   "name": "Инженер по поддержке интеграций (Linux & Storage) / System Administrator / DevOps",
+   "company": "Эдельсофт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      160
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T17:28:26.879+03:00",
+   "url": "https://rabota.by/vacancy/140408957",
+   "tracks": [
+    "Администрирование",
+    "DevOps / Cloud"
+   ],
+   "queries": [
+    "sysadmin",
+    "devops"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140409226": {
+   "id": "140409226",
+   "source": "rabota.by",
+   "name": "Администратор сетей",
+   "company": "3-я городская детская клиническая поликлиника",
+   "area": "Минск",
+   "salaryFrom": 2500,
+   "salaryTo": 2700,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      113
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T17:37:47.998+03:00",
+   "url": "https://rabota.by/vacancy/140409226",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21534,7 +22484,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21566,7 +22516,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -21602,7 +22552,7 @@
     "junior"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -21650,7 +22600,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -21701,7 +22651,7 @@
     "dotnet"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -21760,7 +22710,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -22999,7 +23949,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -23410,7 +24360,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -23523,7 +24473,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -23557,7 +24507,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -23605,7 +24555,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:младший",
    "skills": [],
@@ -23890,14 +24840,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://praca.by/vacancy/484469/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23920,7 +24870,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/746655/",
    "tracks": [
     "1С / ERP"
@@ -23929,7 +24879,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -23954,7 +24904,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/638670/",
    "tracks": [
     "Стажировки"
@@ -23963,7 +24913,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -23986,7 +24936,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/749379/",
    "tracks": [
     "Backend / другое"
@@ -23995,7 +24945,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24018,7 +24968,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/440134/",
    "tracks": [
     "Стажировки"
@@ -24027,7 +24977,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -24039,7 +24989,7 @@
    "id": "praca:748555",
    "source": "praca.by",
    "name": "Программист / Full-stack разработчик",
-   "company": "ООО \"КРИПТОСФЕРА\"",
+   "company": "ООО \"НЕЙРОСЕРВЕР\"",
    "area": "Минск",
    "salaryFrom": 1500,
    "salaryTo": 2000,
@@ -24052,14 +25002,14 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/748555/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24082,7 +25032,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/509929/",
    "tracks": [
     "Backend / другое"
@@ -24091,7 +25041,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24114,7 +25064,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/747005/",
    "tracks": [
     "Backend / другое"
@@ -24123,7 +25073,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24146,7 +25096,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/443506/",
    "tracks": [
     "Backend / другое"
@@ -24155,7 +25105,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24180,7 +25130,7 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/566358/",
    "tracks": [
     "1С / ERP"
@@ -24189,7 +25139,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:стажировк",
    "skills": [
@@ -24214,7 +25164,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/737492/",
    "tracks": [
     "Backend / другое"
@@ -24223,7 +25173,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24246,7 +25196,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/734784/",
    "tracks": [
     "Frontend / JS"
@@ -24255,7 +25205,7 @@
     "javascript"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -24280,7 +25230,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/723551/",
    "tracks": [
     "Стажировки"
@@ -24289,7 +25239,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -24314,14 +25264,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/452758/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24346,14 +25296,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/452729/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24376,7 +25326,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/743008/",
    "tracks": [
     "Backend / другое"
@@ -24385,7 +25335,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24408,7 +25358,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/734203/",
    "tracks": [
     "Стажировки"
@@ -24417,7 +25367,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -24510,7 +25460,7 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/744974/",
    "tracks": [
     "Backend / Python"
@@ -24519,7 +25469,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -24546,14 +25496,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/734771/",
    "tracks": [
     "QA / Тестирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -24580,7 +25530,7 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/386788/",
    "tracks": [
     "Аналитика"
@@ -24589,7 +25539,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24614,7 +25564,7 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/711663/",
    "tracks": [
     "Аналитика"
@@ -24623,7 +25573,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24646,7 +25596,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/748622/",
    "tracks": [
     "Администрирование"
@@ -24655,7 +25605,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24678,7 +25628,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/640668/",
    "tracks": [
     "Администрирование"
@@ -24687,7 +25637,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24710,14 +25660,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/747996/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -24742,14 +25692,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/713671/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24772,14 +25722,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/726460/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -24802,7 +25752,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/748179/",
    "tracks": [
     "Администрирование"
@@ -24811,7 +25761,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -24836,14 +25786,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/732828/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24898,14 +25848,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/716312/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24966,14 +25916,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15508898&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25350,14 +26300,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15799199&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -25382,14 +26332,14 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15283315&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -25453,7 +26403,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=13480940&src=js",
    "tracks": [
     "Backend / другое"
@@ -25462,7 +26412,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25487,7 +26437,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=14576524&src=js",
    "tracks": [
     "Аналитика"
@@ -25496,7 +26446,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25521,7 +26471,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=14817818&src=js",
    "tracks": [
     "Backend / другое"
@@ -25530,7 +26480,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25556,14 +26506,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15796614&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25623,14 +26573,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/743535/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -25694,7 +26644,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -25724,7 +26674,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -25846,17 +26796,21 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-07",
+   "publishedAt": "2026-12-08",
    "url": "https://belmeta.com/jobdesc?id=15811961&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
-   "skills": [],
+   "skills": [
+    "1С",
+    "Pandas",
+    "Python"
+   ],
    "english": null,
    "descSnippet": "Специалист по аналитике данных операционной деятельности управления актуальном состоянии базы данных аналитики управления. • Изучение трендов рынка телекоммуникационных ... Требования: • Высшее техническое, математическое или экономическое образование Обязательно знание ...",
    "keySkills": []
@@ -26290,7 +27244,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/750109/",
    "tracks": [
     "Администрирование"
@@ -26299,7 +27253,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -26333,7 +27287,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -26363,7 +27317,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:джун",
    "skills": [],
@@ -26397,7 +27351,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -26427,7 +27381,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [
@@ -26464,7 +27418,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26615,7 +27569,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-12",
    "url": "https://praca.by/vacancy/750172/",
    "tracks": [
     "Аналитика"
@@ -26624,7 +27578,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -26667,7 +27621,7 @@
   "bm:15815767": {
    "id": "bm:15815767",
    "source": "belmeta.com",
-   "name": "Бизнес- аналитик",
+   "name": "Бизнес-аналитик",
    "company": "Астон софт",
    "area": "Минск",
    "salaryFrom": 1500,
@@ -26682,11 +27636,14 @@
    "publishedAt": "2026-12-08",
    "url": "https://belmeta.com/jobdesc?id=15815767&src=js",
    "tracks": [
-    "Другое"
+    "Другое",
+    "Аналитика"
    ],
-   "queries": [],
+   "queries": [
+    "business-analyst"
+   ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26781,7 +27738,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26955,7 +27912,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -26989,7 +27946,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27027,7 +27984,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27063,7 +28020,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27088,7 +28045,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15819249&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -27097,7 +28054,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27122,7 +28079,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15819744&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -27131,7 +28088,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27158,7 +28115,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15819303&src=js",
    "tracks": [
     "Backend / другое"
@@ -27167,7 +28124,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -27190,7 +28147,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15819472&src=js",
    "tracks": [
     "Backend / Node.js"
@@ -27199,7 +28156,7 @@
     "nodejs"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27230,7 +28187,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15819741&src=js",
    "tracks": [
     "Frontend / JS"
@@ -27239,7 +28196,7 @@
     "front-end"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27268,7 +28225,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15819745&src=js",
    "tracks": [
     "Backend / PHP"
@@ -27277,7 +28234,7 @@
     "php"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27528,6 +28485,309 @@
    ],
    "english": null,
    "descSnippet": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "tg:jobforjunior:8677": {
+   "id": "tg:jobforjunior:8677",
+   "source": "telegram",
+   "name": "Джуниор+ Бизнес-аналитик",
+   "company": "@jobforjunior",
+   "area": "Telegram",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "HYBRID"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11T14:07:01+00:00",
+   "url": "https://t.me/jobforjunior/8677",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": true,
+   "entryReason": "keyword:джун",
+   "skills": [
+    "Android",
+    "iOS"
+   ],
+   "english": null,
+   "descSnippet": "Джуниор+ Бизнес-аналитик в Texode — белорусская компания, которая разрабатывает веб-приложения, мобильные приложения для Android и iOS и ERP-решения. Проект: информационно-правовая система Нормативка.by . Гибрид (Минск). Ищет Анна Чигрина, её пост на LinkedIn . Больше вакансий для аналитиков: @foranalysts",
+   "keySkills": []
+  },
+  "tg:forallqa:6244": {
+   "id": "tg:forallqa:6244",
+   "source": "telegram",
+   "name": "QA Tech Lead",
+   "company": "@forallqa",
+   "area": "Telegram",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11T14:03:01+00:00",
+   "url": "https://t.me/forallqa/6244",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "QA"
+   ],
+   "english": null,
+   "descSnippet": "QA Tech Lead в Физикл — онлайн-проект и экосистема в сфере фитнеса, питания и здорового образа жизни. Ищет Елена Петренко, её пост на LinkedIn . Больше вакансий для технических менеджеров: @jobfortm",
+   "keySkills": []
+  },
+  "praca:693793": {
+   "id": "praca:693793",
+   "source": "praca.by",
+   "name": "Программист 1С",
+   "company": "ООО \"ПарадизКлассик\"",
+   "area": "Могилёв",
+   "salaryFrom": 2000,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://praca.by/vacancy/693793/",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С Компания ООО «ПарадизКлассик» занимается: Разработкой программ на платформе «1С: Предприятие 8.3» от 2 000 руб. до вычета налогов ( по результатам собеседования и уровню знаний разработчика ) Опыт работы от 1 года",
+   "keySkills": []
+  },
+  "praca:750376": {
+   "id": "praca:750376",
+   "source": "praca.by",
+   "name": "Программист 1С",
+   "company": "Частное предприятие \"БизнесПрофЛаб\"",
+   "area": "Минск",
+   "salaryFrom": 4000,
+   "salaryTo": 5000,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://praca.by/vacancy/750376/",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С Требуется Программист 1С (8.3) для работы над коробочным продуктом 4 000 - 5 000 руб. до вычета налогов Опыт работы от 5 лет",
+   "keySkills": []
+  },
+  "praca:750396": {
+   "id": "praca:750396",
+   "source": "praca.by",
+   "name": "Администратор системный",
+   "company": "ООО \"ПарадизКлассик\"",
+   "area": "Могилёв",
+   "salaryFrom": 1500,
+   "salaryTo": 2300,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://praca.by/vacancy/750396/",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор системный Основная задача: обеспечение бесперебойной работы всей технической инфраструктуры организации и обслуживание компьютерной техники клиентов компании. 1 500 - 2 300 руб. до вычета налогов ( заработная плата по итогам собеседования ) Опыт работы от 2 лет",
+   "keySkills": []
+  },
+  "bm:15821984": {
+   "id": "bm:15821984",
+   "source": "belmeta.com",
+   "name": "Системный администратор / системный инженер",
+   "company": "Сайко Д.В",
+   "area": "Брест",
+   "salaryFrom": 2000,
+   "salaryTo": 2100,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://belmeta.com/jobdesc?id=15821984&src=js",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор / системный инженер Обязанности Работа в сервисном центре по ремонту компьютеров и телефонов. Системное администрирование организаций на территории г.Бреста Приемка оборудования на ремонт, поиск запчастей в интернете ... 2 000 - 2 100 BYN",
+   "keySkills": []
+  },
+  "bm:15820786": {
+   "id": "bm:15820786",
+   "source": "belmeta.com",
+   "name": "Администратор сетей",
+   "company": "3-я городская детская клиническая поликлиника",
+   "area": "Минск",
+   "salaryFrom": 2500,
+   "salaryTo": 2700,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://belmeta.com/jobdesc?id=15820786&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор сетей 1. Организует и обеспечивает бесперебойное функционирование сети (локальной вычислительной сети сервера, всех рабочих станций, программного обеспечения, оборудования). 2. Устанавливает на серверы ... 2 500 - 2 700 BYN",
+   "keySkills": []
+  },
+  "bm:15815766": {
+   "id": "bm:15815766",
+   "source": "belmeta.com",
+   "name": "Инженер-программист",
+   "company": "Астон софт",
+   "area": "Минск",
+   "salaryFrom": 1500,
+   "salaryTo": 2500,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-08",
+   "url": "https://belmeta.com/jobdesc?id=15815766&src=js",
+   "tracks": [
+    "Backend / другое"
+   ],
+   "queries": [
+    "engineer-programmer"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "english": null,
+   "descSnippet": "Инженер-программист Дата планируемого открытия вакансии: 15 января 2027 г. Требования к кандидатам: понимание баз данных SQL и NoSQL; базовое знание языка Python ; законченное высшее образование; готовность пройти ... 1 500 - 2 500 BYN",
+   "keySkills": []
+  },
+  "bm:15815792": {
+   "id": "bm:15815792",
+   "source": "belmeta.com",
+   "name": "Специалист по защите информации",
+   "company": "Стройтехнорм",
+   "area": "Минск",
+   "salaryFrom": 2500,
+   "salaryTo": 3000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-08",
+   "url": "https://belmeta.com/jobdesc?id=15815792&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Ansible",
+    "Bash",
+    "PowerShell",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Специалист по защите информации – PowerShell, Bash, Python , Ansible; - Опыт настройки WAF, AntiDDoS. - Опыт работы с СЗИ (средствами ... Дата планируемого открытия вакансии: 4 января 2027 г. Обязанности: - Участие в ведении процессов ... 2 500 - 3 000 BYN",
    "keySkills": []
   }
  }

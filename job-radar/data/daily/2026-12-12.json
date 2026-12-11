@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T22:24:23.638Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 31,
+  "newEntry": 4,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 3,
+  "bySource": {
+    "rabota.by": 22,
+    "telegram": 2,
+    "praca.by": 3,
+    "belmeta.com": 4
+  },
+  "byTrack": {
+    "Стажировки": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1550,
+      "withSalary": 1
+    },
+    "Аналитика": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Android": 2,
+    "Git": 2,
+    "SQL": 2,
+    "Kotlin": 1,
+    "Scrum": 1,
+    "AWS": 1,
+    "C++": 1,
+    "Java": 1,
+    "Kubernetes": 1,
+    "Linux": 1,
+    "TCP/IP": 1,
+    "QA": 1,
+    "iOS": 1
+  },
+  "topCompanies": {
+    "IDT Technologies": 2,
+    "Andersen": 1,
+    "@jobforjunior": 1
+  }
+}
