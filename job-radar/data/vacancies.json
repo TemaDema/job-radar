@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T04:45:22.982Z",
+ "updatedAt": "2026-12-11T05:30:10.014Z",
  "vacancies": {
   "124768153": {
    "id": "124768153",
@@ -26496,7 +26496,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -26528,7 +26528,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26592,7 +26592,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "entry": true,
    "entryReason": "keyword:стажер",
    "skills": [],
@@ -26849,7 +26849,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26884,7 +26884,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-11",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27288,6 +27288,246 @@
    ],
    "english": null,
    "descSnippet": "Senior PHP Developer (Laravel) php 8.3; Laravel 10+ (глубокие знания принципов работы queue, supervisor); Feature, Unit тестирование (знание и умение писать тесты по AAA (Arrange-Act-Assert)); KISS, YAGNY, DRY, SOLID; REST API ...",
+   "keySkills": []
+  },
+  "li:4499699400": {
+   "id": "li:4499699400",
+   "source": "linkedin",
+   "name": "Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://by.linkedin.com/jobs/view/semi-senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499699400",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4499694513": {
+   "id": "li:4499694513",
+   "source": "linkedin",
+   "name": "Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://by.linkedin.com/jobs/view/semi-senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499694513",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4499708841": {
+   "id": "li:4499708841",
+   "source": "linkedin",
+   "name": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://by.linkedin.com/jobs/view/cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499708841",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4499704965": {
+   "id": "li:4499704965",
+   "source": "linkedin",
+   "name": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://by.linkedin.com/jobs/view/cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499704965",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4498730688": {
+   "id": "li:4498730688",
+   "source": "linkedin",
+   "name": "Инженер по информационной безопасности",
+   "company": "beCloud",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-10",
+   "url": "https://by.linkedin.com/jobs/view/%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D0%BE-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8-at-becloud-4498730688",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Инженер по информационной безопасности",
+   "keySkills": []
+  },
+  "li:4499356484": {
+   "id": "li:4499356484",
+   "source": "linkedin",
+   "name": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-09",
+   "url": "https://by.linkedin.com/jobs/view/senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499356484",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "keySkills": []
+  },
+  "li:4499340982": {
+   "id": "li:4499340982",
+   "source": "linkedin",
+   "name": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
+   "company": "BairesDev",
+   "area": "Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-09",
+   "url": "https://by.linkedin.com/jobs/view/senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4499340982",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "GCP",
+    "Terraform"
+   ],
+   "english": null,
+   "descSnippet": "Senior Cloud Engineer (GCP, Terraform) - Remote Work",
    "keySkills": []
   }
  }

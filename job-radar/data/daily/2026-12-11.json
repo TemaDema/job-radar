@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T04:45:23.001Z",
+  "generatedAt": "2026-12-11T05:30:10.021Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,7 +8,7 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 35,
+  "newTotal": 42,
   "newEntry": 3,
   "searchErrors": 0,
   "remoteEntry": 0,
@@ -16,7 +16,8 @@
   "bySource": {
     "rabota.by": 25,
     "telegram": 4,
-    "belmeta.com": 6
+    "belmeta.com": 6,
+    "linkedin": 7
   },
   "byTrack": {
     "Стажировки": {

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T04:45:23.020Z",
+  "generatedAt": "2026-12-11T05:30:10.029Z",
   "window": {
     "start": "2026-11-28",
     "end": "2026-12-11",
     "days": 14
   },
-  "sample": 374,
+  "sample": 381,
   "top": {
     "track": "Аналитика",
     "score": 61.4,
@@ -778,7 +778,7 @@
       "category": "infra",
       "entry": 1,
       "strict": 1,
-      "total": 23,
+      "total": 29,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
