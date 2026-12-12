@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T22:24:23.630Z",
+ "updatedAt": "2026-12-12T04:30:44.804Z",
  "vacancies": {
   "124768153": {
    "id": "124768153",
@@ -27450,7 +27450,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -27482,7 +27482,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27546,7 +27546,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": true,
    "entryReason": "keyword:стажер",
    "skills": [],
@@ -27806,7 +27806,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27841,7 +27841,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28271,7 +28271,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28306,7 +28306,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28341,7 +28341,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28376,7 +28376,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28441,7 +28441,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28476,7 +28476,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28788,6 +28788,71 @@
    ],
    "english": null,
    "descSnippet": "Специалист по защите информации – PowerShell, Bash, Python , Ansible; - Опыт настройки WAF, AntiDDoS. - Опыт работы с СЗИ (средствами ... Дата планируемого открытия вакансии: 4 января 2027 г. Обязанности: - Участие в ведении процессов ... 2 500 - 3 000 BYN",
+   "keySkills": []
+  },
+  "li:4499170027": {
+   "id": "li:4499170027",
+   "source": "linkedin",
+   "name": "BackEnd Developer (Java/Kotlin)",
+   "company": "Softnetix",
+   "area": "Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://by.linkedin.com/jobs/view/backend-developer-java-kotlin-at-softnetix-4499170027",
+   "tracks": [
+    "Backend / Java"
+   ],
+   "queries": [
+    "java"
+   ],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Java",
+    "Kotlin"
+   ],
+   "english": null,
+   "descSnippet": "BackEnd Developer (Java/Kotlin)",
+   "keySkills": []
+  },
+  "li:4456509365": {
+   "id": "li:4456509365",
+   "source": "linkedin",
+   "name": "Senior Full Stack Engineer - APAC/EMEA",
+   "company": "Deel",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-11",
+   "url": "https://by.linkedin.com/jobs/view/senior-full-stack-engineer-apac-emea-at-deel-4456509365",
+   "tracks": [
+    "LinkedIn"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Senior Full Stack Engineer - APAC/EMEA",
    "keySkills": []
   }
  }

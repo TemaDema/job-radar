@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T22:24:23.648Z",
+  "generatedAt": "2026-12-12T04:30:44.831Z",
   "window": {
     "start": "2026-11-29",
     "end": "2026-12-12",
     "days": 14
   },
-  "sample": 398,
+  "sample": 400,
   "top": {
     "track": "Аналитика",
     "score": 60,
@@ -616,7 +616,7 @@
       "category": "dev",
       "entry": 4,
       "strict": 4,
-      "total": 15,
+      "total": 16,
       "remote": 1,
       "remotePct": 25,
       "withSalary": 0,
