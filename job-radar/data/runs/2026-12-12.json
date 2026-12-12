@@ -2,14 +2,9 @@
   "date": "2026-12-12",
   "runs": [
     {
-      "env": "ci",
-      "at": "2026-12-12T04:30:44.816Z",
-      "sourcesOk": [
-        "rabota.by",
-        "telegram",
-        "praca.by",
-        "belmeta.com"
-      ],
+      "env": "local",
+      "at": "2026-12-12T05:30:10.216Z",
+      "sourcesOk": [],
       "sourcesFailed": [
         "linkedin"
       ],
@@ -18,9 +13,14 @@
       "captcha": false
     },
     {
-      "env": "local",
-      "at": "2026-12-12T05:30:10.216Z",
-      "sourcesOk": [],
+      "env": "ci",
+      "at": "2026-12-12T08:56:46.892Z",
+      "sourcesOk": [
+        "rabota.by",
+        "telegram",
+        "praca.by",
+        "belmeta.com"
+      ],
       "sourcesFailed": [
         "linkedin"
       ],
