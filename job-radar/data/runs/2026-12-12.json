@@ -16,6 +16,17 @@
       "newTotal": 33,
       "newEntry": 4,
       "captcha": false
+    },
+    {
+      "env": "local",
+      "at": "2026-12-12T05:30:10.216Z",
+      "sourcesOk": [],
+      "sourcesFailed": [
+        "linkedin"
+      ],
+      "newTotal": 33,
+      "newEntry": 4,
+      "captcha": false
     }
   ]
 }
