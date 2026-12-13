@@ -1,8 +1,8 @@
 {
-  "lastRunAt": "2026-12-13T05:30:01.661Z",
-  "lastSuccessAt": "2026-12-13T05:30:07.163Z",
+  "lastRunAt": "2026-12-13T07:02:23.401Z",
+  "lastSuccessAt": "2026-12-13T07:02:26.944Z",
   "today": "2026-12-13",
-  "env": "local",
+  "env": "ci",
   "sources": [
     "linkedin"
   ],
@@ -685,6 +685,19 @@
     },
     {
       "at": "2026-12-13T05:30:07.163Z",
+      "today": "2026-12-13",
+      "newTotal": 4,
+      "newEntry": 0,
+      "sources": [
+        "rabota.by",
+        "telegram",
+        "linkedin",
+        "praca.by",
+        "belmeta.com"
+      ]
+    },
+    {
+      "at": "2026-12-13T07:02:26.944Z",
       "today": "2026-12-13",
       "newTotal": 4,
       "newEntry": 0,
