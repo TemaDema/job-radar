@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T07:02:26.922Z",
+ "updatedAt": "2026-12-13T09:00:13.556Z",
  "vacancies": {
   "124768153": {
    "id": "124768153",
@@ -27636,7 +27636,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-10",
+   "lastSeen": "2026-12-13",
    "entry": false,
    "entryReason": null,
    "skills": [],

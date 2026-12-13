@@ -2,17 +2,6 @@
   "date": "2026-12-13",
   "runs": [
     {
-      "env": "local",
-      "at": "2026-12-13T05:30:07.138Z",
-      "sourcesOk": [],
-      "sourcesFailed": [
-        "linkedin"
-      ],
-      "newTotal": 4,
-      "newEntry": 0,
-      "captcha": false
-    },
-    {
       "env": "ci",
       "at": "2026-12-13T07:02:26.927Z",
       "sourcesOk": [
@@ -24,6 +13,17 @@
       "sourcesFailed": [
         "linkedin"
       ],
+      "newTotal": 4,
+      "newEntry": 0,
+      "captcha": false
+    },
+    {
+      "env": "local",
+      "at": "2026-12-13T09:00:13.561Z",
+      "sourcesOk": [
+        "linkedin"
+      ],
+      "sourcesFailed": [],
       "newTotal": 4,
       "newEntry": 0,
       "captcha": false
