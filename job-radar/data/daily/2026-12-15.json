@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T23:22:19.402Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 20,
+  "newEntry": 4,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 15,
+    "telegram": 3,
+    "belmeta.com": 2
+  },
+  "byTrack": {
+    "1С / ERP": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": 1700,
+      "withSalary": 1
+    },
+    "Аналитика": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "1С": 2,
+    "QA": 2,
+    "Bitrix": 1,
+    "Excel": 1,
+    "Figma": 1,
+    "Photoshop": 1,
+    "SEO": 1,
+    "Agile": 1,
+    "C++": 1,
+    "Docker": 1,
+    "Git": 1,
+    "Linux": 1,
+    "SQL": 1
+  },
+  "topCompanies": {
+    "ПикселПлекс Лабс": 2,
+    "СМУ№7": 1,
+    "Прогреем": 1
+  }
+}
