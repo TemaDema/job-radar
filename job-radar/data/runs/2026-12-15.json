@@ -3,16 +3,15 @@
   "runs": [
     {
       "env": "ci",
-      "at": "2026-12-15T00:02:09.845Z",
+      "at": "2026-12-15T08:56:40.586Z",
       "sourcesOk": [
         "rabota.by",
         "telegram",
         "linkedin",
-        "belmeta.com"
-      ],
-      "sourcesFailed": [
+        "belmeta.com",
         "praca.by"
       ],
+      "sourcesFailed": [],
       "newTotal": 20,
       "newEntry": 4,
       "captcha": false
