@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:56:40.605Z",
-  "lastRun": "2026-12-15T00:02:09.863Z",
+  "generatedAt": "2026-12-15T17:05:40.940Z",
+  "lastRun": "2026-12-15T08:56:40.607Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,14 +8,14 @@
     "end": "2026-12-15",
     "days": 7
   },
-  "totalInStore": 745,
-  "newAll": 176,
-  "newEntry": 33,
-  "strictNoExperience": 21,
+  "totalInStore": 743,
+  "newAll": 174,
+  "newEntry": 31,
+  "strictNoExperience": 20,
   "remote": 5,
-  "withSalary": 15,
+  "withSalary": 13,
   "bySource": {
-    "rabota.by": 121,
+    "rabota.by": 119,
     "belmeta.com": 20,
     "linkedin": 16,
     "telegram": 14,
@@ -31,7 +31,6 @@
     "C++": 3,
     "Agile": 3,
     "REST": 3,
-    "Excel": 3,
     "API": 3,
     "Docker": 3,
     "Confluence": 3,
@@ -41,6 +40,7 @@
     "Java": 2,
     "Kubernetes": 2,
     "TCP/IP": 2,
-    "JSON": 2
+    "JSON": 2,
+    "HTTP": 2
   }
 }
