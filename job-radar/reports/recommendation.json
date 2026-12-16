@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:13:34.477Z",
+  "generatedAt": "2026-12-16T05:30:41.212Z",
   "window": {
     "start": "2026-12-03",
     "end": "2026-12-16",
@@ -405,6 +405,15 @@
       ],
       "vacancies": [
         {
+          "name": "Администратор сетей",
+          "company": "Гомельская городская клиническая поликлиника № 11",
+          "area": "Гомель",
+          "salary": "1 200–1 400 BYN",
+          "formats": "",
+          "url": "https://praca.by/vacancy/726460/",
+          "experience": "без опыта"
+        },
+        {
           "name": "Системный администратор",
           "company": "Доктор Сервер",
           "area": "Минск",
@@ -420,15 +429,6 @@
           "salary": "400–500 BYN",
           "formats": "офис",
           "url": "https://rabota.by/vacancy/140478016",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Администратор сетей",
-          "company": "Гомельская городская клиническая поликлиника № 11",
-          "area": "Гомель",
-          "salary": "1 200–1 400 BYN",
-          "formats": "",
-          "url": "https://praca.by/vacancy/726460/",
           "experience": "без опыта"
         }
       ]
@@ -675,7 +675,7 @@
       "category": "1c",
       "entry": 3,
       "strict": 1,
-      "total": 28,
+      "total": 29,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 1,
