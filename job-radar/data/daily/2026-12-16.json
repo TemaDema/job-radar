@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:31:59.936Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 29,
+  "newEntry": 2,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 2,
+  "bySource": {
+    "rabota.by": 22,
+    "telegram": 1,
+    "linkedin": 5,
+    "belmeta.com": 1
+  },
+  "byTrack": {
+    "Администрирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 450,
+      "withSalary": 1
+    },
+    "Backend / Python": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "API": 1,
+    "CI/CD": 1,
+    "Django": 1,
+    "Docker": 1,
+    "FastAPI": 1,
+    "Git": 1,
+    "HTTP": 1,
+    "JSON": 1,
+    "Linux": 1,
+    "Nginx": 1,
+    "PostgreSQL": 1,
+    "Python": 1,
+    "REST": 1,
+    "Redis": 1,
+    "SQL": 1
+  },
+  "topCompanies": {
+    "Раковский социальный пансионат Ислочанка": 1,
+    "Мегасклад": 1
+  }
+}
