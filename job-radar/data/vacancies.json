@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T20:26:44.922Z",
+ "updatedAt": "2026-12-16T23:32:49.380Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -32,7 +32,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -190,7 +190,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -230,7 +230,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -309,7 +309,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -348,7 +348,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -427,7 +427,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -792,7 +792,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1290,7 +1290,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1331,7 +1331,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1536,7 +1536,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1579,7 +1579,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1707,7 +1707,7 @@
     "data-scientist"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1789,7 +1789,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1829,7 +1829,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1871,7 +1871,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1913,7 +1913,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1953,7 +1953,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1993,7 +1993,7 @@
     "support"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2542,7 +2542,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2582,7 +2582,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2661,7 +2661,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2701,7 +2701,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -2867,7 +2867,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3066,7 +3066,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3208,7 +3208,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3288,7 +3288,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3493,7 +3493,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [],
@@ -3572,7 +3572,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -3784,7 +3784,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -3823,7 +3823,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -4069,7 +4069,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -4351,7 +4351,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -4429,7 +4429,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5519,7 +5519,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -5637,7 +5637,7 @@
     "testing"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5676,7 +5676,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5876,7 +5876,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -5915,7 +5915,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6038,7 +6038,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6157,7 +6157,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6235,7 +6235,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6274,7 +6274,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -6400,7 +6400,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -6447,7 +6447,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [],
@@ -6530,7 +6530,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6647,7 +6647,7 @@
     "intern"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [],
@@ -6731,7 +6731,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -6816,7 +6816,7 @@
     "python"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7259,7 +7259,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7459,7 +7459,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7498,7 +7498,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7537,7 +7537,7 @@
     "qa-testirovshik"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7577,7 +7577,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7618,7 +7618,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7699,7 +7699,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7739,7 +7739,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7780,7 +7780,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7821,7 +7821,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7860,7 +7860,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7899,7 +7899,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7938,7 +7938,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8016,7 +8016,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8057,7 +8057,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8135,7 +8135,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8296,7 +8296,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8537,7 +8537,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8658,7 +8658,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8697,7 +8697,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8737,7 +8737,7 @@
     "junior"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -9152,7 +9152,7 @@
     "devops"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9239,7 +9239,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9663,7 +9663,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9741,7 +9741,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -9981,7 +9981,7 @@
     "verstalshchik"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10182,7 +10182,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10730,7 +10730,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -10810,7 +10810,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -10857,7 +10857,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11024,7 +11024,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11104,7 +11104,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11614,7 +11614,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11653,7 +11653,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -11694,7 +11694,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12156,7 +12156,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12234,7 +12234,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12273,7 +12273,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12312,7 +12312,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12352,7 +12352,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12393,7 +12393,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12476,7 +12476,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12821,7 +12821,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -12867,7 +12867,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -12906,7 +12906,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13104,7 +13104,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13509,7 +13509,7 @@
     "1c"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13589,7 +13589,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13673,7 +13673,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -13963,7 +13963,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14005,7 +14005,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14181,7 +14181,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14371,7 +14371,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14454,7 +14454,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14494,7 +14494,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14742,7 +14742,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14825,7 +14825,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14867,7 +14867,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14989,7 +14989,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15033,7 +15033,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15612,7 +15612,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15652,7 +15652,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -15773,7 +15773,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16100,7 +16100,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -16438,7 +16438,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -16479,7 +16479,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17070,7 +17070,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17122,7 +17122,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -17417,7 +17417,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17582,7 +17582,7 @@
     "support"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17623,7 +17623,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17666,7 +17666,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17708,7 +17708,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17750,7 +17750,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -17977,7 +17977,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -18263,7 +18263,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18349,7 +18349,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -18880,7 +18880,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-14T00:32:35.327+03:00",
+   "publishedAt": "2026-12-17T00:32:35.327+03:00",
    "url": "https://rabota.by/vacancy/140237772",
    "tracks": [
     "Аналитика"
@@ -18889,7 +18889,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19014,7 +19014,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19137,7 +19137,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19434,7 +19434,7 @@
     "csharp"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19476,7 +19476,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -19938,7 +19938,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -19994,7 +19994,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -20342,7 +20342,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20708,7 +20708,7 @@
     "support"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20748,7 +20748,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20790,7 +20790,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -20831,7 +20831,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -20919,7 +20919,7 @@
     "verstalshchik"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21001,7 +21001,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21042,7 +21042,7 @@
     "support"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -21130,7 +21130,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21216,7 +21216,7 @@
     "testing"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21258,7 +21258,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21298,7 +21298,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21339,7 +21339,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -21389,7 +21389,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21432,7 +21432,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21474,7 +21474,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21514,7 +21514,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21554,7 +21554,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21594,7 +21594,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21634,7 +21634,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21674,7 +21674,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21716,7 +21716,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21758,7 +21758,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21799,7 +21799,7 @@
     "qa-testirovshik"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21840,7 +21840,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21880,7 +21880,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -21930,7 +21930,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -21970,7 +21970,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22010,7 +22010,7 @@
     "support"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22053,7 +22053,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22093,7 +22093,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22143,7 +22143,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22183,7 +22183,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22227,7 +22227,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22268,7 +22268,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22310,7 +22310,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22350,7 +22350,7 @@
     "support"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22395,7 +22395,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22436,7 +22436,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22476,7 +22476,7 @@
     "testing"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22518,7 +22518,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22559,7 +22559,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22639,7 +22639,7 @@
     "testing"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -22696,7 +22696,7 @@
     "data-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22736,7 +22736,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22778,7 +22778,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22818,7 +22818,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22860,7 +22860,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22902,7 +22902,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -22956,7 +22956,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -22996,7 +22996,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23079,7 +23079,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -23125,7 +23125,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23166,7 +23166,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -23218,7 +23218,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23258,7 +23258,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23298,7 +23298,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23340,7 +23340,7 @@
     "support"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23382,7 +23382,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23422,7 +23422,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23462,7 +23462,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23502,7 +23502,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23542,7 +23542,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -23583,7 +23583,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23626,7 +23626,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23666,7 +23666,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23706,7 +23706,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23746,7 +23746,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23786,7 +23786,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23826,7 +23826,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23866,7 +23866,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23912,7 +23912,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23953,7 +23953,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -23994,7 +23994,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24037,7 +24037,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24079,7 +24079,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24119,7 +24119,7 @@
     "python"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24159,7 +24159,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24203,7 +24203,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -24264,7 +24264,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24304,7 +24304,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24346,7 +24346,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24387,7 +24387,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24430,7 +24430,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24471,7 +24471,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24512,7 +24512,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24554,7 +24554,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24599,7 +24599,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24639,7 +24639,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -24684,7 +24684,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24734,7 +24734,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -24805,7 +24805,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24847,7 +24847,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24887,7 +24887,7 @@
     "dev-role"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -24927,7 +24927,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -25077,7 +25077,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -25109,7 +25109,7 @@
     "ux"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25145,7 +25145,7 @@
     "junior"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -25193,7 +25193,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25244,7 +25244,7 @@
     "dotnet"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -25303,7 +25303,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -26310,7 +26310,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -26542,7 +26542,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27100,7 +27100,7 @@
     "devops"
    ],
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -27148,7 +27148,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:младший",
    "skills": [],
@@ -28518,7 +28518,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -28902,7 +28902,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -28934,7 +28934,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -29007,7 +29007,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -29041,7 +29041,7 @@
     "system-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -29075,7 +29075,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -29108,7 +29108,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -29239,7 +29239,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -29882,7 +29882,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -29912,7 +29912,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:джун",
    "skills": [],
@@ -29946,7 +29946,7 @@
     "ux"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -29976,7 +29976,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:intern",
    "skills": [
@@ -30013,7 +30013,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -30507,7 +30507,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [],
@@ -30541,7 +30541,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -30579,7 +30579,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -30615,7 +30615,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -30640,7 +30640,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15819249&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -30649,7 +30649,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -30674,7 +30674,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/viewjob?id=15819744&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -30683,7 +30683,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31114,7 +31114,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:джун",
    "skills": [
@@ -31149,7 +31149,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31478,7 +31478,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31501,14 +31501,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-12",
    "url": "https://belmeta.com/jobdesc?id=15821032&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31542,7 +31542,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31578,7 +31578,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31614,7 +31614,7 @@
     "qa-testirovshik"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31637,14 +31637,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-14",
+   "publishedAt": "2026-12-15",
    "url": "https://belmeta.com/jobdesc?id=15824393&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31667,7 +31667,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-14",
+   "publishedAt": "2026-12-15",
    "url": "https://belmeta.com/jobdesc?id=15824216&src=js",
    "tracks": [
     "Администрирование"
@@ -31676,7 +31676,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31708,7 +31708,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31740,7 +31740,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31770,7 +31770,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31800,7 +31800,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31887,14 +31887,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-15",
+   "publishedAt": "2026-12-16",
    "url": "https://belmeta.com/jobdesc?id=15826117&src=js",
    "tracks": [
     "Другое"
    ],
    "queries": [],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31928,7 +31928,7 @@
     "junior"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -31964,7 +31964,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31996,7 +31996,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32028,7 +32028,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -32067,7 +32067,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -32103,7 +32103,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "entry": false,
    "entryReason": null,
    "skills": [],
