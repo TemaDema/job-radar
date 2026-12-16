@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T05:30:41.197Z",
+ "updatedAt": "2026-12-16T20:26:44.922Z",
  "vacancies": {
+  "91986196": {
+   "id": "91986196",
+   "source": "rabota.by",
+   "name": "Системный программист ядра (Linux-like) в г. Минск",
+   "company": "UserGate",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T06:19:49.449+03:00",
+   "url": "https://rabota.by/vacancy/91986196",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
   "124768153": {
    "id": "124768153",
    "source": "rabota.by",
@@ -357,6 +395,46 @@
    "descSnippet": "",
    "keySkills": []
   },
+  "133296357": {
+   "id": "133296357",
+   "source": "rabota.by",
+   "name": "Head of QA",
+   "company": "ОпенМайГейм",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T11:39:10.524+03:00",
+   "url": "https://rabota.by/vacancy/133296357",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
   "133665374": {
    "id": "133665374",
    "name": "Full Stack Test Engineer Trainee",
@@ -705,7 +783,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T14:09:08.725+03:00",
+   "publishedAt": "2026-12-16T14:09:08.725+03:00",
    "url": "https://rabota.by/vacancy/135129162",
    "tracks": [
     "Администрирование"
@@ -1423,6 +1501,92 @@
    "descSnippet": "",
    "keySkills": []
   },
+  "137062043": {
+   "id": "137062043",
+   "source": "rabota.by",
+   "name": "Ведущий бизнес-аналитик 1С:ERP",
+   "company": "ЮКОЛА-ИНФО-Брест",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      10
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T14:17:09.059+03:00",
+   "url": "https://rabota.by/vacancy/137062043",
+   "tracks": [
+    "Аналитика",
+    "1С / ERP"
+   ],
+   "queries": [
+    "business-analyst",
+    "1c"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "137062184": {
+   "id": "137062184",
+   "source": "rabota.by",
+   "name": "Ведущий бизнес-аналитик 1С:ERP",
+   "company": "ЮКОЛА-ИНФО-Брест",
+   "area": "Гомель",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      10
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T14:17:14.057+03:00",
+   "url": "https://rabota.by/vacancy/137062184",
+   "tracks": [
+    "Аналитика",
+    "1С / ERP"
+   ],
+   "queries": [
+    "business-analyst",
+    "1c"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
   "137072992": {
    "id": "137072992",
    "source": "rabota.by",
@@ -1534,7 +1698,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T10:45:57.851+03:00",
+   "publishedAt": "2026-12-16T10:45:57.851+03:00",
    "url": "https://rabota.by/vacancy/137095736",
    "tracks": [
     "Data / ML"
@@ -2893,7 +3057,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:19:35.679+03:00",
+   "publishedAt": "2026-12-16T15:19:35.679+03:00",
    "url": "https://rabota.by/vacancy/138760407",
    "tracks": [
     "Аналитика"
@@ -3031,7 +3195,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:16:13.834+03:00",
+   "publishedAt": "2026-12-16T09:16:13.834+03:00",
    "url": "https://rabota.by/vacancy/138797233",
    "tracks": [
     "Backend / Java",
@@ -3113,7 +3277,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:26:18.203+03:00",
+   "publishedAt": "2026-12-16T09:26:18.203+03:00",
    "url": "https://rabota.by/vacancy/138825465",
    "tracks": [
     "Поддержка / Helpdesk",
@@ -3295,6 +3459,48 @@
    "english": null,
    "descSnippet": "",
    "keySkills": []
+  },
+  "138892029": {
+   "id": "138892029",
+   "source": "rabota.by",
+   "name": "Менеджер проектов в направлении кибербезопасности (intern)",
+   "company": "Брайт Эйдженси",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      107
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T13:59:17.789+03:00",
+   "url": "https://rabota.by/vacancy/138892029",
+   "tracks": [
+    "Стажировки"
+   ],
+   "queries": [
+    "intern"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": true,
+   "entryReason": "keyword:intern",
+   "skills": [],
+   "english": "B2",
+   "descSnippet": "Кадровое агентство Brightman находится в поиске участников в Программу развития менеджмента в направлении кибербезопасности (intern) для своего клиента - крупной IT-компании. Хотите начать карьеру в IT-менеджменте и работать на стыке управления проектами и информационной безопасности? Выпускники одного из её треков пойдут в направление Security Services. Наш заказчик – это международная IT-компани",
+   "keySkills": [],
+   "detailsFetchedAt": "2026-12-16T20:26:42.921Z"
   },
   "138903693": {
    "id": "138903693",
@@ -3568,7 +3774,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:59:05.939+03:00",
+   "publishedAt": "2026-12-16T09:59:05.939+03:00",
    "url": "https://rabota.by/vacancy/138963849",
    "tracks": [
     "QA / Тестирование"
@@ -4214,7 +4420,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T17:41:58.343+03:00",
+   "publishedAt": "2026-12-16T17:41:58.343+03:00",
    "url": "https://rabota.by/vacancy/139069727",
    "tracks": [
     "Аналитика"
@@ -5461,7 +5667,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T10:35:59.936+03:00",
+   "publishedAt": "2026-12-16T10:35:59.936+03:00",
    "url": "https://rabota.by/vacancy/139234065",
    "tracks": [
     "Разработка (общее)"
@@ -5700,7 +5906,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:31:41.074+03:00",
+   "publishedAt": "2026-12-16T09:31:41.074+03:00",
    "url": "https://rabota.by/vacancy/139293772",
    "tracks": [
     "Аналитика"
@@ -6020,7 +6226,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:19:39.906+03:00",
+   "publishedAt": "2026-12-16T15:19:39.906+03:00",
    "url": "https://rabota.by/vacancy/139358433",
    "tracks": [
     "Администрирование"
@@ -7920,7 +8126,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:51:27.268+03:00",
+   "publishedAt": "2026-12-16T09:51:27.268+03:00",
    "url": "https://rabota.by/vacancy/139644085",
    "tracks": [
     "Аналитика"
@@ -8078,7 +8284,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T11:04:59.586+03:00",
+   "publishedAt": "2026-12-16T11:04:59.586+03:00",
    "url": "https://rabota.by/vacancy/139648340",
    "tracks": [
     "Backend / Java",
@@ -8443,7 +8649,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-19T16:54:44.269+03:00",
+   "publishedAt": "2026-12-16T09:33:59.394+03:00",
    "url": "https://rabota.by/vacancy/139670545",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -8452,7 +8658,7 @@
     "support"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-12-16",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -8482,7 +8688,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T19:14:58.255+03:00",
+   "publishedAt": "2026-12-16T19:14:58.255+03:00",
    "url": "https://rabota.by/vacancy/139673907",
    "tracks": [
     "Разработка (общее)"
@@ -8522,7 +8728,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T19:15:47.732+03:00",
+   "publishedAt": "2026-12-16T19:15:47.732+03:00",
    "url": "https://rabota.by/vacancy/139673912",
    "tracks": [
     "Junior"
@@ -11399,7 +11605,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T16:05:07.696+03:00",
+   "publishedAt": "2026-12-16T16:05:07.696+03:00",
    "url": "https://rabota.by/vacancy/139854866",
    "tracks": [
     "Администрирование"
@@ -11438,7 +11644,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T16:05:23.480+03:00",
+   "publishedAt": "2026-12-16T16:05:23.480+03:00",
    "url": "https://rabota.by/vacancy/139854881",
    "tracks": [
     "Администрирование"
@@ -11477,7 +11683,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T16:07:19.793+03:00",
+   "publishedAt": "2026-12-16T16:07:19.793+03:00",
    "url": "https://rabota.by/vacancy/139855007",
    "tracks": [
     "1С / ERP",
@@ -12691,7 +12897,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-12T12:11:21.215+03:00",
+   "publishedAt": "2026-12-15T12:11:21.215+03:00",
    "url": "https://rabota.by/vacancy/139913885",
    "tracks": [
     "Аналитика"
@@ -12700,7 +12906,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-16",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -14527,7 +14733,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T14:00:38.227+03:00",
+   "publishedAt": "2026-12-16T14:00:38.227+03:00",
    "url": "https://rabota.by/vacancy/140029333",
    "tracks": [
     "Администрирование"
@@ -14609,7 +14815,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:05:53.447+03:00",
+   "publishedAt": "2026-12-16T15:05:53.447+03:00",
    "url": "https://rabota.by/vacancy/140040466",
    "tracks": [
     "QA / Тестирование"
@@ -14650,7 +14856,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:29:32.828+03:00",
+   "publishedAt": "2026-12-16T15:29:32.828+03:00",
    "url": "https://rabota.by/vacancy/140044036",
    "tracks": [
     "Backend / другое",
@@ -14772,7 +14978,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T18:30:29.649+03:00",
+   "publishedAt": "2026-12-16T18:30:29.649+03:00",
    "url": "https://rabota.by/vacancy/140050971",
    "tracks": [
     "DevOps / Cloud",
@@ -14814,7 +15020,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T18:45:02.944+03:00",
+   "publishedAt": "2026-12-16T18:45:02.944+03:00",
    "url": "https://rabota.by/vacancy/140051132",
    "tracks": [
     "Backend / Java",
@@ -17202,7 +17408,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T18:05:40.700+03:00",
+   "publishedAt": "2026-12-16T18:05:40.700+03:00",
    "url": "https://rabota.by/vacancy/140164622",
    "tracks": [
     "1С / ERP"
@@ -17367,7 +17573,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:33:22.855+03:00",
+   "publishedAt": "2026-12-16T09:33:22.855+03:00",
    "url": "https://rabota.by/vacancy/140197113",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -17408,7 +17614,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:50:23.509+03:00",
+   "publishedAt": "2026-12-16T09:50:23.509+03:00",
    "url": "https://rabota.by/vacancy/140198253",
    "tracks": [
     "Аналитика"
@@ -17448,7 +17654,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:59:07.349+03:00",
+   "publishedAt": "2026-12-16T09:59:07.349+03:00",
    "url": "https://rabota.by/vacancy/140198777",
    "tracks": [
     "Backend / .NET",
@@ -17491,7 +17697,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T10:06:14.502+03:00",
+   "publishedAt": "2026-12-16T10:06:14.502+03:00",
    "url": "https://rabota.by/vacancy/140199300",
    "tracks": [
     "Backend / PHP",
@@ -17533,7 +17739,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T10:37:30.094+03:00",
+   "publishedAt": "2026-12-16T10:37:30.094+03:00",
    "url": "https://rabota.by/vacancy/140200969",
    "tracks": [
     "Backend / Python",
@@ -18128,7 +18334,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T14:58:09.715+03:00",
+   "publishedAt": "2026-12-16T14:58:09.715+03:00",
    "url": "https://rabota.by/vacancy/140220734",
    "tracks": [
     "Frontend / JS",
@@ -20997,7 +21203,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:00:02.462+03:00",
+   "publishedAt": "2026-12-16T09:00:02.462+03:00",
    "url": "https://rabota.by/vacancy/140334789",
    "tracks": [
     "Backend / Java",
@@ -21021,7 +21227,7 @@
   "140335435": {
    "id": "140335435",
    "source": "rabota.by",
-   "name": "Ведущий инженер-программист в отдел АСУТП",
+   "name": "Ведущий инженер-программист по производству (АСУТП)",
    "company": "Криница",
    "area": "Минск",
    "salaryFrom": 3500,
@@ -21041,7 +21247,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:16:44.061+03:00",
+   "publishedAt": "2026-12-16T09:16:44.061+03:00",
    "url": "https://rabota.by/vacancy/140335435",
    "tracks": [
     "Backend / другое",
@@ -21083,7 +21289,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T09:28:12.355+03:00",
+   "publishedAt": "2026-12-16T09:28:12.355+03:00",
    "url": "https://rabota.by/vacancy/140335845",
    "tracks": [
     "UI/UX дизайн"
@@ -21170,7 +21376,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T11:01:09.177+03:00",
+   "publishedAt": "2026-12-16T11:01:09.177+03:00",
    "url": "https://rabota.by/vacancy/140340591",
    "tracks": [
     "1С / ERP",
@@ -21755,7 +21961,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:18:26.097+03:00",
+   "publishedAt": "2026-12-16T15:18:26.097+03:00",
    "url": "https://rabota.by/vacancy/140351790",
    "tracks": [
     "Администрирование"
@@ -21795,7 +22001,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T15:23:02.358+03:00",
+   "publishedAt": "2026-12-16T15:23:02.358+03:00",
    "url": "https://rabota.by/vacancy/140351973",
    "tracks": [
     "Поддержка / Helpdesk"
@@ -21918,7 +22124,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-13T17:12:57.237+03:00",
+   "publishedAt": "2026-12-16T17:12:57.237+03:00",
    "url": "https://rabota.by/vacancy/140356939",
    "tracks": [
     "Frontend / JS",
@@ -22457,6 +22663,46 @@
     "Функциональное тестирование"
    ],
    "detailsFetchedAt": "2026-12-11T22:24:16.888Z"
+  },
+  "140400795": {
+   "id": "140400795",
+   "source": "rabota.by",
+   "name": "Специалист по аналитике данных (Складские процессы)",
+   "company": "MEGATOP",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      10
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-11T15:46:11.824+03:00",
+   "url": "https://rabota.by/vacancy/140400795",
+   "tracks": [
+    "Data / ML"
+   ],
+   "queries": [
+    "data-analyst"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
   },
   "140408199": {
    "id": "140408199",
@@ -23981,6 +24227,713 @@
    "descSnippet": "🚀 Трек развития до Middle за 12–18 месяцев Удалённо · 50 000–65 000 ₽ на руки на старте · пересмотр каждые 3 месяца Ищем Junior Python-разработчика, который со временем сможет вырасти в самостоятельного Middle-разработчика или специалиста в одном из смежных технических направлений. Это не позиция, где джун просто получает мелкие задачи и «перекладывает JSON». Вы будете работать с реальной внутрен",
    "keySkills": [],
    "detailsFetchedAt": "2026-12-16T01:31:55.439Z"
+  },
+  "140535387": {
+   "id": "140535387",
+   "source": "rabota.by",
+   "name": "Full Stack Engineer (React Native+Node.js)",
+   "company": "Andersen",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "moreThan6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T09:17:07.190+03:00",
+   "url": "https://rabota.by/vacancy/140535387",
+   "tracks": [
+    "Frontend / JS",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "javascript",
+    "js",
+    "react",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140538348": {
+   "id": "140538348",
+   "source": "rabota.by",
+   "name": "Бизнес-аналитик в ИТ отдел",
+   "company": "Плэй хард",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T10:05:32.992+03:00",
+   "url": "https://rabota.by/vacancy/140538348",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140541126": {
+   "id": "140541126",
+   "source": "rabota.by",
+   "name": "Java разработчик Middle / Senior",
+   "company": "ЗефирГлобал",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T10:50:14.443+03:00",
+   "url": "https://rabota.by/vacancy/140541126",
+   "tracks": [
+    "Backend / Java",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "java",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140541141": {
+   "id": "140541141",
+   "source": "rabota.by",
+   "name": "Middle QA Engineer",
+   "company": "ЗефирГлобал",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T10:50:27.203+03:00",
+   "url": "https://rabota.by/vacancy/140541141",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa-testirovshik",
+    "qa"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140544877": {
+   "id": "140544877",
+   "source": "rabota.by",
+   "name": "Системный/бизнес-аналитик 1С (middle)",
+   "company": "21vek.by",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      148
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T11:46:36.903+03:00",
+   "url": "https://rabota.by/vacancy/140544877",
+   "tracks": [
+    "Аналитика",
+    "1С / ERP"
+   ],
+   "queries": [
+    "business-analyst",
+    "system-analyst",
+    "1c"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140546126": {
+   "id": "140546126",
+   "source": "rabota.by",
+   "name": "Системный администратор",
+   "company": "А3Клауд Солюшенс",
+   "area": "Минск",
+   "salaryFrom": 3100,
+   "salaryTo": null,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      113
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T11:59:08.652+03:00",
+   "url": "https://rabota.by/vacancy/140546126",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140546627": {
+   "id": "140546627",
+   "source": "rabota.by",
+   "name": "QA Engineer (Senior)",
+   "company": "Интернет-магазин Евроопт",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T12:09:24.227+03:00",
+   "url": "https://rabota.by/vacancy/140546627",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa-testirovshik",
+    "qa"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140546690": {
+   "id": "140546690",
+   "source": "rabota.by",
+   "name": ".Net Developer/ .NET-разработчик",
+   "company": "КБ Беспилотные Вертолеты",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T12:11:24.725+03:00",
+   "url": "https://rabota.by/vacancy/140546690",
+   "tracks": [
+    "Backend / .NET",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dotnet",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140556061": {
+   "id": "140556061",
+   "source": "rabota.by",
+   "name": "Forward Deployed Engineer — Creative Technologist (Node.js, Generative AI)",
+   "company": "Team.Inno / Фабрика инноваций и решений",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T14:52:33.503+03:00",
+   "url": "https://rabota.by/vacancy/140556061",
+   "tracks": [
+    "Frontend / JS",
+    "Backend / Node.js",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "javascript",
+    "js",
+    "nodejs",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140557344": {
+   "id": "140557344",
+   "source": "rabota.by",
+   "name": "Системный администратор",
+   "company": "Редакционно-издательское учреждение Издательский дом Звязда",
+   "area": "Минск",
+   "salaryFrom": 1500,
+   "salaryTo": 1500,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      113
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T15:19:15.593+03:00",
+   "url": "https://rabota.by/vacancy/140557344",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "Обязанности: • организация и обеспечение бесперебойного функционирования рабочих мест пользователей, а также необходимой для этого IT инфраструктуры; • сопровождение ПО, связанного с электронным документооборотом СМДО и ЭЦП; • оперативное устранение неисправностей в работе оборудования, ПО и сети; • администрирование локальной сети учреждения и коммуникационного оборудования; • контроль информацио",
+   "keySkills": [],
+   "detailsFetchedAt": "2026-12-16T20:26:40.559Z"
+  },
+  "140558424": {
+   "id": "140558424",
+   "source": "rabota.by",
+   "name": "Программист 1С интеграции, REST API",
+   "company": "ДевСпаркКлаб",
+   "area": "Минск",
+   "salaryFrom": 3000,
+   "salaryTo": 5000,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "REMOTE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T15:45:01.996+03:00",
+   "url": "https://rabota.by/vacancy/140558424",
+   "tracks": [
+    "1С / ERP",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "1c",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140559730": {
+   "id": "140559730",
+   "source": "rabota.by",
+   "name": "Junior Fullstack-разработчик (React, Node.js, TypeScript)",
+   "company": "ДевСпаркКлаб",
+   "area": "Минск",
+   "salaryFrom": 1500,
+   "salaryTo": 4000,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "REMOTE",
+    "HYBRID"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T15:57:29.256+03:00",
+   "url": "https://rabota.by/vacancy/140559730",
+   "tracks": [
+    "Frontend / JS",
+    "Backend / Node.js",
+    "Junior",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "javascript",
+    "js",
+    "react",
+    "nodejs",
+    "junior",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "API",
+    "CSS",
+    "Git",
+    "HTML",
+    "JavaScript",
+    "Next.js",
+    "Node.js",
+    "Playwright",
+    "PostgreSQL",
+    "REST",
+    "React",
+    "SQL",
+    "TypeScript"
+   ],
+   "english": null,
+   "descSnippet": "О компании: ООО «ДевСпаркКлаб» разрабатывает веб-систему для бизнеса: внутренние процессы, справочники, таблицы, формы, отчёты и интеграции с API. Проект на старте: вы будете собирать продукт с нуля вместе с более опытными разработчиками. Коммерческий опыт не обязателен, важны уровень и мотивация. На старте около 70% задач будут по frontend, постепенно добавятся простые задачи по backend под руков",
+   "keySkills": [
+    "CSS3",
+    "Frontend",
+    "Git",
+    "HTML5",
+    "JavaScript",
+    "Jest",
+    "Material UI",
+    "NestJS",
+    "Next.js",
+    "Node.js",
+    "PostgreSQL",
+    "REST API",
+    "React",
+    "SQL",
+    "TypeScript"
+   ],
+   "detailsFetchedAt": "2026-12-16T20:26:38.142Z"
+  },
+  "140559768": {
+   "id": "140559768",
+   "source": "rabota.by",
+   "name": "System Analyst",
+   "company": "Aston",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      148
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T15:58:55.138+03:00",
+   "url": "https://rabota.by/vacancy/140559768",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "system-analyst"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140560200": {
+   "id": "140560200",
+   "source": "rabota.by",
+   "name": "​​​​​​Инженер-программист (Embedded UI / Qt)",
+   "company": "АМБ-Инжиниринг",
+   "area": "Минск",
+   "salaryFrom": 3000,
+   "salaryTo": null,
+   "currency": "BYR",
+   "gross": false,
+   "salaryMode": "MONTH",
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T16:07:11.168+03:00",
+   "url": "https://rabota.by/vacancy/140560200",
+   "tracks": [
+    "Backend / другое",
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "engineer-programmer",
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140564079": {
+   "id": "140564079",
+   "source": "rabota.by",
+   "name": "Программист",
+   "company": "ГУП Национальное кадастровое агентство",
+   "area": "Минск",
+   "salaryFrom": 3700,
+   "salaryTo": 5000,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      96
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T16:56:00.599+03:00",
+   "url": "https://rabota.by/vacancy/140564079",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [
+    "dev-role"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "140565174": {
+   "id": "140565174",
+   "source": "rabota.by",
+   "name": "Системный аналитик",
+   "company": "ИВЦ Минфина",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      148
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-16T17:12:45.808+03:00",
+   "url": "https://rabota.by/vacancy/140565174",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "system-analyst"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
   },
   "tg:team_inno_jobs:382": {
    "id": "tg:team_inno_jobs:382",
@@ -29313,7 +30266,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-09",
    "url": "https://belmeta.com/jobdesc?id=15816365&src=js",
    "tracks": [
     "Другое"
@@ -29343,7 +30296,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-10",
+   "publishedAt": "2026-12-09",
    "url": "https://belmeta.com/jobdesc?id=15817241&src=js",
    "tracks": [
     "Другое"
@@ -29687,7 +30640,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-10",
    "url": "https://belmeta.com/jobdesc?id=15819249&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -29721,7 +30674,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-11",
+   "publishedAt": "2026-12-10",
    "url": "https://belmeta.com/viewjob?id=15819744&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -30548,7 +31501,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-12",
+   "publishedAt": "2026-12-11",
    "url": "https://belmeta.com/jobdesc?id=15821032&src=js",
    "tracks": [
     "Другое"
@@ -30684,7 +31637,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-15",
+   "publishedAt": "2026-12-14",
    "url": "https://belmeta.com/jobdesc?id=15824393&src=js",
    "tracks": [
     "Другое"
@@ -30714,7 +31667,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-15",
+   "publishedAt": "2026-12-14",
    "url": "https://belmeta.com/jobdesc?id=15824216&src=js",
    "tracks": [
     "Администрирование"
@@ -30947,6 +31900,215 @@
    "skills": [],
    "english": null,
    "descSnippet": "Бизнес- аналитик одного приложения. Сейчас мы в поиске \" Бизнес- аналитика \" (настройка CRM, Help Desk, Аналитика ), который превратит потребности бизнеса в работающие CRM, службу поддержки и отчёты. Аналитик ведёт ...",
+   "keySkills": []
+  },
+  "tg:jobforjunior:8678": {
+   "id": "tg:jobforjunior:8678",
+   "source": "telegram",
+   "name": "Junior Product Manager",
+   "company": "@jobforjunior",
+   "area": "Telegram",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "HYBRID"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16T16:58:57+00:00",
+   "url": "https://t.me/jobforjunior/8678",
+   "tracks": [
+    "Junior"
+   ],
+   "queries": [
+    "junior"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": true,
+   "entryReason": "keyword:junior",
+   "skills": [
+    "iOS"
+   ],
+   "english": null,
+   "descSnippet": "Junior Product Manager в Cacao Mobile — студия мобильной разработки, которая создаёт инновационные приложения для iOS в сферах здоровья, благополучия, развлечений и повседневных задач. Гибрид (Варшава). Описание вакансии. Ищет Кирилл Савчук, его пост на LinkedIn . Больше вакансий для продактов и проджектов: @forproducts",
+   "keySkills": []
+  },
+  "tg:forallqa:6256": {
+   "id": "tg:forallqa:6256",
+   "source": "telegram",
+   "name": "Middle QA Engineer (Manual)",
+   "company": "@forallqa",
+   "area": "Telegram",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16T14:54:57+00:00",
+   "url": "https://t.me/forallqa/6256",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "QA"
+   ],
+   "english": null,
+   "descSnippet": "Middle QA Engineer (Manual) в Евроторг — один из крупнейших частных продовольственных ритейлеров в Беларуси. Офис (Минск). Ищет Станислав Сподарик, его пост на LinkedIn .",
+   "keySkills": []
+  },
+  "bm:15821863": {
+   "id": "bm:15821863",
+   "source": "belmeta.com",
+   "name": "Специалист по аналитике данных (Складские процессы)",
+   "company": "Мегатоп",
+   "area": "Минский район",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16",
+   "url": "https://belmeta.com/jobdesc?id=15821863&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Специалист по аналитике данных (Складские процессы) Мы ищем аналитика в команду складской логистики. Ваша главная задача — обеспечивать руководство точной информацией и предлагать модели, которые сделают работу складов эффективнее и предсказуемее ...",
+   "keySkills": []
+  },
+  "bm:15828768": {
+   "id": "bm:15828768",
+   "source": "belmeta.com",
+   "name": "Middle QA Engineer",
+   "company": "ЗефирГлобал",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16",
+   "url": "https://belmeta.com/jobdesc?id=15828768&src=js",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "HTTP",
+    "Java",
+    "Kafka",
+    "QA",
+    "Redis",
+    "Spring"
+   ],
+   "english": null,
+   "descSnippet": "Middle QA Engineer Наша компания ЗАО \"ЗефирГлобал\" занимается разработкой биржевых решений. Технологический стек: Java 17+ Spring Boot Apache Kafka HTTP, WebSocket (реализация и протокол) noSQL databases (Redis ...",
+   "keySkills": []
+  },
+  "bm:15829632": {
+   "id": "bm:15829632",
+   "source": "belmeta.com",
+   "name": "Программист 1С интеграции, REST API",
+   "company": "ДевСпаркКлаб",
+   "area": "Минск",
+   "salaryFrom": 3000,
+   "salaryTo": 5000,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16",
+   "url": "https://belmeta.com/jobdesc?id=15829632&src=js",
+   "tracks": [
+    "1С / ERP"
+   ],
+   "queries": [
+    "1c"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "1С",
+    "API",
+    "REST"
+   ],
+   "english": null,
+   "descSnippet": "Программист 1С интеграции, REST API О компании: ООО «ДевСпаркКлаб» разрабатывает собственную ERP-систему и подключает её к 1С клиентов. Ищем программиста 1С, который возьмёт на себя интеграции: двусторонний обмен данными между нашей ... 3 000 - 5 000 BYN",
+   "keySkills": []
+  },
+  "bm:15828668": {
+   "id": "bm:15828668",
+   "source": "belmeta.com",
+   "name": "Системный администратор",
+   "company": "А3Клауд Солюшенс",
+   "area": "Минск",
+   "salaryFrom": 3100,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-16",
+   "url": "https://belmeta.com/jobdesc?id=15828668&src=js",
+   "tracks": [
+    "Администрирование"
+   ],
+   "queries": [
+    "sysadmin"
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Системный администратор Группа компаний «A3Cloud Solutions» приглашает мотивированного Системного администратора , любящего решать сложные технические задачи и стремящегося к развитию в области облачных технологий ... От 3 100 BYN",
    "keySkills": []
   }
  }

@@ -2,8 +2,19 @@
   "date": "2026-12-16",
   "runs": [
     {
+      "env": "local",
+      "at": "2026-12-16T05:30:41.204Z",
+      "sourcesOk": [
+        "praca.by"
+      ],
+      "sourcesFailed": [],
+      "newTotal": 29,
+      "newEntry": 2,
+      "captcha": false
+    },
+    {
       "env": "ci",
-      "at": "2026-12-16T05:13:34.464Z",
+      "at": "2026-12-16T20:26:44.934Z",
       "sourcesOk": [
         "rabota.by",
         "telegram",
@@ -13,19 +24,8 @@
       "sourcesFailed": [
         "praca.by"
       ],
-      "newTotal": 29,
-      "newEntry": 2,
-      "captcha": false
-    },
-    {
-      "env": "local",
-      "at": "2026-12-16T05:30:41.204Z",
-      "sourcesOk": [
-        "praca.by"
-      ],
-      "sourcesFailed": [],
-      "newTotal": 29,
-      "newEntry": 2,
+      "newTotal": 57,
+      "newEntry": 6,
       "captcha": false
     }
   ]

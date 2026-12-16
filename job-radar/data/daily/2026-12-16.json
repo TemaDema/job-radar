@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:30:41.203Z",
+  "generatedAt": "2026-12-16T20:26:44.933Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,25 +8,43 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 29,
-  "newEntry": 2,
+  "newTotal": 57,
+  "newEntry": 6,
   "searchErrors": 0,
-  "remoteEntry": 1,
-  "withSalary": 2,
+  "remoteEntry": 2,
+  "withSalary": 4,
   "bySource": {
-    "rabota.by": 22,
-    "telegram": 1,
+    "rabota.by": 44,
+    "telegram": 3,
     "linkedin": 5,
-    "belmeta.com": 1
+    "belmeta.com": 5
   },
   "byTrack": {
-    "Администрирование": {
+    "Стажировки": {
       "count": 1,
-      "strict": 1,
-      "salaryMedian": 450,
-      "withSalary": 1
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Администрирование": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 975,
+      "withSalary": 2
     },
     "Backend / Python": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Frontend / JS": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2750,
+      "withSalary": 1
+    },
+    "Junior": {
       "count": 1,
       "strict": 0,
       "salaryMedian": null,
@@ -34,24 +52,28 @@
     }
   },
   "topSkills": {
-    "API": 1,
+    "API": 2,
+    "Git": 2,
+    "PostgreSQL": 2,
+    "REST": 2,
+    "SQL": 2,
     "CI/CD": 1,
     "Django": 1,
     "Docker": 1,
     "FastAPI": 1,
-    "Git": 1,
     "HTTP": 1,
     "JSON": 1,
     "Linux": 1,
     "Nginx": 1,
-    "PostgreSQL": 1,
     "Python": 1,
-    "REST": 1,
-    "Redis": 1,
-    "SQL": 1
+    "Redis": 1
   },
   "topCompanies": {
+    "Брайт Эйдженси": 1,
     "Раковский социальный пансионат Ислочанка": 1,
-    "Мегасклад": 1
+    "Мегасклад": 1,
+    "Редакционно-издательское учреждение Издательский дом Звязда": 1,
+    "ДевСпаркКлаб": 1,
+    "@jobforjunior": 1
   }
 }

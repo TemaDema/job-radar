@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:30:41.217Z",
-  "lastRun": "2026-12-16T05:13:34.487Z",
+  "generatedAt": "2026-12-16T20:26:44.952Z",
+  "lastRun": "2026-12-16T05:30:41.219Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,28 +8,32 @@
     "end": "2026-12-16",
     "days": 7
   },
-  "totalInStore": 772,
-  "newAll": 132,
-  "newEntry": 12,
-  "strictNoExperience": 6,
-  "remote": 1,
-  "withSalary": 5,
+  "totalInStore": 800,
+  "newAll": 160,
+  "newEntry": 16,
+  "strictNoExperience": 8,
+  "remote": 2,
+  "withSalary": 7,
   "bySource": {
-    "rabota.by": 87,
+    "rabota.by": 109,
+    "belmeta.com": 19,
     "linkedin": 17,
-    "belmeta.com": 15,
-    "telegram": 10,
+    "telegram": 12,
     "praca.by": 3
   },
   "topSkills": {
-    "Git": 4,
-    "SQL": 4,
+    "Git": 5,
+    "SQL": 5,
     "QA": 4,
     "Linux": 3,
     "Android": 2,
     "C++": 2,
     "HTTP": 2,
     "Docker": 2,
+    "API": 2,
+    "PostgreSQL": 2,
+    "REST": 2,
+    "iOS": 2,
     "Kotlin": 1,
     "Scrum": 1,
     "AWS": 1,
@@ -37,10 +41,6 @@
     "Kubernetes": 1,
     "TCP/IP": 1,
     "Confluence": 1,
-    "Jira": 1,
-    "1С": 1,
-    "Agile": 1,
-    "API": 1,
-    "CI/CD": 1
+    "Jira": 1
   }
 }
