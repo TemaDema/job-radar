@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T21:29:26.147Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 10,
+  "newEntry": 5,
+  "searchErrors": 0,
+  "remoteEntry": 2,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 5,
+    "telegram": 2,
+    "linkedin": 1,
+    "belmeta.com": 2
+  },
+  "byTrack": {
+    "Junior": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / Node.js": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": 2750,
+      "withSalary": 1
+    },
+    "1С / ERP": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "JavaScript": 2,
+    "Node.js": 2,
+    "Android": 1,
+    "C++": 1,
+    "Flutter": 1,
+    "1С": 1,
+    "API": 1,
+    "React": 1,
+    "TypeScript": 1
+  },
+  "topCompanies": {
+    "@jobforjunior": 2,
+    "IDT Corporation": 1,
+    "Сму№7": 1,
+    "ДевСпаркКлаб": 1
+  }
+}
