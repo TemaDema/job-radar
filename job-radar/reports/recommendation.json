@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T16:55:10.055Z",
+  "generatedAt": "2026-12-18T18:29:54.153Z",
   "window": {
     "start": "2026-12-05",
     "end": "2026-12-18",
     "days": 14
   },
-  "sample": 363,
+  "sample": 367,
   "top": {
     "track": "Аналитика",
     "score": 58.6,
@@ -408,16 +408,16 @@
     },
     {
       "track": "Frontend / JS",
-      "score": 45,
+      "score": 44.4,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
       "category": "dev",
-      "entry": 7,
+      "entry": 8,
       "strict": 5,
-      "total": 23,
+      "total": 24,
       "remote": 2,
-      "remotePct": 29,
+      "remotePct": 25,
       "withSalary": 2,
       "salaryMedian": 2175,
       "salaryP25": 1600,
@@ -428,12 +428,12 @@
         "JavaScript",
         "React",
         "Git",
-        "API"
+        "Node.js"
       ],
       "reasons": [
-        "7 entry-level вакансий за 14 дн.",
+        "8 entry-level вакансий за 14 дн.",
         "5 строго «без опыта»",
-        "удалёнка в 29%",
+        "удалёнка в 25%",
         "медиана 2 175 BYN (n=2)",
         "типичный срок входа: 6–9 месяцев"
       ],
@@ -527,7 +527,7 @@
       "category": "infra",
       "entry": 4,
       "strict": 4,
-      "total": 57,
+      "total": 59,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 4,
@@ -550,21 +550,21 @@
       ],
       "vacancies": [
         {
-          "name": "Системный администратор",
-          "company": "Редакционно-издательское учреждение Издательский дом Звязда",
-          "area": "Минск",
-          "salary": "1 500–1 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140557344",
-          "experience": "без опыта"
-        },
-        {
           "name": "Администратор сетей",
           "company": "Гомельская городская клиническая поликлиника № 11",
           "area": "Гомель",
           "salary": "1 200–1 400 BYN",
           "formats": "",
           "url": "https://praca.by/vacancy/726460/",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Системный администратор",
+          "company": "Редакционно-издательское учреждение Издательский дом Звязда",
+          "area": "Минск",
+          "salary": "1 500–1 500 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140557344",
           "experience": "без опыта"
         },
         {
