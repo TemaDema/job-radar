@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T21:19:34.012Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 35,
+  "newEntry": 13,
+  "searchErrors": 0,
+  "remoteEntry": 2,
+  "withSalary": 3,
+  "bySource": {
+    "rabota.by": 22,
+    "telegram": 4,
+    "linkedin": 1,
+    "belmeta.com": 8
+  },
+  "byTrack": {
+    "Администрирование": {
+      "count": 3,
+      "strict": 3,
+      "salaryMedian": 1754,
+      "withSalary": 2
+    },
+    "Стажировки": {
+      "count": 2,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 3,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / другое": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Аналитика": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1700,
+      "withSalary": 1
+    },
+    "Backend / Java": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "API": 3,
+    "JavaScript": 3,
+    "REST": 3,
+    "SQL": 3,
+    "QA": 2,
+    "Функциональное тестирование": 2,
+    "Docker": 1,
+    "Git": 1,
+    "Laravel": 1,
+    "MySQL": 1,
+    "Nginx": 1,
+    "PHP": 1,
+    "DevTools": 1,
+    "HTTP": 1,
+    "JSON": 1
+  },
+  "topCompanies": {
+    "АйтиСтудио": 2,
+    "СтаркГеймз": 2,
+    "Мобильные ТелеСистемы (МТС), Беларусь": 2,
+    "Инспекция Министерства по налогам и сборам Республики Беларусь по Бобруйскому району": 1,
+    "Селадон девелопмент": 1,
+    "Топ Суппорт": 1,
+    "Инспекция министерства по налогам и сборам по Московскому району г. Минска": 1,
+    "Автопромсервис": 1,
+    "@jobforjunior": 1,
+    "@forallqa": 1
+  }
+}
