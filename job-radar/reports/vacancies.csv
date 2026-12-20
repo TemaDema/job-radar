@@ -1,4 +1,11 @@
 ﻿Источник;Название;Компания;Город;Зарплата от;Зарплата до;Валюта;Опыт;Формат;Entry-level;Направления;Технологии;Опубликована;Впервые найдена;Ссылка
+rabota.by;Junior Project Manager;Syberry CIS;Минск;;;;1–3 года;удалённо / гибрид;да;Junior;QA;2026-12-20T10:51:41.328+03:00;2026-12-20;https://rabota.by/vacancy/140805444
+belmeta.com;Инженер-программист (ведущий);Клевер технолоджи;Минск;4000;8000;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-20;https://belmeta.com/jobdesc?id=15834848&src=js
+belmeta.com;Full-stack developer (Node.js / React);Линда-Девелопмент;Минск;;;;;;нет;Backend / Node.js;JavaScript, Node.js, React;2026-12-19;2026-12-20;https://belmeta.com/jobdesc?id=15833894&src=js
+belmeta.com;Стажёр С++ программист;БелХард Девелопмент;Минск;;;;;;да;Стажировки;JavaScript;2026-12-15;2026-12-20;https://belmeta.com/jobdesc?id=15825465&src=js
+belmeta.com;Стажировка практика С программист по защите информации;БелХард Девелопмент;Минск;;;;;;да;Другое;JavaScript;2026-12-15;2026-12-20;https://belmeta.com/jobdesc?id=15825466&src=js
+belmeta.com;PHP-программист;БелХард Девелопмент;Минск;;;;;;нет;Backend / PHP;.NET, JavaScript, Laravel, PHP, Symfony;2026-12-15;2026-12-20;https://belmeta.com/jobdesc?id=15825467&src=js
+belmeta.com;Стажёр Intern Unity Games Developer;БелХард Девелопмент;Минск;;;;;;да;Стажировки;Unity;2026-12-15;2026-12-20;https://belmeta.com/jobdesc?id=15825463&src=js
 rabota.by;Сетевой инженер;Банковский процессинговый центр;Минск;;;;3–6 лет;гибрид;нет;Администрирование;;2026-12-18T15:44:49.051+03:00;2026-12-19;https://rabota.by/vacancy/138620223
 rabota.by;Ведущий администратор сетей в ИМНС по Бобруйскому району;Инспекция Министерства по налогам и сборам Республики Беларусь по Бобруйскому району;Бобруйск;;1760;BYR;без опыта;офис;да;Администрирование;;2026-12-18T08:35:51.317+03:00;2026-12-19;https://rabota.by/vacancy/140675461
 rabota.by;Бизнес – аналитик уровня Middle, г.Минск;АСБ Беларусбанк;Минск;1650;3780;BYR;3–6 лет;офис;нет;Аналитика;;2026-12-18T08:57:22.241+03:00;2026-12-19;https://rabota.by/vacancy/140677685
@@ -26,28 +33,28 @@ Telegram;Intern QA Full-Stack (Java);@forallqa;Telegram;;;;;гибрид;да;Ba
 Telegram;Руководитель отдела тестирования / QA Team Lead;@forallqa;Telegram;;;;;гибрид / офис;нет;QA / Тестирование;QA;2026-12-18T16:52:58+00:00;2026-12-19;https://t.me/forallqa/6259
 Telegram;Senior QA Engineer;@forallqa;Telegram;;;;;офис;нет;QA / Тестирование;QA;2026-12-18T19:29:58+00:00;2026-12-19;https://t.me/forallqa/6261
 LinkedIn;Сетевой инженер;iqData;Минск, Минск, Республика Беларусь;;;;;;нет;LinkedIn;;2026-12-18;2026-12-19;https://by.linkedin.com/jobs/view/%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9-%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-at-iqdata-4502079855
-belmeta.com;QA Engineer / Тестировщик (Manual + Automation, Playwright);ДевСпаркКлаб;Минск;2000;3000;BYN;;;нет;QA / Тестирование;1С, API, Playwright, QA;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833711&src=js
+belmeta.com;QA Engineer / Тестировщик (Manual + Automation, Playwright);ДевСпаркКлаб;Минск;2000;3000;BYN;;;нет;QA / Тестирование;1С, API, Cypress, JavaScript, Playwright, QA, Selenium, TypeScript;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833711&src=js
 belmeta.com;Администратор баз данных (ведущий);Гомельский городской исполнительный комитет;Гомель;1773;1927;BYN;;;нет;Другое;;2026-12-17;2026-12-19;https://belmeta.com/jobdesc?id=15832710&src=js
 belmeta.com;Системный администратор;КГК Минской области;Минск;2300;2500;BYN;;;нет;Администрирование;;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15834030&src=js
 belmeta.com;Инженер-программист;Триинком;Витебск;2000;3000;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833000&src=js
-belmeta.com;Junior Game Designer;СтаркГеймз;Минск;;;;;;да;Junior;;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833654&src=js
-belmeta.com;Стажер-программист;АйтиСтудио;Минск;;;;;;да;Стажировки;;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833185&src=js
+belmeta.com;Junior Game Designer;СтаркГеймз;Минск;;;;;;да;Junior;;2026-12-19;2026-12-19;https://belmeta.com/jobdesc?id=15833654&src=js
+belmeta.com;Стажер-программист;АйтиСтудио;Минск;;;;;;да;Стажировки;API, JavaScript, Nginx, REST, SQL;2026-12-18;2026-12-19;https://belmeta.com/jobdesc?id=15833185&src=js
 belmeta.com;Администратор сетей;Евроопт;Минск;3990;4500;BYN;;офис;нет;Другое;VPN;2026-12-18;2026-12-19;https://belmeta.com/viewjob?id=15828967&src=js
 belmeta.com;Инженер-программист;Клевер технолоджи;Минск;4000;8000;BYN;;;нет;Backend / другое;Python;2026-12-15;2026-12-19;https://belmeta.com/jobdesc?id=15828385&src=js
 rabota.by;SAP BTP Full-Stack Developer (UI5 & CAP);Team.Inno / Фабрика инноваций и решений;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-12-17T09:14:23.042+03:00;2026-12-18;https://rabota.by/vacancy/133764217
 rabota.by;Инженер-программист 1С;АДВИН Смарт Фэктори;Минск;;;;3–6 лет;удалённо;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-15T14:40:00.503+03:00;2026-12-18;https://rabota.by/vacancy/140491005
-rabota.by;Инженер-программист (ведущий);Берестейский пекарь;Брест;2500;;BYR;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-12-17T09:52:45.042+03:00;2026-12-18;https://rabota.by/vacancy/140598744
+rabota.by;Инженер-программист (ведущий);Берестейский пекарь;Брест;2500;;BYR;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-12-20T09:52:45.042+03:00;2026-12-18;https://rabota.by/vacancy/140598744
 rabota.by;Разработчик систем автоматизации / Инженер по оптимизации процессов;АСДАМА;Гродно;3500;;BYR;1–3 года;офис / разъездная;нет;Разработка (общее);;2026-12-17T10:21:22.223+03:00;2026-12-18;https://rabota.by/vacancy/140599968
 rabota.by;Fullstack-разработчик;Профессиональные правовые системы;Минск;;;;3–6 лет;удалённо;нет;Разработка (общее);;2026-12-17T12:14:31.816+03:00;2026-12-18;https://rabota.by/vacancy/140607417
 Telegram;Junior Product analyst (Content);@jobforjunior;Telegram;;;;;удалённо;да;Junior;;2026-12-17T13:01:58+00:00;2026-12-18;https://t.me/jobforjunior/8680
 Telegram;Junior Software Engineer (Go);@jobforjunior;Telegram;;;;;удалённо;да;Junior;;2026-12-17T13:24:58+00:00;2026-12-18;https://t.me/jobforjunior/8681
 LinkedIn;Internship VoIP, Flutter, C++, Android, Node.js, AQA;IDT Corporation;Минск, Минск, Республика Беларусь;;;;;;да;Backend / Node.js;Android, C++, Flutter, JavaScript, Node.js;2026-12-17;2026-12-18;https://by.linkedin.com/jobs/view/internship-voip-flutter-c%2B%2B-android-node-js-aqa-at-idt-corporation-4501671576
 belmeta.com;Программист 1С 8.3 ( Junior + / начинающий Middle);Сму№7;Минск;;;;;;да;1С / ERP;1С;2026-12-15;2026-12-18;https://belmeta.com/jobdesc?id=15823488&src=js
-belmeta.com;Junior Fullstack-разработчик (React, Node.js, TypeScript);ДевСпаркКлаб;Минск;1500;4000;BYN;;;да;Backend / Node.js;API, JavaScript, Node.js, React, TypeScript;2026-12-17;2026-12-18;https://belmeta.com/jobdesc?id=15829620&src=js
+belmeta.com;Junior Fullstack-разработчик (React, Node.js, TypeScript);ДевСпаркКлаб;Минск;1500;4000;BYN;;;да;Backend / Node.js;API, Git, JavaScript, Node.js, React, TypeScript;2026-12-17;2026-12-18;https://belmeta.com/jobdesc?id=15829620&src=js
 LinkedIn;Internship VoIP, Flutter, C++, Android, Node.js, AQA (Java/JavaScript);IDT Corporation;Минск, Республика Беларусь;;;;;;да;Frontend / JS;Android, C++, Flutter, Java, JavaScript, Node.js;2026-12-18;2026-12-18;https://by.linkedin.com/jobs/view/internship-voip-flutter-c%2B%2B-android-node-js-aqa-java-javascript-at-idt-corporation-4502528118
 LinkedIn;System Analyst;HOS247;Республика Беларусь;;;;;;нет;LinkedIn;;2026-12-17;2026-12-18;https://by.linkedin.com/jobs/view/system-analyst-at-hos247-4502361397
-praca.by;Администратор системный;"Унитарное предприятие ""Виток""";Минск;;;;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-18;https://praca.by/vacancy/750796/
-praca.by;Системный администратор;КГК Минской области;Минск;2300;2500;BYN;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-18;https://praca.by/vacancy/750814/
+praca.by;Администратор системный;"Унитарное предприятие ""Виток""";Минск;;;;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-18;https://praca.by/vacancy/750796/
+praca.by;Системный администратор;КГК Минской области;Минск;2300;2500;BYN;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-18;https://praca.by/vacancy/750814/
 rabota.by;Системный программист ядра (Linux-like) в г. Минск;UserGate;Минск;;;;6+ лет;;нет;Разработка (общее);;2026-12-16T06:19:49.449+03:00;2026-12-16;https://rabota.by/vacancy/91986196
 rabota.by;Head of QA;ОпенМайГейм;Минск;;;;6+ лет;гибрид;нет;QA / Тестирование;;2026-12-16T11:39:10.524+03:00;2026-12-16;https://rabota.by/vacancy/133296357
 rabota.by;Ведущий бизнес-аналитик 1С:ERP;ЮКОЛА-ИНФО-Брест;Минск;;;;3–6 лет;офис / гибрид;нет;Аналитика, 1С / ERP;;2026-12-16T14:17:09.059+03:00;2026-12-16;https://rabota.by/vacancy/137062043
@@ -78,10 +85,10 @@ rabota.by;Ведущий специалист (системный админис
 rabota.by;Junior Python-разработчик / технический помощник СТО;Мегасклад;Минск;50000;65000;RUR;1–3 года;удалённо;да;Backend / Python, Junior, Разработка (общее);API, CI/CD, Django, Docker, FastAPI, Git, HTTP, JSON, Linux, Nginx, PostgreSQL, Python, REST, Redis, SQL;2026-12-15T19:40:49.430+03:00;2026-12-16;https://rabota.by/vacancy/140516100
 rabota.by;Full Stack Engineer (React Native+Node.js);Andersen;Минск;;;;6+ лет;удалённо;нет;Frontend / JS, Разработка (общее);;2026-12-16T09:17:07.190+03:00;2026-12-16;https://rabota.by/vacancy/140535387
 rabota.by;Бизнес-аналитик в ИТ отдел;Плэй хард;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-16T10:05:32.992+03:00;2026-12-16;https://rabota.by/vacancy/140538348
-rabota.by;Java разработчик Middle / Senior;ЗефирГлобал;Минск;;;;3–6 лет;удалённо;нет;Backend / Java, Разработка (общее);;2026-12-16T10:50:14.443+03:00;2026-12-16;https://rabota.by/vacancy/140541126
-rabota.by;Middle QA Engineer;ЗефирГлобал;Минск;;;;1–3 года;удалённо;нет;QA / Тестирование;;2026-12-16T10:50:27.203+03:00;2026-12-16;https://rabota.by/vacancy/140541141
+rabota.by;Java разработчик Middle / Senior;ЗефирГлобал;Минск;;;;3–6 лет;удалённо;нет;Backend / Java, Разработка (общее);;2026-12-19T10:50:14.443+03:00;2026-12-16;https://rabota.by/vacancy/140541126
+rabota.by;Middle QA Engineer;ЗефирГлобал;Минск;;;;1–3 года;удалённо;нет;QA / Тестирование;;2026-12-19T10:50:27.203+03:00;2026-12-16;https://rabota.by/vacancy/140541141
 rabota.by;Системный/бизнес-аналитик 1С (middle);21vek.by;Минск;;;;3–6 лет;удалённо;нет;Аналитика, 1С / ERP;;2026-12-16T11:46:36.903+03:00;2026-12-16;https://rabota.by/vacancy/140544877
-rabota.by;Системный администратор;А3Клауд Солюшенс;Минск;3100;;BYR;1–3 года;офис / гибрид;нет;Администрирование;;2026-12-16T11:59:08.652+03:00;2026-12-16;https://rabota.by/vacancy/140546126
+rabota.by;Системный администратор;А3Клауд Солюшенс;Минск;3100;;BYR;1–3 года;офис / гибрид;нет;Администрирование;;2026-12-19T11:59:08.652+03:00;2026-12-16;https://rabota.by/vacancy/140546126
 rabota.by;QA Engineer (Senior);Интернет-магазин Евроопт;Минск;;;;3–6 лет;офис;нет;QA / Тестирование;;2026-12-16T12:09:24.227+03:00;2026-12-16;https://rabota.by/vacancy/140546627
 rabota.by;.Net Developer/ .NET-разработчик;КБ Беспилотные Вертолеты;Минск;;;;1–3 года;гибрид;нет;Backend / .NET, Разработка (общее);;2026-12-16T12:11:24.725+03:00;2026-12-16;https://rabota.by/vacancy/140546690
 rabota.by;Forward Deployed Engineer — Creative Technologist (Node.js, Generative AI);Team.Inno / Фабрика инноваций и решений;Минск;;;;3–6 лет;офис;нет;Frontend / JS, Backend / Node.js, Разработка (общее);;2026-12-16T14:52:33.503+03:00;2026-12-16;https://rabota.by/vacancy/140556061
@@ -89,7 +96,7 @@ rabota.by;Системный администратор;Редакционно-�
 rabota.by;Программист 1С интеграции, REST API;ДевСпаркКлаб;Минск;3000;5000;BYR;1–3 года;офис / удалённо / гибрид;нет;1С / ERP, Разработка (общее);;2026-12-16T15:45:01.996+03:00;2026-12-16;https://rabota.by/vacancy/140558424
 rabota.by;Junior Fullstack-разработчик (React, Node.js, TypeScript);ДевСпаркКлаб;Минск;1500;4000;BYR;без опыта;офис / удалённо / гибрид;да;Frontend / JS, Backend / Node.js, Junior, Разработка (общее);API, CSS, Git, HTML, JavaScript, Next.js, Node.js, Playwright, PostgreSQL, REST, React, SQL, TypeScript;2026-12-16T15:57:29.256+03:00;2026-12-16;https://rabota.by/vacancy/140559730
 rabota.by;System Analyst;Aston;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-16T15:58:55.138+03:00;2026-12-16;https://rabota.by/vacancy/140559768
-rabota.by;​​​​​​Инженер-программист (Embedded UI / Qt);АМБ-Инжиниринг;Минск;3000;;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-16T16:07:11.168+03:00;2026-12-16;https://rabota.by/vacancy/140560200
+rabota.by;​​​​​​Инженер-программист (Embedded UI / Qt);АМБ-Инжиниринг;Минск;3000;;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-19T16:07:11.168+03:00;2026-12-16;https://rabota.by/vacancy/140560200
 rabota.by;Программист;ГУП Национальное кадастровое агентство;Минск;3700;5000;BYR;3–6 лет;офис;нет;Разработка (общее);;2026-12-16T16:56:00.599+03:00;2026-12-16;https://rabota.by/vacancy/140564079
 rabota.by;Системный аналитик;ИВЦ Минфина;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-12-16T17:12:45.808+03:00;2026-12-16;https://rabota.by/vacancy/140565174
 Telegram;QA Engineer (Lead);@forallqa;Telegram;;;;;;нет;QA / Тестирование;QA;2026-12-15T17:48:58+00:00;2026-12-16;https://t.me/forallqa/6255
@@ -108,8 +115,8 @@ belmeta.com;Системный администратор;А3Клауд Солю
 rabota.by;Backend-разработчик (Java);Закрытое акционерное общество «Белорусско-Швейцарский Банк «БСБ Банк»;Минск;;;;6+ лет;офис;нет;Backend / Java, Разработка (общее);;2026-12-14T17:10:05.753+03:00;2026-12-15;https://rabota.by/vacancy/137393382
 rabota.by;Technical support engineer;Банковский процессинговый центр;Минск;;;;1–3 года;офис;нет;Поддержка / Helpdesk;;2026-12-14T08:40:22.690+03:00;2026-12-15;https://rabota.by/vacancy/137628861
 rabota.by;Программист 1С 8.3 (Junior+ / начинающий Middle);СМУ№7;Минск;;;;1–3 года;офис;да;1С / ERP, Разработка (общее);1С;2026-12-14T08:51:05.972+03:00;2026-12-15;https://rabota.by/vacancy/140433140
-rabota.by;System Engineer / DevOps Engineer;Mak.by;Минск;;;;3–6 лет;офис;нет;DevOps / Cloud;;2026-12-17T09:46:55.061+03:00;2026-12-15;https://rabota.by/vacancy/140435810
-rabota.by;DevOps-инженер;Банк ВТБ (Беларусь). IT-направление ;Минск;;;;3–6 лет;офис;нет;DevOps / Cloud;;2026-12-17T10:12:00.887+03:00;2026-12-15;https://rabota.by/vacancy/140437274
+rabota.by;System Engineer / DevOps Engineer;Mak.by;Минск;;;;3–6 лет;офис;нет;DevOps / Cloud;;2026-12-20T09:46:55.061+03:00;2026-12-15;https://rabota.by/vacancy/140435810
+rabota.by;DevOps-инженер;Банк ВТБ (Беларусь). IT-направление ;Минск;;;;3–6 лет;офис;нет;DevOps / Cloud;;2026-12-20T10:12:00.887+03:00;2026-12-15;https://rabota.by/vacancy/140437274
 rabota.by;Android-разработчик;Закрытое акционерное общество «Белорусско-Швейцарский Банк «БСБ Банк»;Минск;;;;3–6 лет;офис;нет;Разработка (общее);;2026-12-14T10:14:08.271+03:00;2026-12-15;https://rabota.by/vacancy/140437376
 rabota.by;Junior Business Analyst;ПикселПлекс Лабс;Минск;;;;без опыта;офис / гибрид;да;Аналитика, Junior;Agile, QA;2026-12-14T10:28:26.889+03:00;2026-12-15;https://rabota.by/vacancy/140438159
 rabota.by;Инженер-программист;Пинский завод средств малой механизации;Пинск;1500;;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-14T10:37:40.598+03:00;2026-12-15;https://rabota.by/vacancy/140438644
@@ -138,7 +145,7 @@ rabota.by;Старший C#-разработчик, Финансовые се�
 rabota.by;Senior/Lead AQA Engineer (Python, С++);Научсофт;Минск;;;;6+ лет;офис / удалённо / гибрид;нет;Backend / Python;;2026-12-11T10:27:40.773+03:00;2026-12-12;https://rabota.by/vacancy/139464824
 rabota.by;Стажер Android Developer (Минск офис);IDT Technologies;Минск;;600;USD;без опыта;офис;да;Стажировки, Разработка (общее);Android, Git, Kotlin, Scrum;2026-12-11T13:07:38.632+03:00;2026-12-12;https://rabota.by/vacancy/140154175
 rabota.by;Стажер C++ разработчик с переходом на Go;IDT Technologies;Минск;600;600;USD;без опыта;гибрид;да;Стажировки, Разработка (общее);AWS, C++, Git, Java, Kubernetes, Linux, SQL, TCP/IP;2026-12-11T10:12:55.132+03:00;2026-12-12;https://rabota.by/vacancy/140154353
-rabota.by;Frontend Engineer (React);Софтнетикс;Минск;600;3500;USD;1–3 года;офис;нет;Frontend / JS, Разработка (общее);;2026-12-17T10:04:19.189+03:00;2026-12-12;https://rabota.by/vacancy/140370169
+rabota.by;Frontend Engineer (React);Софтнетикс;Минск;600;3500;USD;1–3 года;офис;нет;Frontend / JS, Разработка (общее);;2026-12-20T10:04:19.189+03:00;2026-12-12;https://rabota.by/vacancy/140370169
 rabota.by;Business Analyst;КлеверДев Софтваре;Минск;;;;6+ лет;удалённо / гибрид;нет;Аналитика;;2026-12-11T10:12:22.567+03:00;2026-12-12;https://rabota.by/vacancy/140370450
 rabota.by;Инженер-программист;ГИПК ГАЗ-ИНСТИТУТ;Минск;1852;1852;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-11T10:29:46.999+03:00;2026-12-12;https://rabota.by/vacancy/140371161
 rabota.by;Руководитель отдела технической поддержки;Крупная IT-компания;Минск;;;;3–6 лет;офис;нет;Поддержка / Helpdesk;;2026-12-11T11:27:37.438+03:00;2026-12-12;https://rabota.by/vacancy/140373980
@@ -155,8 +162,8 @@ rabota.by;Администратор сетей;3-я городская детс
 Telegram;Джуниор+ Бизнес-аналитик;@jobforjunior;Telegram;;;;;гибрид;да;Аналитика;Android, iOS;2026-12-11T14:07:01+00:00;2026-12-12;https://t.me/jobforjunior/8677
 Telegram;QA Tech Lead;@forallqa;Telegram;;;;;;нет;QA / Тестирование;QA;2026-12-11T14:03:01+00:00;2026-12-12;https://t.me/forallqa/6244
 praca.by;Программист 1С;"ООО ""ПарадизКлассик""";Могилёв;2000;;BYN;1–3 года;удалённо;нет;1С / ERP;1С;2026-12-14;2026-12-12;https://praca.by/vacancy/693793/
-praca.by;Программист 1С;"Частное предприятие ""БизнесПрофЛаб""";Минск;4000;5000;BYN;;;нет;1С / ERP;1С;2026-12-18;2026-12-12;https://praca.by/vacancy/750376/
-praca.by;Администратор системный;"ООО ""ПарадизКлассик""";Могилёв;1500;2300;BYN;;;нет;Администрирование;;2026-12-18;2026-12-12;https://praca.by/vacancy/750396/
+praca.by;Программист 1С;"Частное предприятие ""БизнесПрофЛаб""";Минск;4000;5000;BYN;;;нет;1С / ERP;1С;2026-12-20;2026-12-12;https://praca.by/vacancy/750376/
+praca.by;Администратор системный;"ООО ""ПарадизКлассик""";Могилёв;1500;2300;BYN;;;нет;Администрирование;;2026-12-20;2026-12-12;https://praca.by/vacancy/750396/
 belmeta.com;Системный администратор / системный инженер;Сайко Д.В;Брест;2000;2100;BYN;;;нет;Администрирование;;2026-12-12;2026-12-12;https://belmeta.com/jobdesc?id=15821984&src=js
 belmeta.com;Администратор сетей;3-я городская детская клиническая поликлиника;Минск;2500;2700;BYN;;;нет;Другое;;2026-12-10;2026-12-12;https://belmeta.com/jobdesc?id=15820786&src=js
 belmeta.com;Инженер-программист;Астон софт;Минск;1500;2500;BYN;;;нет;Backend / другое;Python, SQL;2026-12-08;2026-12-12;https://belmeta.com/jobdesc?id=15815766&src=js
@@ -164,11 +171,11 @@ belmeta.com;Специалист по защите информации;Стро
 LinkedIn;BackEnd Developer (Java/Kotlin);Softnetix;Минск, Республика Беларусь;;;;;;нет;Backend / Java;Java, Kotlin;2026-12-11;2026-12-12;https://by.linkedin.com/jobs/view/backend-developer-java-kotlin-at-softnetix-4499170027
 LinkedIn;Senior Full Stack Engineer - APAC/EMEA;Deel;Kosovo, Гродненская область, Республика Беларусь;;;;;;нет;LinkedIn;;2026-12-11;2026-12-12;https://by.linkedin.com/jobs/view/senior-full-stack-engineer-apac-emea-at-deel-4456509365
 rabota.by;Системный аналитик (Security);Инженерный Центр Ядро;Минск;;;;1–3 года;офис / удалённо / гибрид;нет;Аналитика;;2026-12-10T10:04:56.893+03:00;2026-12-11;https://rabota.by/vacancy/139300262
-rabota.by;Инженер по тестированию / Full-stack QA Engineer (Java, ПАК);Пеленг;Минск;;;;1–3 года;офис;нет;Backend / Java, QA / Тестирование;;2026-12-16T09:00:02.462+03:00;2026-12-11;https://rabota.by/vacancy/140334789
-rabota.by;Ведущий инженер-программист по производству (АСУТП);Криница;Минск;3500;;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-16T09:16:44.061+03:00;2026-12-11;https://rabota.by/vacancy/140335435
-rabota.by;UX/UI-дизайнер / Графический дизайнер (Middle);Онлайн Маршрутки;Минск;2800;4000;BYR;3–6 лет;удалённо;нет;UI/UX дизайн;;2026-12-16T09:28:12.355+03:00;2026-12-11;https://rabota.by/vacancy/140335845
+rabota.by;Инженер по тестированию / Full-stack QA Engineer (Java, ПАК);Пеленг;Минск;;;;1–3 года;офис;нет;Backend / Java, QA / Тестирование;;2026-12-19T09:00:02.462+03:00;2026-12-11;https://rabota.by/vacancy/140334789
+rabota.by;Ведущий инженер-программист по производству (АСУТП);Криница;Минск;3500;;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-19T09:16:44.061+03:00;2026-12-11;https://rabota.by/vacancy/140335435
+rabota.by;UX/UI-дизайнер / Графический дизайнер (Middle);Онлайн Маршрутки;Минск;2800;4000;BYR;3–6 лет;удалённо;нет;UI/UX дизайн;;2026-12-19T09:28:12.355+03:00;2026-12-11;https://rabota.by/vacancy/140335845
 rabota.by;Cybersecurity Project Manager (intern);Брайт Эйдженси;Гомель;;;;без опыта;офис / гибрид;да;Стажировки;QA;2026-12-15T16:28:34.331+03:00;2026-12-11;https://rabota.by/vacancy/140337577
-rabota.by;Инженер-программист 1С;Конструкторское бюро Дисплей;Витебск;3500;;BYR;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-16T11:01:09.177+03:00;2026-12-11;https://rabota.by/vacancy/140340591
+rabota.by;Инженер-программист 1С;Конструкторское бюро Дисплей;Витебск;3500;;BYR;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-19T11:01:09.177+03:00;2026-12-11;https://rabota.by/vacancy/140340591
 rabota.by;Senior Front-End Developer;Интернет-магазин Евроопт;Минск;;;;6+ лет;офис;нет;Frontend / JS, Разработка (общее);;2026-12-10T11:05:23.593+03:00;2026-12-11;https://rabota.by/vacancy/140340804
 rabota.by;Senior PHP Developer (Laravel);Интернет-магазин Евроопт;Минск;;;;6+ лет;офис;нет;Backend / PHP, Разработка (общее);;2026-12-10T11:06:57.067+03:00;2026-12-11;https://rabota.by/vacancy/140340892
 rabota.by;Сетевой инженер/Network Engineer;hoster.by;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-10T11:32:20.852+03:00;2026-12-11;https://rabota.by/vacancy/140341982
@@ -182,11 +189,11 @@ rabota.by;Инженер по качеству ПО (тестировщик);Т�
 rabota.by;Middle+ QA engineer;ЭксПик Тех;Минск;600;1200;USD;3–6 лет;удалённо;нет;QA / Тестирование;;2026-12-10T14:04:07.638+03:00;2026-12-11;https://rabota.by/vacancy/140348780
 rabota.by;Junior Support Engineer;LeverX;Минск;;;;1–3 года;офис;да;Junior;Confluence, HTTP, Jira;2026-12-10T14:08:45.042+03:00;2026-12-11;https://rabota.by/vacancy/140349010
 rabota.by;Системный администратор / программист 1С;АЛЬПИНДУСТРИЯ;Минск;;;;1–3 года;офис;нет;Администрирование, 1С / ERP;;2026-12-10T14:28:25.025+03:00;2026-12-11;https://rabota.by/vacancy/140349704
-rabota.by;Системный администратор/Инженер по торговому и кассовому оборудованию;Коммунарка-Сервис;Минск;3000;3500;BYR;1–3 года;гибрид;нет;Администрирование;;2026-12-16T15:18:26.097+03:00;2026-12-11;https://rabota.by/vacancy/140351790
-rabota.by;Специалист технической поддержки / L1;СофтЛайн Директ;Минск;;;;1–3 года;офис;нет;Поддержка / Helpdesk;;2026-12-16T15:23:02.358+03:00;2026-12-11;https://rabota.by/vacancy/140351973
+rabota.by;Системный администратор/Инженер по торговому и кассовому оборудованию;Коммунарка-Сервис;Минск;3000;3500;BYR;1–3 года;гибрид;нет;Администрирование;;2026-12-19T15:18:26.097+03:00;2026-12-11;https://rabota.by/vacancy/140351790
+rabota.by;Специалист технической поддержки / L1;СофтЛайн Директ;Минск;;;;1–3 года;офис;нет;Поддержка / Helpdesk;;2026-12-19T15:23:02.358+03:00;2026-12-11;https://rabota.by/vacancy/140351973
 rabota.by;Frontend Software Engineer;Аксис Кор Тех;Минск;1600;2800;USD;3–6 лет;гибрид;нет;Frontend / JS, Разработка (общее);;2026-12-10T16:18:20.884+03:00;2026-12-11;https://rabota.by/vacancy/140354444
 rabota.by;DevOps инженер;Водород;Минск;;;;1–3 года;гибрид;нет;DevOps / Cloud;;2026-12-10T16:58:29.173+03:00;2026-12-11;https://rabota.by/vacancy/140355878
-rabota.by;Fullstack-разработчик (PHP / 1С-Битрикс, Node.js, React / Next.js);Алловер;Минск;;;;3–6 лет;гибрид;нет;Frontend / JS, Backend / PHP, Backend / Node.js, 1С / ERP, Разработка (общее);;2026-12-16T17:12:57.237+03:00;2026-12-11;https://rabota.by/vacancy/140356939
+rabota.by;Fullstack-разработчик (PHP / 1С-Битрикс, Node.js, React / Next.js);Алловер;Минск;;;;3–6 лет;гибрид;нет;Frontend / JS, Backend / PHP, Backend / Node.js, 1С / ERP, Разработка (общее);;2026-12-19T17:12:57.237+03:00;2026-12-11;https://rabota.by/vacancy/140356939
 rabota.by;Системный администратор;КАТЭК;Минск;;;;1–3 года;офис;нет;Администрирование;;2026-12-10T17:15:15.123+03:00;2026-12-11;https://rabota.by/vacancy/140356978
 Telegram;Junior / Junior+ / Middle Product Analyst;@jobforjunior;Telegram;;;;;офис;да;Junior;;2026-12-10T13:56:58+00:00;2026-12-11;https://t.me/jobforjunior/8672
 Telegram;Manual QA Engineer;@forallqa;Telegram;;;;;удалённо;нет;QA / Тестирование;Autotests, Manual QA, QA;2026-12-10T16:04:58+00:00;2026-12-11;https://t.me/forallqa/6240
@@ -212,7 +219,7 @@ rabota.by;Middle DevOps Engineer;УайтСнейк;Минск;;;;1–3 года
 rabota.by;Intern Flutter Engineer;IDT Technologies;Минск;600;;USD;без опыта;офис;да;Стажировки, Разработка (общее);Agile, Flutter, Git, JSON, REST;2026-12-07T18:45:27.784+03:00;2026-12-09;https://rabota.by/vacancy/140235396
 rabota.by;Бизнес-аналитик (Минск);Закрытое акционерное общество «Белорусско-Швейцарский Банк «БСБ Банк»;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-08T09:26:18.259+03:00;2026-12-09;https://rabota.by/vacancy/140245523
 rabota.by;QA Engineer (Middle);Интернет-магазин Евроопт;Минск;;;;3–6 лет;офис;нет;QA / Тестирование;;2026-12-08T09:44:14.665+03:00;2026-12-09;https://rabota.by/vacancy/140246337
-rabota.by;"Инженер-программист 1С (уровень ""пользователь-конфигуратор"")";Издательство Белорусский Дом печати, РУП;Минск;2415;;BYR;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-17T09:53:17.846+03:00;2026-12-09;https://rabota.by/vacancy/140246764
+rabota.by;"Инженер-программист 1С (уровень ""пользователь-конфигуратор"")";Издательство Белорусский Дом печати, РУП;Минск;2415;;BYR;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-20T09:53:17.846+03:00;2026-12-09;https://rabota.by/vacancy/140246764
 rabota.by;Программист 1С;Минский маргариновый завод;Минск;2500;3000;BYR;1–3 года;офис;нет;1С / ERP, Разработка (общее);;2026-12-08T10:10:50.536+03:00;2026-12-09;https://rabota.by/vacancy/140247611
 rabota.by;Системный аналитик SafeKeep;Up pashkevich;Минск;1300;2100;USD;3–6 лет;удалённо;нет;Аналитика;;2026-12-08T10:18:36.217+03:00;2026-12-09;https://rabota.by/vacancy/140247980
 rabota.by;Cybersecurity Project Manager (intern);Брайт Эйдженси;Витебск;;;;без опыта;офис / гибрид;да;Стажировки;QA;2026-12-15T16:28:37.011+03:00;2026-12-09;https://rabota.by/vacancy/140248633
@@ -262,7 +269,7 @@ rabota.by;Инженер/Специалист по технической под
 rabota.by;Forward Deployed Engineer;Team.Inno / Фабрика инноваций и решений;Минск;;;;3–6 лет;офис;нет;Разработка (общее);;2026-12-09T15:37:17.039+03:00;2026-12-09;https://rabota.by/vacancy/140312744
 rabota.by;Ведущий системный аналитик;Национальный центр электронных услуг,РУП;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-18T17:11:30.979+03:00;2026-12-09;https://rabota.by/vacancy/140318697
 rabota.by;Программист 1С;Современное решение;Минск;2100;3400;BYR;1–3 года;офис;нет;1С / ERP, Разработка (общее);;2026-12-09T19:50:29.029+03:00;2026-12-09;https://rabota.by/vacancy/140321230
-praca.by;Ведущий системный администратор;"Национальный филиал Межгосударственной телерадиокомпании ""Мир"" в Республике Беларусь";Минск;2500;3000;BYN;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-09;https://praca.by/vacancy/750109/
+praca.by;Ведущий системный администратор;"Национальный филиал Межгосударственной телерадиокомпании ""Мир"" в Республике Беларусь";Минск;2500;3000;BYN;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-09;https://praca.by/vacancy/750109/
 Telegram;Junior B2B Content Marketer (AI-first);@jobforjunior;Telegram;;;;;удалённо;да;Junior;;2026-12-09T13:59:56+00:00;2026-12-09;https://t.me/jobforjunior/8667
 Telegram;Джуниор / Джуниор+ Продуктовый аналитик — PyME Acquisition;@jobforjunior;Telegram;;;;;;да;Telegram / чаты;;2026-12-09T14:17:56+00:00;2026-12-09;https://t.me/jobforjunior/8668
 Telegram;Junior UX/CX Researcher;@jobforjunior;Telegram;;;;;офис;да;UI/UX дизайн;;2026-12-09T15:21:01+00:00;2026-12-09;https://t.me/jobforjunior/8669
@@ -272,14 +279,14 @@ LinkedIn;Business Analyst;HOS247;Республика Беларусь;;;;;;не
 LinkedIn;Ubuntu/Linux User for AI Data Training;SME Careers;Kosovo, Гродненская область, Республика Беларусь;;;;;;нет;UI/UX дизайн;Linux;2026-12-09;2026-12-09;https://by.linkedin.com/jobs/view/ubuntu-linux-user-for-ai-data-training-at-sme-careers-4475535953
 LinkedIn;Sr. Guidewire developer;Nityo Infotech;Республика Беларусь;;;;;;нет;LinkedIn;;2026-12-09;2026-12-09;https://by.linkedin.com/jobs/view/sr-guidewire-developer-at-nityo-infotech-4499357192
 LinkedIn;Практикант стажер С++ разработчик СЗИ;Belhard;Минск, Минск, Республика Беларусь;;;;;;да;Стажировки;;2026-12-09;2026-12-09;https://by.linkedin.com/jobs/view/%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%D0%BD%D1%82-%D1%81%D1%82%D0%B0%D0%B6%D0%B5%D1%80-%D1%81%2B%2B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA-%D1%81%D0%B7%D0%B8-at-belhard-4497922437
-praca.by;Бизнес-аналитик;"ООО ""Тэксод Технолоджиз""";Минск;1650;;BYN;;;нет;Аналитика;;2026-12-18;2026-12-09;https://praca.by/vacancy/750172/
+praca.by;Бизнес-аналитик;"ООО ""Тэксод Технолоджиз""";Минск;1650;;BYN;;;нет;Аналитика;;2026-12-20;2026-12-09;https://praca.by/vacancy/750172/
 belmeta.com;Системный аналитик;Астон софт;Минск;1500;2500;BYN;;;нет;Аналитика;;2026-12-08;2026-12-09;https://belmeta.com/jobdesc?id=15815768&src=js
 belmeta.com;Бизнес- аналитик;Астон софт;Минск;1500;2500;BYN;;;нет;Другое, Аналитика;Power BI, Python, SQL, Tableau;2026-12-08;2026-12-09;https://belmeta.com/jobdesc?id=15815767&src=js
 belmeta.com;Corporate Security Analyst/OSINT (IGaming);Ролматех;Минск;;;;;;нет;Другое;;2026-12-09;2026-12-09;https://belmeta.com/jobdesc?id=15816365&src=js
 belmeta.com;Специалист по мероприятиям и аналитике;Адвирос Консалтинг Бел;Минск;;;;;;нет;Другое;;2026-12-09;2026-12-09;https://belmeta.com/jobdesc?id=15817241&src=js
 belmeta.com;Специалист по тестированию программного обеспечения;Астон софт;Минск;1500;2500;BYN;;;нет;Другое;SQL;2026-12-08;2026-12-09;https://belmeta.com/jobdesc?id=15815770&src=js
 belmeta.com;Инженер-программист;Астон софт;Минск;1500;2500;BYN;;;нет;Backend / другое;Java;2026-12-08;2026-12-09;https://belmeta.com/jobdesc?id=15815764&src=js
-rabota.by;Бизнес-аналитик;МОСТРА-ГРУПП;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-12-17T00:32:35.327+03:00;2026-12-08;https://rabota.by/vacancy/140237772
+rabota.by;Бизнес-аналитик;МОСТРА-ГРУПП;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-12-20T00:32:35.327+03:00;2026-12-08;https://rabota.by/vacancy/140237772
 belmeta.com;Инженер-программист;Гомельский городской лицей 1;Гомель;858;1000;BYN;;;нет;Backend / другое;;2026-12-07;2026-12-08;https://belmeta.com/jobdesc?id=15812481&src=js
 belmeta.com;Системный аналитик;Издательство Белбланкавыд;Минск;3300;3500;BYN;;;нет;Аналитика;;2026-12-07;2026-12-08;https://belmeta.com/jobdesc?id=15812989&src=js
 belmeta.com;Тестировщик ПО (Junior QA );Управляющая компания Легарис;Гомель;3000;;BYN;;;да;QA / Тестирование;Manual QA, QA;2026-12-02;2026-12-08;https://belmeta.com/jobdesc?id=15802292&src=js
@@ -292,11 +299,11 @@ rabota.by;Ведущий системный администратор;Добр�
 rabota.by;Специалист по техническому обслуживанию ПК (системный администратор);Государственное предприятие ИВЦ Минского облисполкома;Марьина Горка;3050;3050;BYR;1–3 года;офис;нет;Администрирование;;2026-12-07T07:46:04.943+03:00;2026-12-07;https://rabota.by/vacancy/140192435
 rabota.by;Бизнес-аналитик 1С;АльянсТехноГрупп;Минск;;;;3–6 лет;офис;нет;Аналитика, 1С / ERP;;2026-12-07T08:58:33.349+03:00;2026-12-07;https://rabota.by/vacancy/140194963
 rabota.by;PHP Backend Developer (Symfony);КодХаб;Минск;;;;3–6 лет;офис;нет;Backend / PHP, Разработка (общее);;2026-12-07T09:23:34.135+03:00;2026-12-07;https://rabota.by/vacancy/140196483
-rabota.by;Инженер технической поддержки/сервисный инженер;АК Автоматизация;Минск;;2200;BYR;1–3 года;офис / разъездная;нет;Поддержка / Helpdesk;;2026-12-16T09:33:22.855+03:00;2026-12-07;https://rabota.by/vacancy/140197113
-rabota.by;Senior Business Analyst;Syberry CIS;Минск;;;;3–6 лет;удалённо / гибрид;нет;Аналитика;;2026-12-16T09:50:23.509+03:00;2026-12-07;https://rabota.by/vacancy/140198253
-rabota.by;C#/.NET-разработчик;Агентство цифровой трансформации;Минск;;;;1–3 года;офис;нет;Backend / .NET, Разработка (общее);;2026-12-16T09:59:07.349+03:00;2026-12-07;https://rabota.by/vacancy/140198777
-rabota.by;Backend-разработчик (PHP, Bitrix);ASKONA;Минск;;;;1–3 года;удалённо;нет;Backend / PHP, Разработка (общее);;2026-12-16T10:06:14.502+03:00;2026-12-07;https://rabota.by/vacancy/140199300
-rabota.by;Python Backend Developer, Fullstack-capable / Разработчик Python (Backend);Novakid Inc;Минск;5000;;USD;6+ лет;удалённо;нет;Backend / Python, Разработка (общее);;2026-12-16T10:37:30.094+03:00;2026-12-07;https://rabota.by/vacancy/140200969
+rabota.by;Инженер технической поддержки/сервисный инженер;АК Автоматизация;Минск;;2200;BYR;1–3 года;офис / разъездная;нет;Поддержка / Helpdesk;;2026-12-19T09:33:22.855+03:00;2026-12-07;https://rabota.by/vacancy/140197113
+rabota.by;Senior Business Analyst;Syberry CIS;Минск;;;;3–6 лет;удалённо / гибрид;нет;Аналитика;;2026-12-19T09:50:23.509+03:00;2026-12-07;https://rabota.by/vacancy/140198253
+rabota.by;C#/.NET-разработчик;Агентство цифровой трансформации;Минск;;;;1–3 года;офис;нет;Backend / .NET, Разработка (общее);;2026-12-19T09:59:07.349+03:00;2026-12-07;https://rabota.by/vacancy/140198777
+rabota.by;Backend-разработчик (PHP, Bitrix);ASKONA;Минск;;;;1–3 года;удалённо;нет;Backend / PHP, Разработка (общее);;2026-12-19T10:06:14.502+03:00;2026-12-07;https://rabota.by/vacancy/140199300
+rabota.by;Python Backend Developer, Fullstack-capable / Разработчик Python (Backend);Novakid Inc;Минск;5000;;USD;6+ лет;удалённо;нет;Backend / Python, Разработка (общее);;2026-12-19T10:37:30.094+03:00;2026-12-07;https://rabota.by/vacancy/140200969
 rabota.by;DevOps Engineer;Клеркгрупп;Минск;;;;3–6 лет;удалённо;нет;DevOps / Cloud;;2026-12-10T10:54:53.148+03:00;2026-12-07;https://rabota.by/vacancy/140202041
 rabota.by;Сетевой администратор;ДНС ЭЛЕКТРОНИКА;Минск;3600;;BYR;3–6 лет;офис;нет;Администрирование;;2026-12-07T12:41:32.032+03:00;2026-12-07;https://rabota.by/vacancy/140208373
 rabota.by;Trainee .Net Developer;Модсен // MODSEN;Минск;;;;без опыта;удалённо;да;Backend / .NET, Разработка (общее);.NET, API, Angular, C#, CI/CD, Git, REST, React, SQL, Vue;2026-12-07T12:50:26.959+03:00;2026-12-07;https://rabota.by/vacancy/140208914
@@ -309,7 +316,7 @@ rabota.by;Менеджер проектов в направлении кибер
 rabota.by;Trainee IOS Developer;Team.Inno / Фабрика инноваций и решений;Минск;;;;без опыта;офис;да;Разработка (общее);API, Git, JSON, Machine Learning, REST, Swift, iOS;2026-12-07T14:12:05.345+03:00;2026-12-07;https://rabota.by/vacancy/140213812
 rabota.by;Fullstack-разработчик;Aston;Минск;;;;3–6 лет;офис;нет;Разработка (общее);;2026-12-15T00:26:06.827+03:00;2026-12-07;https://rabota.by/vacancy/140218183
 rabota.by;Ведущий бизнес-аналитик;Банковский процессинговый центр;Минск;;;;3–6 лет;гибрид;нет;Аналитика;;2026-12-07T14:55:28.423+03:00;2026-12-07;https://rabota.by/vacancy/140220385
-rabota.by;Frontend Developer (React / Next.js);Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;Frontend / JS, Разработка (общее);;2026-12-16T14:58:09.715+03:00;2026-12-07;https://rabota.by/vacancy/140220734
+rabota.by;Frontend Developer (React / Next.js);Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;Frontend / JS, Разработка (общее);;2026-12-19T14:58:09.715+03:00;2026-12-07;https://rabota.by/vacancy/140220734
 rabota.by;Программист 1С;1AK-GROUP;Витебск;;;;1–3 года;офис;нет;1С / ERP, Разработка (общее);;2026-12-07T15:40:18.898+03:00;2026-12-07;https://rabota.by/vacancy/140226563
 rabota.by;Специалист по аналитике данных операционной деятельности управления;Государственное предприятие НЦОТ;Минск;;;;1–3 года;офис;нет;Data / ML;;2026-12-07T15:43:45.723+03:00;2026-12-07;https://rabota.by/vacancy/140227247
 rabota.by;Инженер по промышленной автоматизации/инженер-программист (SCADA, MES, промышленная автоматизация);М21 ХАНТ;Минск;4000;6000;BYR;1–3 года;офис;нет;Backend / другое, Разработка (общее);;2026-12-07T15:56:10.080+03:00;2026-12-07;https://rabota.by/vacancy/140229082
@@ -319,7 +326,7 @@ rabota.by;Full Stack Developer (Node.js+React/Angular);Andersen;Гомель;;;;
 rabota.by;Специалист технической поддержки 1С;Могилевский метизный завод Стилтач;Могилев;3000;;BYR;1–3 года;офис;нет;Поддержка / Helpdesk, 1С / ERP;;2026-12-07T16:46:53.510+03:00;2026-12-07;https://rabota.by/vacancy/140232206
 rabota.by;Intern Java developer;IDT Technologies;Минск;;600;USD;без опыта;офис;да;Backend / Java, Стажировки, Разработка (общее);Agile, Git, Java, REST, React, SQL;2026-12-07T16:48:27.473+03:00;2026-12-07;https://rabota.by/vacancy/140232252
 rabota.by;Бизнес-аналитик (закупки и цепи поставок) г. Минск;Группа Компаний Армтек. Офис;Минск;;;;1–3 года;офис / гибрид;нет;Аналитика;;2026-12-07T16:49:45.193+03:00;2026-12-07;https://rabota.by/vacancy/140232312
-praca.by;Ведущий администратор системный;БелГИСС;Минск;3500;;BYN;;;нет;Администрирование;;2026-12-18;2026-12-07;https://praca.by/vacancy/743535/
+praca.by;Ведущий администратор системный;БелГИСС;Минск;3500;;BYN;;;нет;Администрирование;;2026-12-20;2026-12-07;https://praca.by/vacancy/743535/
 belmeta.com;Product/Project Manager;КиберМеханика;Минск;5000;;BYN;;;нет;Другое;;2026-12-04;2026-12-07;https://belmeta.com/jobdesc?id=15806423&src=js
 Telegram;Junior+ Business Analyst [Customer Care, ATM];@jobforjunior;Telegram;;;;;гибрид;да;Junior;;2026-12-07T16:18:58+00:00;2026-12-07;https://t.me/jobforjunior/8665
 belmeta.com;AI Product Engineer;Новера девелоп;Минск;;;;;;да;Другое;API, C#, Java, JavaScript, Python, TypeScript;2026-12-08;2026-12-07;https://belmeta.com/jobdesc?id=15811873&src=js
@@ -336,40 +343,40 @@ belmeta.com;Бизнес- аналитик (ведущий);Банковский
 belmeta.com;Бизнес- аналитик Битрикс 24;ДрайвИТ;Минский район;;;;;;нет;Другое;1С, Bitrix;2026-11-30;2026-12-07;https://belmeta.com/jobdesc?id=15796223&src=js
 belmeta.com;Senior System Analyst (Banking);Научсофт;Минск;;;;;;нет;Другое;;2026-11-30;2026-12-07;https://belmeta.com/jobdesc?id=15795857&src=js
 rabota.by;Бизнес-аналитик 1С;ЮКОЛА-ИНФО-Брест;Минск;;;;3–6 лет;офис / гибрид;нет;Аналитика, 1С / ERP;;2026-12-06T09:51:37.122+03:00;2026-12-06;https://rabota.by/vacancy/134610358
-praca.by;Mac OS Developer;"ООО ""Тэксод Технолоджиз""";Минск;;;;;удалённо;нет;Разработка (общее);;2026-12-18;2026-12-06;https://praca.by/vacancy/484469/
-praca.by;Программист 1С;"ОАО ""БЕЛЭНЕРГОСНАБКОМПЛЕКТ""";Минск;4500;5000;BYN;3–6 лет;;нет;1С / ERP;1С;2026-12-18;2026-12-06;https://praca.by/vacancy/746655/
-praca.by;Стажёр С++ / Криптоаналитик-программист;"ООО ""БелХард Программинг""";Минск;;;;без опыта;;да;Стажировки;;2026-12-18;2026-12-06;https://praca.by/vacancy/638670/
-praca.by;Инженер-программист;"СЗАО ""ЛИПЛАСТ-СПб""";Лида;5000;6000;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-06;https://praca.by/vacancy/749379/
-praca.by;Стажёр С++ / Криптоаналитик-программист;"ЗАО ""БелХард Групп""";Минск;;;;без опыта;;да;Стажировки;;2026-12-18;2026-12-06;https://praca.by/vacancy/440134/
+praca.by;Mac OS Developer;"ООО ""Тэксод Технолоджиз""";Минск;;;;;удалённо;нет;Разработка (общее);;2026-12-20;2026-12-06;https://praca.by/vacancy/484469/
+praca.by;Программист 1С;"ОАО ""БЕЛЭНЕРГОСНАБКОМПЛЕКТ""";Минск;4500;5000;BYN;3–6 лет;;нет;1С / ERP;1С;2026-12-20;2026-12-06;https://praca.by/vacancy/746655/
+praca.by;Стажёр С++ / Криптоаналитик-программист;"ООО ""БелХард Программинг""";Минск;;;;без опыта;;да;Стажировки;;2026-12-20;2026-12-06;https://praca.by/vacancy/638670/
+praca.by;Инженер-программист;"СЗАО ""ЛИПЛАСТ-СПб""";Лида;5000;6000;BYN;;;нет;Backend / другое;;2026-12-20;2026-12-06;https://praca.by/vacancy/749379/
+praca.by;Стажёр С++ / Криптоаналитик-программист;"ЗАО ""БелХард Групп""";Минск;;;;без опыта;;да;Стажировки;;2026-12-20;2026-12-06;https://praca.by/vacancy/440134/
 praca.by;Программист / Full-stack разработчик;"ООО ""НЕЙРОСЕРВЕР""";Минск;1500;2000;BYN;;офис;нет;Разработка (общее);;2026-12-18;2026-12-06;https://praca.by/vacancy/748555/
 praca.by;Инженер-программист;"Государственное предприятие ""Четырнадцать""";Лошница;2000;;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-06;https://praca.by/vacancy/509929/
-praca.by;Инженер-программист;"ОАО ""Полесье""";Пинск;2000;;BYN;;;нет;Backend / другое;1С;2026-12-18;2026-12-06;https://praca.by/vacancy/747005/
-praca.by;Инженер-программист;"ОАО ""Конструкторское бюро ""Дисплей""";Витебск;;;;;;нет;Backend / другое;;2026-12-18;2026-12-06;https://praca.by/vacancy/443506/
-praca.by;Программист 1С;"ООО ""ПКБ ""Витебск""";Витебск;2000;4000;BYN;;офис;да;1С / ERP;1С;2026-12-18;2026-12-06;https://praca.by/vacancy/566358/
-praca.by;Инженер-программист;"СООО ""Евроавтоматика ФиФ""";Брест;3000;6000;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-06;https://praca.by/vacancy/737492/
-praca.by;JavaScript-разработчик (стажировка);"ООО ""АндерсенБел""";Гомель;;1600;BYN;без опыта;;да;Frontend / JS;JavaScript;2026-12-18;2026-12-06;https://praca.by/vacancy/734784/
-praca.by;Техник-программист (стажер);"ООО ""Евро-офис Гомель""";Гомель;858;858;BYN;без опыта;;да;Стажировки;;2026-12-18;2026-12-06;https://praca.by/vacancy/723551/
-praca.by;Программист станков ЧПУ;"Частное предприятие ""ПрофРекрутингЦентр""";Гродно;6000;9000;BYN;3–6 лет;удалённо;нет;Разработка (общее);;2026-12-18;2026-12-06;https://praca.by/vacancy/452758/
-praca.by;Программист станков ЧПУ;"Частное предприятие ""ПрофРекрутингЦентр""";Барановичи;6000;9000;BYN;3–6 лет;удалённо;нет;Разработка (общее);;2026-12-18;2026-12-06;https://praca.by/vacancy/452729/
-praca.by;Администратор баз данных (инженер-программист);Могилевская областная инспекция Госстандарта;Могилёв;1586;1793;BYN;;;нет;Backend / другое;;2026-12-18;2026-12-06;https://praca.by/vacancy/743008/
-praca.by;Стажер-программист 1C;"ООО ""ПрограМир""";Гомель;;;;без опыта;;да;Стажировки;1С;2026-12-18;2026-12-06;https://praca.by/vacancy/734203/
+praca.by;Инженер-программист;"ОАО ""Полесье""";Пинск;2000;;BYN;;;нет;Backend / другое;1С;2026-12-20;2026-12-06;https://praca.by/vacancy/747005/
+praca.by;Инженер-программист;"ОАО ""Конструкторское бюро ""Дисплей""";Витебск;;;;;;нет;Backend / другое;;2026-12-20;2026-12-06;https://praca.by/vacancy/443506/
+praca.by;Программист 1С;"ООО ""ПКБ ""Витебск""";Витебск;2000;4000;BYN;;офис;да;1С / ERP;1С;2026-12-20;2026-12-06;https://praca.by/vacancy/566358/
+praca.by;Инженер-программист;"СООО ""Евроавтоматика ФиФ""";Брест;3000;6000;BYN;;;нет;Backend / другое;;2026-12-20;2026-12-06;https://praca.by/vacancy/737492/
+praca.by;JavaScript-разработчик (стажировка);"ООО ""АндерсенБел""";Гомель;;1600;BYN;без опыта;;да;Frontend / JS;JavaScript;2026-12-20;2026-12-06;https://praca.by/vacancy/734784/
+praca.by;Техник-программист (стажер);"ООО ""Евро-офис Гомель""";Гомель;858;858;BYN;без опыта;;да;Стажировки;;2026-12-20;2026-12-06;https://praca.by/vacancy/723551/
+praca.by;Программист станков ЧПУ;"Частное предприятие ""ПрофРекрутингЦентр""";Гродно;6000;9000;BYN;3–6 лет;удалённо;нет;Разработка (общее);;2026-12-20;2026-12-06;https://praca.by/vacancy/452758/
+praca.by;Программист станков ЧПУ;"Частное предприятие ""ПрофРекрутингЦентр""";Барановичи;6000;9000;BYN;3–6 лет;удалённо;нет;Разработка (общее);;2026-12-20;2026-12-06;https://praca.by/vacancy/452729/
+praca.by;Администратор баз данных (инженер-программист);Могилевская областная инспекция Госстандарта;Могилёв;1586;1793;BYN;;;нет;Backend / другое;;2026-12-20;2026-12-06;https://praca.by/vacancy/743008/
+praca.by;Стажер-программист 1C;"ООО ""ПрограМир""";Гомель;;;;без опыта;;да;Стажировки;1С;2026-12-20;2026-12-06;https://praca.by/vacancy/734203/
 praca.by;Разработчик 1C;"ОАО ""Гомельский ДСК""";Гомель;3500;;BYN;1–3 года;;нет;1С / ERP;1С;2026-12-11;2026-12-06;https://praca.by/vacancy/734732/
 praca.by;Middle C# Developer;"ООО ""Тэксод Технолоджиз""";Минск;;;;;;нет;Backend / .NET;C#;2026-12-10;2026-12-06;https://praca.by/vacancy/725774/
-praca.by;Junior Developer (Backend);"ООО ""Технологии пользовательских интерфейсов""";Минск;1900;;BYN;без опыта;удалённо;да;Backend / Python;API, Python, REST;2026-12-18;2026-12-06;https://praca.by/vacancy/744974/
-praca.by;Инженер по мануальному тестированию (стажировка);"ООО ""АндерсенБел""";Гомель;;1550;BYN;без опыта;;да;QA / Тестирование;QA;2026-12-18;2026-12-06;https://praca.by/vacancy/734771/
-praca.by;Бизнес-аналитик;"ООО ""101 Плюс""";Могилёв;800;;BYN;3–6 лет;удалённо;нет;Аналитика;;2026-12-18;2026-12-06;https://praca.by/vacancy/386788/
-praca.by;Бизнес-аналитик / Специалист по внедрению ПО;"ООО ""МигСофт""";Гродно;1700;;BYN;1–3 года;удалённо;нет;Аналитика;;2026-12-18;2026-12-06;https://praca.by/vacancy/711663/
-praca.by;Системный администратор / DevOps;"ООО ""Горизонт возможностей""";Минск;4000;4000;BYN;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/748622/
-praca.by;Системный администратор / Компьютерный мастер;"ООО ""Системный администратор""";Минск;500;;BYN;;;нет;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/640668/
+praca.by;Junior Developer (Backend);"ООО ""Технологии пользовательских интерфейсов""";Минск;1900;;BYN;без опыта;удалённо;да;Backend / Python;API, Python, REST;2026-12-20;2026-12-06;https://praca.by/vacancy/744974/
+praca.by;Инженер по мануальному тестированию (стажировка);"ООО ""АндерсенБел""";Гомель;;1550;BYN;без опыта;;да;QA / Тестирование;QA;2026-12-20;2026-12-06;https://praca.by/vacancy/734771/
+praca.by;Бизнес-аналитик;"ООО ""101 Плюс""";Могилёв;800;;BYN;3–6 лет;удалённо;нет;Аналитика;;2026-12-20;2026-12-06;https://praca.by/vacancy/386788/
+praca.by;Бизнес-аналитик / Специалист по внедрению ПО;"ООО ""МигСофт""";Гродно;1700;;BYN;1–3 года;удалённо;нет;Аналитика;;2026-12-20;2026-12-06;https://praca.by/vacancy/711663/
+praca.by;Системный администратор / DevOps;"ООО ""Горизонт возможностей""";Минск;4000;4000;BYN;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/748622/
+praca.by;Системный администратор / Компьютерный мастер;"ООО ""Системный администратор""";Минск;500;;BYN;;;нет;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/640668/
 praca.by;Администратор сетей;5-я городская стоматологическая поликлиника;Минск;2500;2500;BYN;3–6 лет;;нет;Администрирование;Windows Server;2026-12-16;2026-12-06;https://praca.by/vacancy/747996/
-praca.by;Администратор сетей;Мозырский районный межотраслевой центр;Мозырь;1400;1500;BYN;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/713671/
-praca.by;Администратор сетей;Гомельская городская клиническая поликлиника № 11;Гомель;1200;1400;BYN;без опыта;;да;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/726460/
-praca.by;Системный администратор Linux;"ООО ""Тэксод Технолоджиз""";Минск;;;;;;нет;Администрирование;Linux;2026-12-18;2026-12-06;https://praca.by/vacancy/748179/
-praca.by;Администратор системный;Государственный архив Брестской области;Брест;320;320;BYN;3–6 лет;;нет;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/732828/
+praca.by;Администратор сетей;Мозырский районный межотраслевой центр;Мозырь;1400;1500;BYN;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/713671/
+praca.by;Администратор сетей;Гомельская городская клиническая поликлиника № 11;Гомель;1200;1400;BYN;без опыта;;да;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/726460/
+praca.by;Системный администратор Linux;"ООО ""Тэксод Технолоджиз""";Минск;;;;;;нет;Администрирование;Linux;2026-12-20;2026-12-06;https://praca.by/vacancy/748179/
+praca.by;Администратор системный;Государственный архив Брестской области;Брест;320;320;BYN;3–6 лет;;нет;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/732828/
 praca.by;Системный администратор;"РУПРТЦ ""Телерадиокомпания ""Могилев""";Могилёв;1600;1700;BYN;;;нет;Администрирование;;2026-12-08;2026-12-06;https://praca.by/vacancy/743560/
-praca.by;Инженер-системотехник;"ОАО ""Витебский мясокомбинат""";Витебск;1500;;BYN;;;нет;Администрирование;;2026-12-18;2026-12-06;https://praca.by/vacancy/716312/
+praca.by;Инженер-системотехник;"ОАО ""Витебский мясокомбинат""";Витебск;1500;;BYN;;;нет;Администрирование;;2026-12-20;2026-12-06;https://praca.by/vacancy/716312/
 belmeta.com;Python-разработчик;Элитсофт;Гомель;;;;;;нет;Backend / Python;JavaScript, MongoDB, Node.js, Python, React;2026-12-03;2026-12-06;https://belmeta.com/jobdesc?id=15806623&src=js
-belmeta.com;Администратор сетей;Евроопт;Минск;3900;4000;BYN;;;нет;Другое;Python, TCP/IP;2026-12-18;2026-12-06;https://belmeta.com/viewjob?id=15508898&src=js
+belmeta.com;Администратор сетей;Евроопт;Минск;3900;4000;BYN;;;нет;Другое;Python, TCP/IP;2026-12-20;2026-12-06;https://belmeta.com/viewjob?id=15508898&src=js
 belmeta.com;Инженер-программист;Родительское наследие;Марьина Горка;1000;1500;BYN;;;нет;Backend / другое;C#, C++, Python;2026-12-04;2026-12-06;https://belmeta.com/jobdesc?id=15809460&src=js
 belmeta.com;Backend-разработчик (Go / Java);Лиссом солюшенс;Смолевичи;2000;;USD;;;нет;Backend / Java;Java, Python;2026-12-03;2026-12-06;https://belmeta.com/jobdesc?id=15802975&src=js
 belmeta.com;Администратор системный;Энергетическое проектирование - М;Минск;4000;4500;BYN;;офис;нет;Другое;Bash, PowerShell, Python;2026-12-04;2026-12-06;https://belmeta.com/jobdesc?id=15809591&src=js
@@ -380,18 +387,18 @@ belmeta.com;Инженер-программист;Филиал Завод Хим
 belmeta.com;Инженер-программист;"Открытое акционерное общество ""Конструкторское бюро системного программирования""";Гомель;600;1500;BYN;;;нет;Backend / другое;C++, NumPy, Python;2026-12-01;2026-12-06;https://belmeta.com/jobdesc?id=15800613&src=js
 belmeta.com;Инженер-программист;"Совместное белорусско-российское Закрытое акционерное общество ""ЛИПЛАСТ-СПб""";Лида;5000;6000;BYN;;;нет;Backend / другое;Python;2026-11-30;2026-12-06;https://belmeta.com/jobdesc?id=15798027&src=js
 belmeta.com;Специалист по оптимизации бизнес-процессов/администратор Bitrix;Сеть гипермаркетов ГИППО / БелВиллесден;Минск;;;;;;нет;Другое;Bitrix;2026-12-08;2026-12-06;https://belmeta.com/jobdesc?id=15800063&src=js
-belmeta.com;BI-разработчик;Мегатоп;Минск;;;;;;нет;Другое;;2026-12-18;2026-12-06;https://belmeta.com/jobdesc?id=15799199&src=js
-belmeta.com;Администратор системный;Евроопт;Могилёв;2000;;BYN;;офис;нет;Другое;;2026-12-18;2026-12-06;https://belmeta.com/viewjob?id=15283315&src=js
+belmeta.com;BI-разработчик;Мегатоп;Минск;;;;;;нет;Другое;;2026-12-20;2026-12-06;https://belmeta.com/jobdesc?id=15799199&src=js
+belmeta.com;Администратор системный;Евроопт;Могилёв;2000;;BYN;;офис;нет;Другое;;2026-12-20;2026-12-06;https://belmeta.com/viewjob?id=15283315&src=js
 belmeta.com;Инженер-программист (ведущий);Белгослес;Минск;2167;6499;BYN;;;нет;Backend / другое;API, JavaScript, Next.js, Node.js, PostgreSQL, React, SQL, TypeScript;2026-12-04;2026-12-06;https://belmeta.com/jobdesc?id=15808522&src=js
-belmeta.com;Инженер-программист;Евроопт;Минск;;;;;;нет;Backend / другое;1С;2026-12-18;2026-12-06;https://belmeta.com/viewjob?id=13480940&src=js
-belmeta.com;Системный аналитик;Евроопт;Минск;4000;6500;BYN;;;нет;Аналитика;API;2026-12-18;2026-12-06;https://belmeta.com/viewjob?id=14576524&src=js
-belmeta.com;Ведущий инженер-программист;Евроопт;Минск;;;;;;нет;Backend / другое;QA, SQL;2026-12-18;2026-12-06;https://belmeta.com/viewjob?id=14817818&src=js
-belmeta.com;SQL-разработчик/Администратор баз данных;Мегатоп;Минск;;;;;;нет;Другое;SQL, SQL Server;2026-12-18;2026-12-06;https://belmeta.com/jobdesc?id=15796614&src=js
+belmeta.com;Инженер-программист;Евроопт;Минск;;;;;;нет;Backend / другое;1С;2026-12-20;2026-12-06;https://belmeta.com/viewjob?id=13480940&src=js
+belmeta.com;Системный аналитик;Евроопт;Минск;4000;6500;BYN;;;нет;Аналитика;API;2026-12-20;2026-12-06;https://belmeta.com/viewjob?id=14576524&src=js
+belmeta.com;Ведущий инженер-программист;Евроопт;Минск;;;;;;нет;Backend / другое;QA, SQL;2026-12-20;2026-12-06;https://belmeta.com/viewjob?id=14817818&src=js
+belmeta.com;SQL-разработчик/Администратор баз данных;Мегатоп;Минск;;;;;;нет;Другое;SQL, SQL Server;2026-12-20;2026-12-06;https://belmeta.com/jobdesc?id=15796614&src=js
 belmeta.com;Системный администратор;Единый информационный расчетно-кассовый центр;Гродно;2000;;BYN;без опыта;офис;да;Администрирование;;2026-12-04;2026-12-06;https://belmeta.com/jobdesc?id=15806512&src=js
 rabota.by;Quality Assurance Trainee Program;Andersen;Минск;;;;без опыта;офис / удалённо;да;QA / Тестирование;QA, Scrum;2026-12-04T17:07:00.480+03:00;2026-12-05;https://rabota.by/vacancy/140163049
 rabota.by;Менеджер проектов в направлении кибербезопасности (intern);Aston;Полоцк;30000;;RUR;без опыта;офис / гибрид;да;Стажировки;;2026-12-04T17:10:04.378+03:00;2026-12-05;https://rabota.by/vacancy/140163224
 rabota.by;Менеджер проектов в направлении кибербезопасности (intern);Andersen;Минск;1000;;BYR;без опыта;офис;да;Стажировки;;2026-12-04T17:30:08.601+03:00;2026-12-05;https://rabota.by/vacancy/140163745
-rabota.by;Аналитик 1С;Netcracker Technology Corp.;Минск;;;;1–3 года;гибрид;нет;1С / ERP;;2026-12-16T18:05:40.700+03:00;2026-12-05;https://rabota.by/vacancy/140164622
+rabota.by;Аналитик 1С;Netcracker Technology Corp.;Минск;;;;1–3 года;гибрид;нет;1С / ERP;;2026-12-19T18:05:40.700+03:00;2026-12-05;https://rabota.by/vacancy/140164622
 Telegram;Младший аналитик по стратегии в Почту Mail;@jobforjunior;Telegram;;;;;гибрид;да;Telegram / чаты;;2026-12-04T18:04:58+00:00;2026-12-05;https://t.me/jobforjunior/8664
 LinkedIn;Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work;BairesDev;Республика Беларусь;;;;;удалённо;нет;LinkedIn;GCP, Terraform;2026-12-03;2026-12-05;https://by.linkedin.com/jobs/view/semi-senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4497325653
 LinkedIn;Semi Senior Cloud Engineer (GCP, Terraform) - Remote Work;BairesDev;Минск, Республика Беларусь;;;;;удалённо;нет;LinkedIn;GCP, Terraform;2026-12-03;2026-12-05;https://by.linkedin.com/jobs/view/semi-senior-cloud-engineer-gcp-terraform-remote-work-at-bairesdev-4497333322
@@ -477,12 +484,12 @@ rabota.by;Дизайнер-верстальщик в типографии;Тра
 rabota.by;DevOps-инженер / Системный администратор (поддержка инфраструктуры);hoster.by;Минск;;;;3–6 лет;офис;нет;Администрирование, DevOps / Cloud;;2026-12-01T11:59:34.356+03:00;2026-12-02;https://rabota.by/vacancy/140016347
 rabota.by;Ведущий системный администратор;Дорстройиндустрия;Минск;3000;3200;BYR;3–6 лет;офис;нет;Администрирование;;2026-12-16T14:00:38.227+03:00;2026-12-02;https://rabota.by/vacancy/140029333
 rabota.by;Бизнес-аналитик 1С:ERP;Морские сезоны;Минск;;;;1–3 года;офис;нет;Аналитика, 1С / ERP;;2026-12-01T14:43:22.212+03:00;2026-12-02;https://rabota.by/vacancy/140036655
-rabota.by;QA Engineer (GameDev, Jun+/Mid);Starplay DMCC;Минск;;;;1–3 года;удалённо;нет;QA / Тестирование;;2026-12-16T15:05:53.447+03:00;2026-12-02;https://rabota.by/vacancy/140040466
-rabota.by;Инженер-программист (Machine Learning / Computer Vision);Пеленг;Минск;;;;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-12-16T15:29:32.828+03:00;2026-12-02;https://rabota.by/vacancy/140044036
+rabota.by;QA Engineer (GameDev, Jun+/Mid);Starplay DMCC;Минск;;;;1–3 года;удалённо;нет;QA / Тестирование;;2026-12-19T15:05:53.447+03:00;2026-12-02;https://rabota.by/vacancy/140040466
+rabota.by;Инженер-программист (Machine Learning / Computer Vision);Пеленг;Минск;;;;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-12-19T15:29:32.828+03:00;2026-12-02;https://rabota.by/vacancy/140044036
 rabota.by;Системный администратор;Баир Вест;Могилев;3000;3000;BYR;1–3 года;офис;нет;Администрирование;;2026-12-01T16:04:17.401+03:00;2026-12-02;https://rabota.by/vacancy/140045691
 rabota.by;Специалист технической поддержки;Финтехник;Минск;800;900;USD;1–3 года;удалённо;нет;Поддержка / Helpdesk;;2026-12-01T16:12:00.464+03:00;2026-12-02;https://rabota.by/vacancy/140046510
-rabota.by;Инженер-программист (DevOps-инженер);Эвостар;Минск;2500;5000;BYR;3–6 лет;удалённо;нет;DevOps / Cloud, Backend / другое;;2026-12-16T18:30:29.649+03:00;2026-12-02;https://rabota.by/vacancy/140050971
-rabota.by;Инженер-программист (Java);Эвостар;Минск;2200;4500;BYR;1–3 года;удалённо;нет;Backend / Java, Backend / другое, Разработка (общее);;2026-12-16T18:45:02.944+03:00;2026-12-02;https://rabota.by/vacancy/140051132
+rabota.by;Инженер-программист (DevOps-инженер);Эвостар;Минск;2500;5000;BYR;3–6 лет;удалённо;нет;DevOps / Cloud, Backend / другое;;2026-12-19T18:30:29.649+03:00;2026-12-02;https://rabota.by/vacancy/140050971
+rabota.by;Инженер-программист (Java);Эвостар;Минск;2200;4500;BYR;1–3 года;удалённо;нет;Backend / Java, Backend / другое, Разработка (общее);;2026-12-19T18:45:02.944+03:00;2026-12-02;https://rabota.by/vacancy/140051132
 rabota.by;Системный администратор;Aston;Гомель;;;;1–3 года;офис;нет;Администрирование;;2026-12-01T19:24:12.166+03:00;2026-12-02;https://rabota.by/vacancy/140051635
 Telegram;Frontend Intern;@jobforjunior;Telegram;;;;;;да;Frontend / JS;JavaScript, Node.js;2026-12-01T16:04:57+00:00;2026-12-02;https://t.me/jobforjunior/8651
 Telegram;C Developer Intern;@jobforjunior;Telegram;;;;;удалённо;да;Telegram / чаты;C++, Git, Linux;2026-12-01T17:29:57+00:00;2026-12-02;https://t.me/jobforjunior/8654
@@ -619,23 +626,23 @@ Telegram;Senior Fullstack QA Engineer;@forallqa;Telegram;;;;;удалённо / 
 rabota.by;Java Developer;Team.Inno / Фабрика инноваций и решений;Минск;;;;3–6 лет;офис;нет;Backend / Java, Разработка (общее);;2026-11-23T09:30:40.981+03:00;2026-11-26;https://rabota.by/vacancy/125837653
 rabota.by;C++ Developer (Gamedev);Игро Тэк;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-12-18T10:54:02.060+03:00;2026-11-26;https://rabota.by/vacancy/128906350
 rabota.by;DevOps-инженер;5 элемент;Минск;;;;3–6 лет;удалённо / гибрид;нет;DevOps / Cloud;;2026-12-13T09:56:26.095+03:00;2026-11-26;https://rabota.by/vacancy/129974651
-rabota.by;Администратор сетей;5 элемент;Минск;;;;1–3 года;гибрид;нет;Администрирование;;2026-12-17T10:20:38.117+03:00;2026-11-26;https://rabota.by/vacancy/129976479
+rabota.by;Администратор сетей;5 элемент;Минск;;;;1–3 года;гибрид;нет;Администрирование;;2026-12-20T10:20:38.117+03:00;2026-11-26;https://rabota.by/vacancy/129976479
 rabota.by;Senior System Administrator (Cloud, IaaS) - виртуализатор (ведущий инженер-системотехник);Национальный центр электронных услуг,РУП;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-18T11:12:24.022+03:00;2026-11-26;https://rabota.by/vacancy/131461548
 rabota.by;Системный администратор (Windows);Альфа-Банк: IT-направление и цифровой бизнес;Минск;;;;1–3 года;гибрид;нет;Администрирование;;2026-12-05T12:05:44.980+03:00;2026-11-26;https://rabota.by/vacancy/132989886
 rabota.by;Full Stack Test Engineer Trainee;Andersen;Минск;;1550;BYR;без опыта;офис / удалённо;да;QA / Тестирование;QA, SQL;2026-11-25T17:17:12.098+03:00;2026-11-26;https://rabota.by/vacancy/133665374
 rabota.by;UX/UI Designer (со знанием немецкого языка);Team.Inno / Фабрика инноваций и решений;Минск;;;;1–3 года;офис;нет;UI/UX дизайн;;2026-11-19T14:21:56.899+03:00;2026-11-26;https://rabota.by/vacancy/134445820
-rabota.by;Системный администратор;АВЕКТИС;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-16T14:09:08.725+03:00;2026-11-26;https://rabota.by/vacancy/135129162
+rabota.by;Системный администратор;АВЕКТИС;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-19T14:09:08.725+03:00;2026-11-26;https://rabota.by/vacancy/135129162
 rabota.by;Middle Backend Developer Python - ведущий инженер-программист;Национальный центр электронных услуг,РУП;Минск;;;;3–6 лет;офис / гибрид;нет;Backend / Python, Backend / другое, Разработка (общее);;2026-12-11T15:41:26.397+03:00;2026-11-26;https://rabota.by/vacancy/135319576
 rabota.by;Data Scientist / ML Engineer (AdTech experience);Team.Inno / Фабрика инноваций и решений;Минск;;;;3–6 лет;офис;нет;Data / ML;;2026-11-19T10:35:08.786+03:00;2026-11-26;https://rabota.by/vacancy/135462022
 rabota.by;Lead Machine Learning Engineer/Data Scientist (Lead ML/DS);Team.Inno / Фабрика инноваций и решений;Минск;;;;3–6 лет;офис;нет;Data / ML;;2026-11-19T10:35:45.352+03:00;2026-11-26;https://rabota.by/vacancy/135462055
 rabota.by;Программист 1С;Азбука управления;Минск;;;;1–3 года;офис / гибрид;нет;1С / ERP, Разработка (общее);;2026-11-25T11:55:37.292+03:00;2026-11-26;https://rabota.by/vacancy/135717391
 rabota.by;IoT-разработчик (Минск);Арлайт РУС;Минск;;;;3–6 лет;офис;нет;Разработка (общее);;2026-11-24T14:13:27.728+03:00;2026-11-26;https://rabota.by/vacancy/136366553
 rabota.by;Golang Developer;УайтСнейк;Минск;;;;1–3 года;гибрид;нет;Разработка (общее);;2026-11-23T12:04:48.969+03:00;2026-11-26;https://rabota.by/vacancy/136589348
-rabota.by;Системный администратор / Специалист по сопровождению серверной инфраструктуры и СХД;Банк ВТБ (Беларусь). IT-направление ;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-17T11:08:00.761+03:00;2026-11-26;https://rabota.by/vacancy/136720246
+rabota.by;Системный администратор / Специалист по сопровождению серверной инфраструктуры и СХД;Банк ВТБ (Беларусь). IT-направление ;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-20T11:08:00.761+03:00;2026-11-26;https://rabota.by/vacancy/136720246
 rabota.by;Программист 1С УТ;Асоикс;Минск;;;;1–3 года;удалённо;нет;1С / ERP, Разработка (общее);;2026-12-18T11:37:22.705+03:00;2026-11-26;https://rabota.by/vacancy/136750040
 rabota.by;QA Engineer / Инженер по тестированию;Кидс Аппс;Минск;;;;1–3 года;удалённо;нет;QA / Тестирование;;2026-11-24T17:56:09.236+03:00;2026-11-26;https://rabota.by/vacancy/136783949
 rabota.by;Инженер - программист. Middle+/Senior Computer Vision Engineer (БПЛА / робототехника);Пеленг;Минск;;;;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-11-26T15:36:54.740+03:00;2026-11-26;https://rabota.by/vacancy/136919190
-rabota.by;Risk Modeler / Risk Data Scientist;Банк БелВЭБ;Минск;;;;3–6 лет;офис / гибрид;нет;Data / ML;;2026-12-16T10:45:57.851+03:00;2026-11-26;https://rabota.by/vacancy/137095736
+rabota.by;Risk Modeler / Risk Data Scientist;Банк БелВЭБ;Минск;;;;3–6 лет;офис / гибрид;нет;Data / ML;;2026-12-19T10:45:57.851+03:00;2026-11-26;https://rabota.by/vacancy/137095736
 rabota.by;Младший системный администратор;СтаркГеймз;Минск;;1500;BYR;без опыта;офис;да;Администрирование, Junior;Bash, Git, Linux, PowerShell, Python, Windows Server;2026-11-22T17:34:34.476+03:00;2026-11-26;https://rabota.by/vacancy/137714449
 rabota.by;Ведущий специалист IT (системный администратор);АЛМИ, ГК;Брест;;1800;BYR;1–3 года;офис / разъездная;нет;Администрирование;;2026-11-19T11:39:54.370+03:00;2026-11-26;https://rabota.by/vacancy/137738858
 rabota.by;SAP ABAP Developer;Team.Inno / Фабрика инноваций и решений;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-11-24T10:42:13.775+03:00;2026-11-26;https://rabota.by/vacancy/137784655
@@ -652,11 +659,11 @@ rabota.by;Product Builder (разработка продуктов с испол
 rabota.by;Специалист по техническому обслуживанию ПК (системный администратор);Государственное предприятие ИВЦ Минского облисполкома;Пуховичи;3009;3009;BYR;1–3 года;офис;нет;Администрирование;;2026-12-04T16:34:14.935+03:00;2026-11-26;https://rabota.by/vacancy/138734880
 rabota.by;PHP Developer (WordPress, со знанием немецкого языка);Team.Inno / Фабрика инноваций и решений;Минск;;;;1–3 года;офис;нет;Backend / PHP, Разработка (общее);;2026-11-21T11:26:51.174+03:00;2026-11-26;https://rabota.by/vacancy/138742640
 rabota.by;Бизнес-аналитик 1С;Четыре Д;Гродно;;;;1–3 года;офис;нет;Аналитика, 1С / ERP;;2026-11-19T11:12:50.820+03:00;2026-11-26;https://rabota.by/vacancy/138758033
-rabota.by;Ведущий бизнес-аналитик;Белорусский межбанковский расчетный центр;Минск;;;;1–3 года;гибрид;нет;Аналитика;;2026-12-16T15:19:35.679+03:00;2026-11-26;https://rabota.by/vacancy/138760407
+rabota.by;Ведущий бизнес-аналитик;Белорусский межбанковский расчетный центр;Минск;;;;1–3 года;гибрид;нет;Аналитика;;2026-12-19T15:19:35.679+03:00;2026-11-26;https://rabota.by/vacancy/138760407
 rabota.by;QA Engineer;Игро Тэк;Минск;;;;без опыта;офис;да;QA / Тестирование;Git, Jira, Photoshop, QA, Unity, Unreal Engine, Функциональное тестирование;2026-12-18T18:35:54.097+03:00;2026-11-26;https://rabota.by/vacancy/138777016
-rabota.by;Ведущий инженер-программист (Java desкtop);Пеленг;Минск;;;;3–6 лет;офис;нет;Backend / Java, Backend / другое, Разработка (общее);;2026-12-16T09:16:13.834+03:00;2026-11-26;https://rabota.by/vacancy/138797233
+rabota.by;Ведущий инженер-программист (Java desкtop);Пеленг;Минск;;;;3–6 лет;офис;нет;Backend / Java, Backend / другое, Разработка (общее);;2026-12-19T09:16:13.834+03:00;2026-11-26;https://rabota.by/vacancy/138797233
 rabota.by;Инженер-администратор телекоммуникационных систем (сетевой инженер);Банковско-финансовая телесеть;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-11-24T11:06:11.091+03:00;2026-11-26;https://rabota.by/vacancy/138823128
-rabota.by;Специалист технической поддержки 1С;Автопромснаб-спедишн;Минск;;;;1–3 года;гибрид;нет;Поддержка / Helpdesk, 1С / ERP;;2026-12-16T09:26:18.203+03:00;2026-11-26;https://rabota.by/vacancy/138825465
+rabota.by;Специалист технической поддержки 1С;Автопромснаб-спедишн;Минск;;;;1–3 года;гибрид;нет;Поддержка / Helpdesk, 1С / ERP;;2026-12-19T09:26:18.203+03:00;2026-11-26;https://rabota.by/vacancy/138825465
 rabota.by;DevOps/Системный администратор технической поддержки (L3);hoster.by;Минск;;;;3–6 лет;офис;нет;Администрирование, Поддержка / Helpdesk, DevOps / Cloud;;2026-11-24T16:14:15.115+03:00;2026-11-26;https://rabota.by/vacancy/138848123
 rabota.by;Программист 1С в IT департамент (Минск);ТЕЛС ГЛОБАЛ БиУай / TELS GLOBAL;Минск;;;;1–3 года;офис;нет;1С / ERP, Разработка (общее);;2026-12-02T10:16:40.358+03:00;2026-11-26;https://rabota.by/vacancy/138874923
 rabota.by;UX/UI-дизайнер;ИксБи Софтваре;Минск;;;;1–3 года;офис / гибрид;нет;UI/UX дизайн;;2026-11-23T13:25:02.418+03:00;2026-11-26;https://rabota.by/vacancy/138881406
@@ -666,8 +673,8 @@ rabota.by;UX/UI разработчик / Frontend Engineer;Глушкова Кс
 rabota.by;QA Fullstack middle (автоматизация, C#/BDD) можно работать из-за границы;Amex Development;Минск;170000;240000;RUR;3–6 лет;удалённо;нет;Backend / .NET, QA / Тестирование;;2026-11-24T11:24:48.170+03:00;2026-11-26;https://rabota.by/vacancy/138916440
 rabota.by;Сетевой инженер;АйТи Дистрибуция;Минск;;;;1–3 года;офис / разъездная;нет;Администрирование;;2026-11-24T12:20:54.996+03:00;2026-11-26;https://rabota.by/vacancy/138919832
 rabota.by;Специалист технической поддержки ПО (SaaS / CRM);Курьер Дисконт М;Минск;2000;;BYR;1–3 года;офис;нет;Поддержка / Helpdesk;;2026-11-25T11:54:20.816+03:00;2026-11-26;https://rabota.by/vacancy/138963254
-rabota.by;QA Engineer (web) Middle;СИСТЕМНЫЕ ТЕХНОЛОГИИ;Минск;;;;3–6 лет;офис;нет;QA / Тестирование;;2026-12-16T09:59:05.939+03:00;2026-11-26;https://rabota.by/vacancy/138963849
-rabota.by;Ведущий системный администратор;Морские сезоны;Витебск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-17T11:48:28.992+03:00;2026-11-26;https://rabota.by/vacancy/138973849
+rabota.by;QA Engineer (web) Middle;СИСТЕМНЫЕ ТЕХНОЛОГИИ;Минск;;;;3–6 лет;офис;нет;QA / Тестирование;;2026-12-19T09:59:05.939+03:00;2026-11-26;https://rabota.by/vacancy/138963849
+rabota.by;Ведущий системный администратор;Морские сезоны;Витебск;;;;3–6 лет;офис;нет;Администрирование;;2026-12-20T11:48:28.992+03:00;2026-11-26;https://rabota.by/vacancy/138973849
 rabota.by;Разработчик PHP 8.x и 1С-Битрикс;АСБ Беларусбанк;Минск;2000;3500;BYR;1–3 года;офис;нет;Backend / PHP, 1С / ERP, Разработка (общее);;2026-11-25T15:10:15.564+03:00;2026-11-26;https://rabota.by/vacancy/138975855
 rabota.by;Системный администратор;Цифра брокер;Минск;;;;3–6 лет;офис;нет;Администрирование;;2026-11-25T18:49:29.293+03:00;2026-11-26;https://rabota.by/vacancy/138984184
 rabota.by;Специалист технической поддержки;КМ Лаб;Барановичи;;2500;BYR;1–3 года;удалённо;нет;Поддержка / Helpdesk;;2026-11-26T13:51:03.061+03:00;2026-11-26;https://rabota.by/vacancy/139008448
@@ -679,7 +686,7 @@ rabota.by;Senior DevOps Observability Engineer;Клеркгрупп;Минск;;
 rabota.by;PHP Software Engineer;Syberry CIS;Минск;;;;3–6 лет;удалённо;нет;Backend / PHP, Разработка (общее);;2026-11-29T11:36:14.754+03:00;2026-11-26;https://rabota.by/vacancy/139059228
 rabota.by;PHP разработчик;Спортдата;Минск;;;;3–6 лет;офис;нет;Backend / PHP, Разработка (общее);;2026-12-14T14:01:03.029+03:00;2026-11-26;https://rabota.by/vacancy/139060172
 rabota.by;Системный-аналитик Migration/DWH (миграция хранилища данных на новую СУБД);ИВЦ Минфина;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-11-29T14:14:59.516+03:00;2026-11-26;https://rabota.by/vacancy/139069156
-rabota.by;Бизнес-аналитик (маркетплейсы);1AK-GROUP;Минск;3000;;BYR;1–3 года;офис;нет;Аналитика;;2026-12-16T17:41:58.343+03:00;2026-11-26;https://rabota.by/vacancy/139069727
+rabota.by;Бизнес-аналитик (маркетплейсы);1AK-GROUP;Минск;3000;;BYR;1–3 года;офис;нет;Аналитика;;2026-12-19T17:41:58.343+03:00;2026-11-26;https://rabota.by/vacancy/139069727
 rabota.by;TeamLead DevOps;Эком Системы;Минск;;;;6+ лет;удалённо;нет;DevOps / Cloud;;2026-11-30T12:54:25.560+03:00;2026-11-26;https://rabota.by/vacancy/139107844
 rabota.by;QA Engineer (специалист по тестированию);ИВЦ Минфина;Минск;;3000;BYR;3–6 лет;офис;нет;QA / Тестирование;;2026-11-30T14:38:08.082+03:00;2026-11-26;https://rabota.by/vacancy/139113294
 rabota.by;UX/UI-дизайнер;ИВЦ Минфина;Минск;;3500;BYR;3–6 лет;офис;нет;UI/UX дизайн;;2026-11-30T14:51:43.000+03:00;2026-11-26;https://rabota.by/vacancy/139113991
@@ -704,19 +711,19 @@ rabota.by;Системный администратор;Доктор Серве�
 rabota.by;DevOps-инженер;MaxLine;Минск;;;;3–6 лет;офис;нет;DevOps / Cloud;;2026-12-03T15:30:23.315+03:00;2026-11-26;https://rabota.by/vacancy/139212164
 rabota.by;DevOps Engineer;Клеркгрупп;Минск;;;;3–6 лет;удалённо;нет;DevOps / Cloud;;2026-12-03T15:52:29.029+03:00;2026-11-26;https://rabota.by/vacancy/139213195
 rabota.by;Software Development Engineer in Test (Playwright);Syberry CIS;Минск;;;;3–6 лет;удалённо;нет;QA / Тестирование;;2026-12-18T17:37:03.690+03:00;2026-11-26;https://rabota.by/vacancy/139218099
-rabota.by;Системный архитектор;Косвик;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-12-16T10:35:59.936+03:00;2026-11-26;https://rabota.by/vacancy/139234065
+rabota.by;Системный архитектор;Косвик;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-12-19T10:35:59.936+03:00;2026-11-26;https://rabota.by/vacancy/139234065
 rabota.by;Frontend Engineer (React);Софтнетикс;Минск;600;3500;USD;1–3 года;офис;нет;Frontend / JS, Разработка (общее);;2026-12-06T10:17:31.312+03:00;2026-11-26;https://rabota.by/vacancy/139250803
 rabota.by;Продуктовый аналитик ритейл-бизнеса;Приорбанк;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-12-06T12:41:47.531+03:00;2026-11-26;https://rabota.by/vacancy/139261939
 rabota.by;Системный администратор;А3Клауд Солюшенс;Минск;2900;;BYR;1–3 года;гибрид;нет;Администрирование;;2026-11-30T15:23:48.302+03:00;2026-11-26;https://rabota.by/vacancy/139272209
 rabota.by;Ведущий системный аналитик;Национальный центр электронных услуг,РУП;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-06T16:36:21.424+03:00;2026-11-26;https://rabota.by/vacancy/139277309
-rabota.by;Системный аналитик;Альфа-Банк: IT-направление и цифровой бизнес;Минск;;;;3–6 лет;гибрид;нет;Аналитика;;2026-12-16T09:31:41.074+03:00;2026-11-26;https://rabota.by/vacancy/139293772
+rabota.by;Системный аналитик;Альфа-Банк: IT-направление и цифровой бизнес;Минск;;;;3–6 лет;гибрид;нет;Аналитика;;2026-12-19T09:31:41.074+03:00;2026-11-26;https://rabota.by/vacancy/139293772
 rabota.by;Инженер-программист;АСКОН-Неман;Минск;4100;;BYR;3–6 лет;офис;нет;Backend / другое, Разработка (общее);;2026-12-07T09:37:08.753+03:00;2026-11-26;https://rabota.by/vacancy/139294107
 rabota.by;Аналитик данных отдела маркетинга (СНГ);ASKONA;Минск;;;;1–3 года;удалённо / гибрид;нет;Data / ML;;2026-11-25T10:24:05.728+03:00;2026-11-26;https://rabota.by/vacancy/139297152
 rabota.by;Системный аналитик;ИВЦ Минфина;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-12-07T15:04:06.946+03:00;2026-11-26;https://rabota.by/vacancy/139314271
 rabota.by;Администратор корпоративной сети передачи данных/сетевой администратор Cisco;АСБ Беларусбанк;Минск;1766;4575;BYR;3–6 лет;офис;нет;Администрирование;;2026-12-08T09:53:24.778+03:00;2026-11-26;https://rabota.by/vacancy/139350928
 rabota.by;Системный Администратор Linux/ DevOps;Спортдата;Минск;;;;3–6 лет;офис;нет;Администрирование, DevOps / Cloud;;2026-12-14T14:01:24.293+03:00;2026-11-26;https://rabota.by/vacancy/139352903
 rabota.by;Аналитик данных;АйТи Дистрибуция;Минск;;;;1–3 года;офис;нет;Data / ML;;2026-11-29T11:46:00.032+03:00;2026-11-26;https://rabota.by/vacancy/139358074
-rabota.by;Администратор сетей 1 квалификационной категории;Белорусский межбанковский расчетный центр;Минск;;;;1–3 года;офис;нет;Администрирование;;2026-12-16T15:19:39.906+03:00;2026-11-26;https://rabota.by/vacancy/139358433
+rabota.by;Администратор сетей 1 квалификационной категории;Белорусский межбанковский расчетный центр;Минск;;;;1–3 года;офис;нет;Администрирование;;2026-12-19T15:19:39.906+03:00;2026-11-26;https://rabota.by/vacancy/139358433
 rabota.by;Менеджер проектов в направлении кибербезопасности (intern);Брайт Эйдженси;Полоцк;;;;без опыта;офис;да;Стажировки;;2026-12-15T07:09:57.900+03:00;2026-11-26;https://rabota.by/vacancy/139369463
 rabota.by;Системный администратор/сетевой инженер;НПООО ОКБ ТСП;Минск;;;;1–3 года;офис;нет;Администрирование;;2026-12-08T16:29:19.099+03:00;2026-11-26;https://rabota.by/vacancy/139378940
 rabota.by;Ведущий разработчик Pega;Бэлл Интегратор;Минск;;;;6+ лет;офис / удалённо / гибрид;нет;Разработка (общее);;2026-12-08T17:05:55.475+03:00;2026-11-26;https://rabota.by/vacancy/139380417
@@ -741,7 +748,7 @@ rabota.by;"Backend Engineer в команду ""Мира Танков""";Лес�
 rabota.by;Инженер-программист 1С;Экономика-софт;Минск;;;;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-12-13T17:19:20.632+03:00;2026-11-26;https://rabota.by/vacancy/139545433
 rabota.by;Бизнес-аналитик процессов;Неро Электроникс;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-13T17:30:25.272+03:00;2026-11-26;https://rabota.by/vacancy/139545797
 rabota.by;Bitrix-разработчик;Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;Разработка (общее);;2026-12-01T17:59:07.818+03:00;2026-11-26;https://rabota.by/vacancy/139546668
-rabota.by;Бизнес-аналитик;Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-17T09:15:19.576+03:00;2026-11-26;https://rabota.by/vacancy/139559163
+rabota.by;Бизнес-аналитик;Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;Аналитика;;2026-12-20T09:15:19.576+03:00;2026-11-26;https://rabota.by/vacancy/139559163
 rabota.by;Ведущий администратор сетей;АЛЕВКУРП;Минск;3594;3990;BYR;3–6 лет;офис;нет;Администрирование;;2026-12-14T09:55:00.657+03:00;2026-11-26;https://rabota.by/vacancy/139561984
 rabota.by;Тестировщик программного обеспечения;Агентство цифровой трансформации;Минск;;;;3–6 лет;офис;нет;QA / Тестирование;;2026-12-14T10:23:28.461+03:00;2026-11-26;https://rabota.by/vacancy/139563822
 rabota.by;Бизнес-аналитик;Финэра;Минск;;;;3–6 лет;офис / гибрид;нет;Аналитика;;2026-12-14T11:01:04.085+03:00;2026-11-26;https://rabota.by/vacancy/139566222
@@ -795,9 +802,9 @@ rabota.by;Trainee SAP ABAP Developer;Team.Inno / Фабрика инноваци
 rabota.by;Cobol Developer;Team.Inno / Фабрика инноваций и решений;Минск;;;;1–3 года;офис;нет;Разработка (общее);;2026-11-20T17:05:47.787+03:00;2026-11-26;https://rabota.by/vacancy/139705221
 rabota.by;Инженер-программист 1С;КРАВТ;Минск;;;;1–3 года;офис;нет;1С / ERP, Backend / другое, Разработка (общее);;2026-11-20T18:07:26.186+03:00;2026-11-26;https://rabota.by/vacancy/139706691
 rabota.by;Middle UI/UX Designer / Веб-дизайнер интерфейсов;Редарт;Минск;1000;2000;USD;3–6 лет;офис / удалённо / гибрид;нет;UI/UX дизайн;;2026-12-08T19:20:10.492+03:00;2026-11-26;https://rabota.by/vacancy/139707570
-rabota.by;Инженер технической поддержки (системный администратор);Перспективные решения-сервис;Минск;2400;2400;BYR;1–3 года;офис;нет;Администрирование, Поддержка / Helpdesk;;2026-12-17T07:49:22.553+03:00;2026-11-26;https://rabota.by/vacancy/139724074
+rabota.by;Инженер технической поддержки (системный администратор);Перспективные решения-сервис;Минск;2400;2400;BYR;1–3 года;офис;нет;Администрирование, Поддержка / Helpdesk;;2026-12-20T07:49:22.553+03:00;2026-11-26;https://rabota.by/vacancy/139724074
 rabota.by;Бизнес-аналитик;ТОРГОВАЯ КОМПАНИЯ МИНСК КРИСТАЛЛ ТРЕЙД;Минск;4000;4200;BYR;1–3 года;офис;нет;Аналитика;;2026-11-23T08:47:28.503+03:00;2026-11-26;https://rabota.by/vacancy/139726429
-rabota.by;Администратор сетей;Оборонные инициативы;Минск;;3500;BYR;1–3 года;офис;нет;Администрирование;;2026-12-17T09:06:50.676+03:00;2026-11-26;https://rabota.by/vacancy/139727623
+rabota.by;Администратор сетей;Оборонные инициативы;Минск;;3500;BYR;1–3 года;офис;нет;Администрирование;;2026-12-20T09:06:50.676+03:00;2026-11-26;https://rabota.by/vacancy/139727623
 rabota.by;Ведущий C#-разработчик, ERP и учётные системы;Ozon Tech;Минск;;;;6+ лет;удалённо / гибрид;нет;Backend / .NET, Разработка (общее);;2026-12-08T14:09:57.846+03:00;2026-11-26;https://rabota.by/vacancy/139728892
 rabota.by;Ведущий системный администратор;Доброном;Гродно;2300;2700;BYR;1–3 года;разъездная;нет;Администрирование;;2026-11-23T10:24:53.173+03:00;2026-11-26;https://rabota.by/vacancy/139733759
 rabota.by;Инженер по проектной работе и технической поддержке продаж;Завод распределительных устройств;Минск;3500;;BYR;1–3 года;офис / разъездная;нет;Поддержка / Helpdesk;;2026-11-23T11:11:15.827+03:00;2026-11-26;https://rabota.by/vacancy/139736818
@@ -842,9 +849,9 @@ rabota.by;Инженер-программист;Средняя школа № 20
 rabota.by;Стажер Forward Deployed Engineer (FDE) / AI-разработчик;Т16;Минск;;;;без опыта;офис / гибрид;да;Стажировки, Разработка (общее);API, Git, HTTP, Java, JavaScript, Python, REST;2026-11-25T15:50:16.753+03:00;2026-11-26;https://rabota.by/vacancy/139854293
 rabota.by;Fullstack-разработчик;Белвнешреклама;Минск;2500;3500;BYR;1–3 года;офис;нет;Разработка (общее);;2026-11-25T15:56:48.404+03:00;2026-11-26;https://rabota.by/vacancy/139854554
 rabota.by;System Analyst/Системный аналитик;Aston;Минск;;;;1–3 года;офис;нет;Аналитика;;2026-11-25T16:02:48.536+03:00;2026-11-26;https://rabota.by/vacancy/139854817
-rabota.by;Системный администратор;ОМА;Минск;2420;3080;BYR;1–3 года;офис;нет;Администрирование;;2026-12-16T16:05:07.696+03:00;2026-11-26;https://rabota.by/vacancy/139854866
-rabota.by;Системный администратор L2;ОМА;Минск;3465;5470;BYR;3–6 лет;офис / разъездная;нет;Администрирование;;2026-12-16T16:05:23.480+03:00;2026-11-26;https://rabota.by/vacancy/139854881
-rabota.by;Программист 1С;ТК АР-групп;Минск;;;;3–6 лет;офис;нет;1С / ERP, Разработка (общее);;2026-12-16T16:07:19.793+03:00;2026-11-26;https://rabota.by/vacancy/139855007
+rabota.by;Системный администратор;ОМА;Минск;2420;3080;BYR;1–3 года;офис;нет;Администрирование;;2026-12-19T16:05:07.696+03:00;2026-11-26;https://rabota.by/vacancy/139854866
+rabota.by;Системный администратор L2;ОМА;Минск;3465;5470;BYR;3–6 лет;офис / разъездная;нет;Администрирование;;2026-12-19T16:05:23.480+03:00;2026-11-26;https://rabota.by/vacancy/139854881
+rabota.by;Программист 1С;ТК АР-групп;Минск;;;;3–6 лет;офис;нет;1С / ERP, Разработка (общее);;2026-12-19T16:07:19.793+03:00;2026-11-26;https://rabota.by/vacancy/139855007
 rabota.by;Senior QA Engineer;Научсофт;Минск;;;;6+ лет;офис / удалённо / гибрид;нет;QA / Тестирование;;2026-11-25T17:03:02.598+03:00;2026-11-26;https://rabota.by/vacancy/139857391
 rabota.by;Ведущий разработчик (AI-проекты);Сеть салонов НА’СВЯЗИ/ПОРТАТИВ;Минск;;;;1–3 года;офис / гибрид;нет;Разработка (общее);;2026-11-25T17:52:48.768+03:00;2026-11-26;https://rabota.by/vacancy/139859447
 rabota.by;Business Analyst (Odoo ERP);СМД-БАЙ ГРУПП;Минск;;;;без опыта;удалённо;да;Аналитика;;2026-11-25T19:09:49.690+03:00;2026-11-26;https://rabota.by/vacancy/139860675
