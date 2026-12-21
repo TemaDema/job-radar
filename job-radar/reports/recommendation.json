@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T20:27:11.554Z",
+  "generatedAt": "2026-12-21T23:48:48.675Z",
   "window": {
-    "start": "2026-12-08",
-    "end": "2026-12-21",
+    "start": "2026-12-09",
+    "end": "2026-12-22",
     "days": 14
   },
-  "sample": 317,
+  "sample": 318,
   "top": {
     "track": "Аналитика",
-    "score": 62.2,
+    "score": 61.5,
     "roles": "Бизнес-аналитик / Системный аналитик",
     "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
     "speedLabel": "6–9 месяцев",
     "category": "analytics",
-    "entry": 16,
+    "entry": 17,
     "strict": 9,
     "total": 53,
     "remote": 4,
-    "remotePct": 25,
+    "remotePct": 24,
     "withSalary": 0,
     "salaryMedian": null,
     "salaryP25": null,
@@ -31,9 +31,9 @@
       "QA"
     ],
     "reasons": [
-      "16 entry-level вакансий за 14 дн.",
+      "17 entry-level вакансий за 14 дн.",
       "9 строго «без опыта»",
-      "удалёнка в 25%",
+      "удалёнка в 24%",
       "типичный срок входа: 6–9 месяцев"
     ],
     "vacancies": [
@@ -68,20 +68,20 @@
   },
   "second": {
     "track": "QA / Тестирование",
-    "score": 56.5,
+    "score": 55.8,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
     "category": "qa",
-    "entry": 8,
+    "entry": 7,
     "strict": 5,
-    "total": 41,
+    "total": 38,
     "remote": 3,
-    "remotePct": 38,
-    "withSalary": 3,
+    "remotePct": 43,
+    "withSalary": 2,
     "salaryMedian": 1550,
     "salaryP25": 1550,
-    "salaryP75": 3000,
+    "salaryP75": 1550,
     "learnSkills": [
       "QA",
       "тест-кейсы",
@@ -91,10 +91,10 @@
       "Postman"
     ],
     "reasons": [
-      "8 entry-level вакансий за 14 дн.",
+      "7 entry-level вакансий за 14 дн.",
       "5 строго «без опыта»",
-      "удалёнка в 38%",
-      "медиана 1 550 BYN (n=3)",
+      "удалёнка в 43%",
+      "медиана 1 550 BYN (n=2)",
       "типичный срок входа: 3–6 месяцев"
     ],
     "vacancies": [
@@ -129,7 +129,7 @@
   },
   "third": {
     "track": "Поддержка / Helpdesk",
-    "score": 50.3,
+    "score": 49.9,
     "roles": "Специалист технической поддержки / Helpdesk",
     "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
     "speedLabel": "3–6 месяцев",
@@ -190,16 +190,16 @@
   "ranked": [
     {
       "track": "Аналитика",
-      "score": 62.2,
+      "score": 61.5,
       "roles": "Бизнес-аналитик / Системный аналитик",
       "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
       "speedLabel": "6–9 месяцев",
       "category": "analytics",
-      "entry": 16,
+      "entry": 17,
       "strict": 9,
       "total": 53,
       "remote": 4,
-      "remotePct": 25,
+      "remotePct": 24,
       "withSalary": 0,
       "salaryMedian": null,
       "salaryP25": null,
@@ -213,9 +213,9 @@
         "QA"
       ],
       "reasons": [
-        "16 entry-level вакансий за 14 дн.",
+        "17 entry-level вакансий за 14 дн.",
         "9 строго «без опыта»",
-        "удалёнка в 25%",
+        "удалёнка в 24%",
         "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
@@ -250,20 +250,20 @@
     },
     {
       "track": "QA / Тестирование",
-      "score": 56.5,
+      "score": 55.8,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
       "category": "qa",
-      "entry": 8,
+      "entry": 7,
       "strict": 5,
-      "total": 41,
+      "total": 38,
       "remote": 3,
-      "remotePct": 38,
-      "withSalary": 3,
+      "remotePct": 43,
+      "withSalary": 2,
       "salaryMedian": 1550,
       "salaryP25": 1550,
-      "salaryP75": 3000,
+      "salaryP75": 1550,
       "learnSkills": [
         "QA",
         "тест-кейсы",
@@ -273,10 +273,10 @@
         "Postman"
       ],
       "reasons": [
-        "8 entry-level вакансий за 14 дн.",
+        "7 entry-level вакансий за 14 дн.",
         "5 строго «без опыта»",
-        "удалёнка в 38%",
-        "медиана 1 550 BYN (n=3)",
+        "удалёнка в 43%",
+        "медиана 1 550 BYN (n=2)",
         "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
@@ -311,7 +311,7 @@
     },
     {
       "track": "Поддержка / Helpdesk",
-      "score": 50.3,
+      "score": 49.9,
       "roles": "Специалист технической поддержки / Helpdesk",
       "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
       "speedLabel": "3–6 месяцев",
@@ -371,7 +371,7 @@
     },
     {
       "track": "Frontend / JS",
-      "score": 47,
+      "score": 46,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
@@ -432,19 +432,19 @@
     },
     {
       "track": "Администрирование",
-      "score": 46.3,
+      "score": 45.6,
       "roles": "Системный администратор / Junior Sysadmin",
       "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
       "speedLabel": "6–9 месяцев",
       "category": "infra",
       "entry": 6,
       "strict": 6,
-      "total": 53,
+      "total": 55,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 5,
       "salaryMedian": 1500,
-      "salaryP25": 1100,
+      "salaryP25": 1200,
       "salaryP75": 1747,
       "learnSkills": [
         "Linux",
@@ -465,7 +465,7 @@
           "name": "Стажер — сетевой инженер",
           "company": "Мобильные ТелеСистемы (МТС), Беларусь",
           "area": "Минск",
-          "salary": "1 000–1 200 BYN",
+          "salary": "1 200–1 200 BYN",
           "formats": "офис",
           "url": "https://rabota.by/vacancy/140887237",
           "experience": "без опыта"
@@ -492,7 +492,7 @@
     },
     {
       "track": "Backend / Python",
-      "score": 41.9,
+      "score": 41.8,
       "roles": "Junior Python Developer",
       "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
       "speedLabel": "9–12 месяцев",
@@ -533,8 +533,68 @@
       ]
     },
     {
+      "track": "UI/UX дизайн",
+      "score": 36.3,
+      "roles": "Junior UI/UX Designer",
+      "note": "Портфолио решает всё; вакансий меньше, конкуренция высокая.",
+      "speedLabel": "9–12 месяцев",
+      "category": "design",
+      "entry": 4,
+      "strict": 2,
+      "total": 10,
+      "remote": 1,
+      "remotePct": 25,
+      "withSalary": 0,
+      "salaryMedian": null,
+      "salaryP25": null,
+      "salaryP75": null,
+      "learnSkills": [
+        "Figma",
+        "UX-исследования",
+        "Прототипы",
+        "Дизайн-системы",
+        "Confluence",
+        "Jira"
+      ],
+      "reasons": [
+        "4 entry-level вакансий за 14 дн.",
+        "2 строго «без опыта»",
+        "удалёнка в 25%",
+        "типичный срок входа: 9–12 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Junior SAP Consultant",
+          "company": "LeverX",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "гибрид",
+          "url": "https://rabota.by/vacancy/140895861",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Junior Game Designer",
+          "company": "СтаркГеймз",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "гибрид",
+          "url": "https://rabota.by/vacancy/140691468",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Intern UX / Product Design for AI-Assisted Second-Hand Retail Workflows",
+          "company": "@jobforjunior",
+          "area": "Telegram",
+          "salary": "з/п не указана",
+          "formats": "удалённо",
+          "url": "https://t.me/jobforjunior/8686",
+          "experience": ""
+        }
+      ]
+    },
+    {
       "track": "Backend / Java",
-      "score": 34.6,
+      "score": 34.3,
       "roles": "Junior Java Developer",
       "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
       "speedLabel": "9–12 месяцев",
@@ -594,7 +654,7 @@
     },
     {
       "track": "Data / ML",
-      "score": 33.9,
+      "score": 33.8,
       "roles": "Data Analyst / Junior Data Scientist",
       "note": "Долгий вход: нужна математика, Python и английский B1+. Лучше как второй шаг.",
       "speedLabel": "12+ месяцев",
@@ -635,68 +695,8 @@
       ]
     },
     {
-      "track": "UI/UX дизайн",
-      "score": 33.6,
-      "roles": "Junior UI/UX Designer",
-      "note": "Портфолио решает всё; вакансий меньше, конкуренция высокая.",
-      "speedLabel": "9–12 месяцев",
-      "category": "design",
-      "entry": 3,
-      "strict": 2,
-      "total": 9,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "Figma",
-        "UX-исследования",
-        "Прототипы",
-        "Дизайн-системы",
-        "Confluence",
-        "Jira"
-      ],
-      "reasons": [
-        "3 entry-level вакансий за 14 дн.",
-        "2 строго «без опыта»",
-        "удалёнка в 0%",
-        "типичный срок входа: 9–12 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Junior SAP Consultant",
-          "company": "LeverX",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140895861",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Junior Game Designer",
-          "company": "СтаркГеймз",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140691468",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Junior UX/CX Researcher",
-          "company": "@jobforjunior",
-          "area": "Telegram",
-          "salary": "з/п не указана",
-          "formats": "офис",
-          "url": "https://t.me/jobforjunior/8669",
-          "experience": ""
-        }
-      ]
-    },
-    {
       "track": "Backend / Node.js",
-      "score": 31.3,
+      "score": 31,
       "roles": "Junior Node.js Developer",
       "note": "Быстрый вход, если уже знаете JavaScript; иначе сначала frontend-база.",
       "speedLabel": "9–12 месяцев",
@@ -748,7 +748,7 @@
     },
     {
       "track": "DevOps / Cloud",
-      "score": 29.9,
+      "score": 29.8,
       "roles": "Junior DevOps / Cloud Engineer",
       "note": "Высокие зарплаты, но сначала нужен опыт администрирования Linux и сетей.",
       "speedLabel": "12+ месяцев",
@@ -790,7 +790,7 @@
     },
     {
       "track": "1С / ERP",
-      "score": 28.8,
+      "score": 28.5,
       "roles": "Программист 1С / Консультант 1С",
       "note": "Много вакансий в Беларуси и быстрый вход, но узкая специализация и меньше удалёнки.",
       "speedLabel": "6–9 месяцев",
