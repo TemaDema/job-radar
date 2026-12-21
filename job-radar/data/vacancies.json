@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T13:54:35.998Z",
+ "updatedAt": "2026-12-21T20:27:11.527Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -29205,7 +29205,7 @@
     "frontend"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "entry": false,
    "entryReason": null,
    "skills": [],
