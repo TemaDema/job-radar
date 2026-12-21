@@ -1,0 +1,674 @@
+{
+  "week": "2026-W52",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "days": 7,
+    "prevStart": "2026-12-08",
+    "prevEnd": "2026-12-14"
+  },
+  "totals": {
+    "newAll": 156,
+    "newEntry": 38,
+    "prevAll": 161,
+    "prevEntry": 29,
+    "strictNoExperience": 17,
+    "remote": 7,
+    "withSalary": 10,
+    "marketEntryShare": 24,
+    "bySource": {
+      "rabota.by": 107,
+      "belmeta.com": 25,
+      "telegram": 12,
+      "linkedin": 10,
+      "praca.by": 2
+    }
+  },
+  "byTrack": {
+    "Backend / Python": {
+      "newAll": 2,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Frontend / JS": {
+      "newAll": 8,
+      "newEntry": 2,
+      "prevEntry": 1,
+      "salary": {
+        "n": 1,
+        "median": 2750,
+        "p25": 2750,
+        "p75": 2750,
+        "min": 2750,
+        "max": 2750
+      }
+    },
+    "Backend / Java": {
+      "newAll": 4,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / .NET": {
+      "newAll": 2,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / PHP": {
+      "newAll": 1,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / Node.js": {
+      "newAll": 3,
+      "newEntry": 2,
+      "prevEntry": 0,
+      "salary": {
+        "n": 1,
+        "median": 2750,
+        "p25": 2750,
+        "p75": 2750,
+        "min": 2750,
+        "max": 2750
+      }
+    },
+    "QA / Тестирование": {
+      "newAll": 19,
+      "newEntry": 3,
+      "prevEntry": 4,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Аналитика": {
+      "newAll": 18,
+      "newEntry": 2,
+      "prevEntry": 3,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Data / ML": {
+      "newAll": 4,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Администрирование": {
+      "newAll": 26,
+      "newEntry": 6,
+      "prevEntry": 0,
+      "salary": {
+        "n": 5,
+        "median": 1500,
+        "p25": 1100,
+        "p75": 1747,
+        "min": 450,
+        "max": 1760
+      }
+    },
+    "Поддержка / Helpdesk": {
+      "newAll": 6,
+      "newEntry": 2,
+      "prevEntry": 2,
+      "salary": {
+        "n": 2,
+        "median": 1850,
+        "p25": 1700,
+        "p75": 2000,
+        "min": 1700,
+        "max": 2000
+      }
+    },
+    "DevOps / Cloud": {
+      "newAll": 5,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "UI/UX дизайн": {
+      "newAll": 1,
+      "newEntry": 0,
+      "prevEntry": 1,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "1С / ERP": {
+      "newAll": 9,
+      "newEntry": 2,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Backend / другое": {
+      "newAll": 7,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Стажировки": {
+      "newAll": 5,
+      "newEntry": 5,
+      "prevEntry": 12,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Junior": {
+      "newAll": 9,
+      "newEntry": 9,
+      "prevEntry": 4,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Разработка (общее)": {
+      "newAll": 13,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "Другое": {
+      "newAll": 8,
+      "newEntry": 1,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "LinkedIn": {
+      "newAll": 6,
+      "newEntry": 0,
+      "prevEntry": 0,
+      "salary": {
+        "n": 0,
+        "median": null,
+        "p25": null,
+        "p75": null,
+        "min": null,
+        "max": null
+      }
+    }
+  },
+  "topSkills": [
+    {
+      "name": "JavaScript",
+      "count": 10,
+      "prev": 2
+    },
+    {
+      "name": "SQL",
+      "count": 8,
+      "prev": 7
+    },
+    {
+      "name": "API",
+      "count": 8,
+      "prev": 3
+    },
+    {
+      "name": "QA",
+      "count": 6,
+      "prev": 7
+    },
+    {
+      "name": "REST",
+      "count": 6,
+      "prev": 3
+    },
+    {
+      "name": "Git",
+      "count": 5,
+      "prev": 7
+    },
+    {
+      "name": "C++",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "Node.js",
+      "count": 4,
+      "prev": 2
+    },
+    {
+      "name": "Android",
+      "count": 4,
+      "prev": 4
+    },
+    {
+      "name": "Docker",
+      "count": 3,
+      "prev": 2
+    },
+    {
+      "name": "Linux",
+      "count": 3,
+      "prev": 4
+    },
+    {
+      "name": "Nginx",
+      "count": 3,
+      "prev": 0
+    },
+    {
+      "name": "TypeScript",
+      "count": 3,
+      "prev": 1
+    },
+    {
+      "name": "Flutter",
+      "count": 3,
+      "prev": 1
+    },
+    {
+      "name": "1С",
+      "count": 2,
+      "prev": 0
+    },
+    {
+      "name": "HTTP",
+      "count": 2,
+      "prev": 2
+    },
+    {
+      "name": "JSON",
+      "count": 2,
+      "prev": 2
+    },
+    {
+      "name": "PostgreSQL",
+      "count": 2,
+      "prev": 1
+    },
+    {
+      "name": "CSS",
+      "count": 2,
+      "prev": 1
+    },
+    {
+      "name": "HTML",
+      "count": 2,
+      "prev": 1
+    },
+    {
+      "name": "React",
+      "count": 2,
+      "prev": 1
+    },
+    {
+      "name": "Postman",
+      "count": 2,
+      "prev": 0
+    },
+    {
+      "name": "Функциональное тестирование",
+      "count": 2,
+      "prev": 1
+    },
+    {
+      "name": "Java",
+      "count": 2,
+      "prev": 2
+    },
+    {
+      "name": "Agile",
+      "count": 1,
+      "prev": 2
+    },
+    {
+      "name": "CI/CD",
+      "count": 1,
+      "prev": 0
+    },
+    {
+      "name": "Django",
+      "count": 1,
+      "prev": 0
+    },
+    {
+      "name": "FastAPI",
+      "count": 1,
+      "prev": 0
+    },
+    {
+      "name": "Python",
+      "count": 1,
+      "prev": 0
+    },
+    {
+      "name": "Redis",
+      "count": 1,
+      "prev": 0
+    }
+  ],
+  "topCompanies": [
+    [
+      "@jobforjunior",
+      4
+    ],
+    [
+      "Мобильные ТелеСистемы (МТС), Беларусь",
+      3
+    ],
+    [
+      "IDT Corporation",
+      3
+    ],
+    [
+      "БелХард Девелопмент",
+      3
+    ],
+    [
+      "ПикселПлекс Лабс",
+      2
+    ],
+    [
+      "ДевСпаркКлаб",
+      2
+    ],
+    [
+      "АйтиСтудио",
+      2
+    ],
+    [
+      "СтаркГеймз",
+      2
+    ],
+    [
+      "Брайт Эйдженси",
+      1
+    ],
+    [
+      "СМУ№7",
+      1
+    ],
+    [
+      "Раковский социальный пансионат Ислочанка",
+      1
+    ],
+    [
+      "Мегасклад",
+      1
+    ]
+  ],
+  "formats": [
+    [
+      "ON_SITE",
+      18
+    ],
+    [
+      "HYBRID",
+      10
+    ],
+    [
+      "REMOTE",
+      7
+    ],
+    [
+      "FIELD_WORK",
+      1
+    ]
+  ],
+  "experienceDist": [
+    [
+      "без опыта",
+      17
+    ],
+    [
+      "1–3 года",
+      6
+    ]
+  ],
+  "topVacancies": [
+    {
+      "id": "140559730",
+      "name": "Junior Fullstack-разработчик (React, Node.js, TypeScript)",
+      "company": "ДевСпаркКлаб",
+      "area": "Минск",
+      "salary": "1 500–4 000 BYN",
+      "salaryMid": 2750,
+      "url": "https://rabota.by/vacancy/140559730",
+      "skills": [
+        "API",
+        "CSS",
+        "Git",
+        "HTML",
+        "JavaScript",
+        "Next.js",
+        "Node.js",
+        "Playwright",
+        "PostgreSQL",
+        "REST"
+      ],
+      "formats": [
+        "ON_SITE",
+        "REMOTE",
+        "HYBRID"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-16T15:57:29.256+03:00"
+    },
+    {
+      "id": "bm:15829620",
+      "name": "Junior Fullstack-разработчик (React, Node.js, TypeScript)",
+      "company": "ДевСпаркКлаб",
+      "area": "Минск",
+      "salary": "1 500–4 000 BYN",
+      "salaryMid": 2750,
+      "url": "https://belmeta.com/jobdesc?id=15829620&src=js",
+      "skills": [
+        "API",
+        "Git",
+        "JavaScript",
+        "Node.js",
+        "React",
+        "TypeScript"
+      ],
+      "formats": [],
+      "experience": null,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "140862633",
+      "name": "Специалист технической поддержки",
+      "company": "Навитеч",
+      "area": "Минск",
+      "salary": "1 500–2 500 BYN",
+      "salaryMid": 2000,
+      "url": "https://rabota.by/vacancy/140862633",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-21T09:38:32.367+03:00"
+    },
+    {
+      "id": "140675461",
+      "name": "Ведущий администратор сетей в ИМНС по Бобруйскому району",
+      "company": "Инспекция Министерства по налогам и сборам Республики Беларусь по Бобруйскому району",
+      "area": "Бобруйск",
+      "salary": "до 1 760 BYN",
+      "salaryMid": 1760,
+      "url": "https://rabota.by/vacancy/140675461",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-18T08:35:51.317+03:00"
+    },
+    {
+      "id": "140710539",
+      "name": "Ведущий администратор сетей",
+      "company": "Инспекция министерства по налогам и сборам по Московскому району г. Минска",
+      "area": "Минск",
+      "salary": "1 670–1 824 BYN",
+      "salaryMid": 1747,
+      "url": "https://rabota.by/vacancy/140710539",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-18T16:12:21.579+03:00"
+    },
+    {
+      "id": "140715228",
+      "name": "Специалист технической поддержки",
+      "company": "Автопромсервис",
+      "area": "Минск",
+      "salary": "от 1 700 BYN",
+      "salaryMid": 1700,
+      "url": "https://rabota.by/vacancy/140715228",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-18T17:46:26.359+03:00"
+    },
+    {
+      "id": "140557344",
+      "name": "Системный администратор",
+      "company": "Редакционно-издательское учреждение Издательский дом Звязда",
+      "area": "Минск",
+      "salary": "1 500–1 500 BYN",
+      "salaryMid": 1500,
+      "url": "https://rabota.by/vacancy/140557344",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-16T15:19:15.593+03:00"
+    },
+    {
+      "id": "140887237",
+      "name": "Стажер — сетевой инженер",
+      "company": "Мобильные ТелеСистемы (МТС), Беларусь",
+      "area": "Минск",
+      "salary": "1 000–1 200 BYN",
+      "salaryMid": 1100,
+      "url": "https://rabota.by/vacancy/140887237",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-21T13:00:18.961+03:00"
+    },
+    {
+      "id": "140478016",
+      "name": "Системный администратор",
+      "company": "Раковский социальный пансионат Ислочанка",
+      "area": "Раков",
+      "salary": "400–500 BYN",
+      "salaryMid": 450,
+      "url": "https://rabota.by/vacancy/140478016",
+      "skills": [],
+      "formats": [
+        "ON_SITE"
+      ],
+      "experience": "noExperience",
+      "publishedAt": "2026-12-15T10:41:12.792+03:00"
+    }
+  ]
+}
