@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T13:31:25.515Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 24,
+  "newEntry": 6,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 2,
+  "bySource": {
+    "rabota.by": 21,
+    "linkedin": 1,
+    "belmeta.com": 2
+  },
+  "byTrack": {
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2000,
+      "withSalary": 1
+    },
+    "Разработка (общее)": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 2,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Администрирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1100,
+      "withSalary": 1
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Android": 2,
+    "Kotlin": 1,
+    "Machine Learning": 1,
+    "API": 1,
+    "Postman": 1,
+    "SQL": 1,
+    "Confluence": 1,
+    "Figma": 1,
+    "Jira": 1,
+    "SAP": 1,
+    "Бизнес-анализ": 1,
+    "C++": 1,
+    "Flutter": 1,
+    "QA": 1
+  },
+  "topCompanies": {
+    "Навитеч": 1,
+    "Team.Inno / Фабрика инноваций и решений": 1,
+    "Лайт Вел Организейшн": 1,
+    "Мобильные ТелеСистемы (МТС), Беларусь": 1,
+    "LeverX": 1,
+    "IDT Corporation": 1
+  }
+}
