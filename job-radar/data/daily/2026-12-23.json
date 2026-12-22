@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T22:24:33.395Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 10,
+  "newEntry": 0,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 0,
+  "bySource": {
+    "rabota.by": 9,
+    "telegram": 1
+  },
+  "byTrack": {},
+  "topSkills": {},
+  "topCompanies": {}
+}
