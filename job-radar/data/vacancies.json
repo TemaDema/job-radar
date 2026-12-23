@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T12:39:15.911Z",
+ "updatedAt": "2026-12-23T18:12:15.295Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -30251,14 +30251,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-02",
+   "publishedAt": "2026-12-23",
    "url": "https://by.linkedin.com/jobs/view/fraud-analyst-at-tripledot-studios-4473005231",
    "tracks": [
     "LinkedIn"
    ],
    "queries": [],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -35569,7 +35569,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
