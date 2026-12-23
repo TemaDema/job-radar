@@ -1,144 +1,23 @@
 {
-  "generatedAt": "2026-12-20T09:02:08.769Z",
+  "generatedAt": "2026-12-23T06:22:58.647Z",
   "window": {
-    "start": "2026-12-07",
-    "end": "2026-12-20",
+    "start": "2026-12-10",
+    "end": "2026-12-23",
     "days": 14
   },
-  "sample": 343,
+  "sample": 216,
   "top": {
-    "track": "Аналитика",
-    "score": 64.3,
-    "roles": "Бизнес-аналитик / Системный аналитик",
-    "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
-    "speedLabel": "6–9 месяцев",
-    "category": "analytics",
-    "entry": 20,
-    "strict": 13,
-    "total": 65,
-    "remote": 6,
-    "remotePct": 30,
-    "withSalary": 0,
-    "salaryMedian": null,
-    "salaryP25": null,
-    "salaryP75": null,
-    "learnSkills": [
-      "SQL",
-      "Excel",
-      "BPMN/UML",
-      "Jira",
-      "Power BI",
-      "QA"
-    ],
-    "reasons": [
-      "20 entry-level вакансий за 14 дн.",
-      "13 строго «без опыта»",
-      "удалёнка в 30%",
-      "типичный срок входа: 6–9 месяцев"
-    ],
-    "vacancies": [
-      {
-        "name": "Бизнес-аналитик",
-        "company": "ФП ТРЭЙД",
-        "area": "Минск",
-        "salary": "з/п не указана",
-        "formats": "офис / удалённо / гибрид",
-        "url": "https://rabota.by/vacancy/140294753",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Менеджер проектов в направлении кибербезопасности (стажер)",
-        "company": "Aston",
-        "area": "Гродно",
-        "salary": "з/п не указана",
-        "formats": "офис / удалённо / гибрид",
-        "url": "https://rabota.by/vacancy/140256197",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Менеджер проектов в направлении кибербезопасности (стажер)",
-        "company": "Брайт Эйдженси",
-        "area": "Гомель",
-        "salary": "з/п не указана",
-        "formats": "офис / удалённо / гибрид",
-        "url": "https://rabota.by/vacancy/140212525",
-        "experience": "без опыта"
-      }
-    ]
-  },
-  "second": {
-    "track": "QA / Тестирование",
-    "score": 52.5,
-    "roles": "Manual QA Engineer / Тестировщик",
-    "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
-    "speedLabel": "3–6 месяцев",
-    "category": "qa",
-    "entry": 6,
-    "strict": 4,
-    "total": 37,
-    "remote": 3,
-    "remotePct": 50,
-    "withSalary": 3,
-    "salaryMedian": 1550,
-    "salaryP25": 1550,
-    "salaryP75": 3000,
-    "learnSkills": [
-      "QA",
-      "тест-кейсы",
-      "чек-листы",
-      "Jira",
-      "SQL",
-      "Postman"
-    ],
-    "reasons": [
-      "6 entry-level вакансий за 14 дн.",
-      "4 строго «без опыта»",
-      "удалёнка в 50%",
-      "медиана 1 550 BYN (n=3)",
-      "типичный срок входа: 3–6 месяцев"
-    ],
-    "vacancies": [
-      {
-        "name": "QA Manual Trainee",
-        "company": "Andersen",
-        "area": "Минск",
-        "salary": "1 550–1 550 BYN",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/140294971",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Тестировщик игр Unity / Manual QA Engineer Unity",
-        "company": "Айдолон",
-        "area": "Минск",
-        "salary": "до 500 USD",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/140277392",
-        "experience": "без опыта"
-      },
-      {
-        "name": "Junior QA / Technical Support Engineer (Manual Testing)",
-        "company": "Селадон девелопмент",
-        "area": "Минск",
-        "salary": "з/п не указана",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/140707512",
-        "experience": "без опыта"
-      }
-    ]
-  },
-  "third": {
     "track": "Frontend / JS",
-    "score": 50.3,
+    "score": 61.2,
     "roles": "Junior Frontend Developer / Верстальщик",
     "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
     "speedLabel": "6–9 месяцев",
     "category": "dev",
-    "entry": 12,
-    "strict": 5,
-    "total": 29,
-    "remote": 2,
-    "remotePct": 17,
+    "entry": 7,
+    "strict": 2,
+    "total": 20,
+    "remote": 1,
+    "remotePct": 14,
     "withSalary": 1,
     "salaryMedian": 2750,
     "salaryP25": 2750,
@@ -152,9 +31,9 @@
       "API"
     ],
     "reasons": [
-      "12 entry-level вакансий за 14 дн.",
-      "5 строго «без опыта»",
-      "удалёнка в 17%",
+      "7 entry-level вакансий за 14 дн.",
+      "2 строго «без опыта»",
+      "удалёнка в 14%",
       "медиана 2 750 BYN (n=1)",
       "типичный срок входа: 6–9 месяцев"
     ],
@@ -169,159 +48,158 @@
         "experience": "без опыта"
       },
       {
-        "name": "AI Product Engineer",
-        "company": "Новера девелоп",
+        "name": "Стажер/инженер-программист",
+        "company": "Мобильные ТелеСистемы (МТС), Беларусь",
         "area": "Минск",
         "salary": "з/п не указана",
-        "formats": "удалённо",
-        "url": "https://rabota.by/vacancy/140231666",
+        "formats": "офис / гибрид",
+        "url": "https://rabota.by/vacancy/140707984",
         "experience": "без опыта"
       },
       {
-        "name": "Intern Node.js Full-stack Engineer",
-        "company": "IDT Technologies",
+        "name": "Стажер-программист",
+        "company": "АйтиСтудио",
         "area": "Минск",
-        "salary": "600–600 USD",
+        "salary": "з/п не указана",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140679698",
+        "experience": "1–3 года"
+      }
+    ]
+  },
+  "second": {
+    "track": "Аналитика",
+    "score": 59.4,
+    "roles": "Бизнес-аналитик / Системный аналитик",
+    "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
+    "speedLabel": "6–9 месяцев",
+    "category": "analytics",
+    "entry": 8,
+    "strict": 3,
+    "total": 31,
+    "remote": 2,
+    "remotePct": 25,
+    "withSalary": 0,
+    "salaryMedian": null,
+    "salaryP25": null,
+    "salaryP75": null,
+    "learnSkills": [
+      "SQL",
+      "Excel",
+      "BPMN/UML",
+      "Jira",
+      "Power BI",
+      "QA"
+    ],
+    "reasons": [
+      "8 entry-level вакансий за 14 дн.",
+      "3 строго «без опыта»",
+      "удалёнка в 25%",
+      "типичный срок входа: 6–9 месяцев"
+    ],
+    "vacancies": [
+      {
+        "name": "Стажер/бизнес-аналитик",
+        "company": "Мобильные ТелеСистемы (МТС), Беларусь",
+        "area": "Минск",
+        "salary": "з/п не указана",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140709752",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Cybersecurity Project Manager (intern)",
+        "company": "Брайт Эйдженси",
+        "area": "Гомель",
+        "salary": "з/п не указана",
         "formats": "офис / гибрид",
-        "url": "https://rabota.by/vacancy/140266247",
+        "url": "https://rabota.by/vacancy/140337577",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Junior Business Analyst",
+        "company": "ПикселПлекс Лабс",
+        "area": "Минск",
+        "salary": "з/п не указана",
+        "formats": "офис / гибрид",
+        "url": "https://rabota.by/vacancy/140438159",
+        "experience": "без опыта"
+      }
+    ]
+  },
+  "third": {
+    "track": "Администрирование",
+    "score": 54.5,
+    "roles": "Системный администратор / Junior Sysadmin",
+    "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
+    "speedLabel": "6–9 месяцев",
+    "category": "infra",
+    "entry": 5,
+    "strict": 5,
+    "total": 42,
+    "remote": 0,
+    "remotePct": 0,
+    "withSalary": 4,
+    "salaryMedian": 1624,
+    "salaryP25": 1500,
+    "salaryP75": 1747,
+    "learnSkills": [
+      "Linux",
+      "Windows Server",
+      "TCP/IP",
+      "Bash",
+      "Active Directory"
+    ],
+    "reasons": [
+      "5 entry-level вакансий за 14 дн.",
+      "5 строго «без опыта»",
+      "удалёнка в 0%",
+      "медиана 1 624 BYN (n=4)",
+      "типичный срок входа: 6–9 месяцев"
+    ],
+    "vacancies": [
+      {
+        "name": "Ведущий администратор сетей",
+        "company": "Инспекция министерства по налогам и сборам по Московскому району г. Минска",
+        "area": "Минск",
+        "salary": "1 670–1 824 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140710539",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Ведущий администратор сетей в ИМНС по Бобруйскому району",
+        "company": "Инспекция Министерства по налогам и сборам Республики Беларусь по Бобруйскому району",
+        "area": "Бобруйск",
+        "salary": "до 1 760 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140675461",
+        "experience": "без опыта"
+      },
+      {
+        "name": "Системный администратор",
+        "company": "Редакционно-издательское учреждение Издательский дом Звязда",
+        "area": "Минск",
+        "salary": "1 500–1 500 BYN",
+        "formats": "офис",
+        "url": "https://rabota.by/vacancy/140557344",
         "experience": "без опыта"
       }
     ]
   },
   "ranked": [
     {
-      "track": "Аналитика",
-      "score": 64.3,
-      "roles": "Бизнес-аналитик / Системный аналитик",
-      "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
-      "speedLabel": "6–9 месяцев",
-      "category": "analytics",
-      "entry": 20,
-      "strict": 13,
-      "total": 65,
-      "remote": 6,
-      "remotePct": 30,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "SQL",
-        "Excel",
-        "BPMN/UML",
-        "Jira",
-        "Power BI",
-        "QA"
-      ],
-      "reasons": [
-        "20 entry-level вакансий за 14 дн.",
-        "13 строго «без опыта»",
-        "удалёнка в 30%",
-        "типичный срок входа: 6–9 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Бизнес-аналитик",
-          "company": "ФП ТРЭЙД",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "офис / удалённо / гибрид",
-          "url": "https://rabota.by/vacancy/140294753",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Менеджер проектов в направлении кибербезопасности (стажер)",
-          "company": "Aston",
-          "area": "Гродно",
-          "salary": "з/п не указана",
-          "formats": "офис / удалённо / гибрид",
-          "url": "https://rabota.by/vacancy/140256197",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Менеджер проектов в направлении кибербезопасности (стажер)",
-          "company": "Брайт Эйдженси",
-          "area": "Гомель",
-          "salary": "з/п не указана",
-          "formats": "офис / удалённо / гибрид",
-          "url": "https://rabota.by/vacancy/140212525",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
-      "track": "QA / Тестирование",
-      "score": 52.5,
-      "roles": "Manual QA Engineer / Тестировщик",
-      "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
-      "speedLabel": "3–6 месяцев",
-      "category": "qa",
-      "entry": 6,
-      "strict": 4,
-      "total": 37,
-      "remote": 3,
-      "remotePct": 50,
-      "withSalary": 3,
-      "salaryMedian": 1550,
-      "salaryP25": 1550,
-      "salaryP75": 3000,
-      "learnSkills": [
-        "QA",
-        "тест-кейсы",
-        "чек-листы",
-        "Jira",
-        "SQL",
-        "Postman"
-      ],
-      "reasons": [
-        "6 entry-level вакансий за 14 дн.",
-        "4 строго «без опыта»",
-        "удалёнка в 50%",
-        "медиана 1 550 BYN (n=3)",
-        "типичный срок входа: 3–6 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "QA Manual Trainee",
-          "company": "Andersen",
-          "area": "Минск",
-          "salary": "1 550–1 550 BYN",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140294971",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Тестировщик игр Unity / Manual QA Engineer Unity",
-          "company": "Айдолон",
-          "area": "Минск",
-          "salary": "до 500 USD",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140277392",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Junior QA / Technical Support Engineer (Manual Testing)",
-          "company": "Селадон девелопмент",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140707512",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
       "track": "Frontend / JS",
-      "score": 50.3,
+      "score": 61.2,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
       "category": "dev",
-      "entry": 12,
-      "strict": 5,
-      "total": 29,
-      "remote": 2,
-      "remotePct": 17,
+      "entry": 7,
+      "strict": 2,
+      "total": 20,
+      "remote": 1,
+      "remotePct": 14,
       "withSalary": 1,
       "salaryMedian": 2750,
       "salaryP25": 2750,
@@ -335,9 +213,9 @@
         "API"
       ],
       "reasons": [
-        "12 entry-level вакансий за 14 дн.",
-        "5 строго «без опыта»",
-        "удалёнка в 17%",
+        "7 entry-level вакансий за 14 дн.",
+        "2 строго «без опыта»",
+        "удалёнка в 14%",
         "медиана 2 750 BYN (n=1)",
         "типичный срок входа: 6–9 месяцев"
       ],
@@ -352,146 +230,95 @@
           "experience": "без опыта"
         },
         {
-          "name": "AI Product Engineer",
-          "company": "Новера девелоп",
+          "name": "Стажер/инженер-программист",
+          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
           "area": "Минск",
           "salary": "з/п не указана",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140231666",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Intern Node.js Full-stack Engineer",
-          "company": "IDT Technologies",
-          "area": "Минск",
-          "salary": "600–600 USD",
           "formats": "офис / гибрид",
-          "url": "https://rabota.by/vacancy/140266247",
+          "url": "https://rabota.by/vacancy/140707984",
           "experience": "без опыта"
+        },
+        {
+          "name": "Стажер-программист",
+          "company": "АйтиСтудио",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140679698",
+          "experience": "1–3 года"
         }
       ]
     },
     {
-      "track": "Поддержка / Helpdesk",
-      "score": 47,
-      "roles": "Специалист технической поддержки / Helpdesk",
-      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
-      "speedLabel": "3–6 месяцев",
-      "category": "support",
-      "entry": 3,
+      "track": "Аналитика",
+      "score": 59.4,
+      "roles": "Бизнес-аналитик / Системный аналитик",
+      "note": "Хороший вход для тех, кто любит данные и процессы; нужны SQL, Excel, BPMN.",
+      "speedLabel": "6–9 месяцев",
+      "category": "analytics",
+      "entry": 8,
       "strict": 3,
-      "total": 11,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 3,
-      "salaryMedian": 2000,
-      "salaryP25": 2000,
-      "salaryP75": 2500,
-      "learnSkills": [
-        "Windows",
-        "Linux",
-        "1С",
-        "Jira",
-        "Английский A2"
-      ],
-      "reasons": [
-        "3 entry-level вакансий за 14 дн.",
-        "3 строго «без опыта»",
-        "удалёнка в 0%",
-        "медиана 2 000 BYN (n=3)",
-        "типичный срок входа: 3–6 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Специалист технической поддержки",
-          "company": "Автопромсервис",
-          "area": "Минск",
-          "salary": "от 1 700 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140715228",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Инженер/Специалист по технической поддержке",
-          "company": "БелКристаллСервис",
-          "area": "Минск",
-          "salary": "2 300–2 700 BYN",
-          "formats": "офис / разъездная",
-          "url": "https://rabota.by/vacancy/140309878",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Консультант службы технической поддержки",
-          "company": "ВиПи Е-Ком",
-          "area": "Минск",
-          "salary": "от 2 000 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140253245",
-          "experience": "без опыта"
-        }
-      ]
-    },
-    {
-      "track": "Backend / .NET",
-      "score": 44.5,
-      "roles": "Junior .NET Developer",
-      "note": "Популярно в белорусских IT-компаниях; нужны C#, SQL и ASP.NET.",
-      "speedLabel": "9–12 месяцев",
-      "category": "dev",
-      "entry": 2,
-      "strict": 2,
-      "total": 8,
-      "remote": 1,
-      "remotePct": 50,
+      "total": 31,
+      "remote": 2,
+      "remotePct": 25,
       "withSalary": 0,
       "salaryMedian": null,
       "salaryP25": null,
       "salaryP75": null,
       "learnSkills": [
-        "C#",
-        ".NET",
         "SQL",
-        "Git",
-        "ASP.NET",
-        "API"
+        "Excel",
+        "BPMN/UML",
+        "Jira",
+        "Power BI",
+        "QA"
       ],
       "reasons": [
-        "2 entry-level вакансий за 14 дн.",
-        "2 строго «без опыта»",
-        "удалёнка в 50%",
-        "типичный срок входа: 9–12 месяцев"
+        "8 entry-level вакансий за 14 дн.",
+        "3 строго «без опыта»",
+        "удалёнка в 25%",
+        "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
         {
-          "name": "Trainee .Net Developer",
-          "company": "Модсен // MODSEN",
+          "name": "Стажер/бизнес-аналитик",
+          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
           "area": "Минск",
           "salary": "з/п не указана",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140208914",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140709752",
           "experience": "без опыта"
         },
         {
-          "name": "Intern .NET developer",
-          "company": "IDT Technologies",
+          "name": "Cybersecurity Project Manager (intern)",
+          "company": "Брайт Эйдженси",
+          "area": "Гомель",
+          "salary": "з/п не указана",
+          "formats": "офис / гибрид",
+          "url": "https://rabota.by/vacancy/140337577",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Junior Business Analyst",
+          "company": "ПикселПлекс Лабс",
           "area": "Минск",
-          "salary": "до 600 USD",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140229737",
+          "salary": "з/п не указана",
+          "formats": "офис / гибрид",
+          "url": "https://rabota.by/vacancy/140438159",
           "experience": "без опыта"
         }
       ]
     },
     {
       "track": "Администрирование",
-      "score": 43.2,
+      "score": 54.5,
       "roles": "Системный администратор / Junior Sysadmin",
       "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
       "speedLabel": "6–9 месяцев",
       "category": "infra",
       "entry": 5,
       "strict": 5,
-      "total": 55,
+      "total": 42,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 4,
@@ -543,15 +370,76 @@
       ]
     },
     {
+      "track": "QA / Тестирование",
+      "score": 52.3,
+      "roles": "Manual QA Engineer / Тестировщик",
+      "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
+      "speedLabel": "3–6 месяцев",
+      "category": "qa",
+      "entry": 3,
+      "strict": 2,
+      "total": 26,
+      "remote": 1,
+      "remotePct": 33,
+      "withSalary": 1,
+      "salaryMedian": 1550,
+      "salaryP25": 1550,
+      "salaryP75": 1550,
+      "learnSkills": [
+        "QA",
+        "тест-кейсы",
+        "чек-листы",
+        "Jira",
+        "SQL",
+        "Postman"
+      ],
+      "reasons": [
+        "3 entry-level вакансий за 14 дн.",
+        "2 строго «без опыта»",
+        "удалёнка в 33%",
+        "медиана 1 550 BYN (n=1)",
+        "типичный срок входа: 3–6 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Junior QA / Technical Support Engineer (Manual Testing)",
+          "company": "Селадон девелопмент",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/140707512",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Full Stack Test Engineer Trainee",
+          "company": "Andersen",
+          "area": "Витебск",
+          "salary": "до 1 550 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140400760",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Junior Rust Developer",
+          "company": "ПикселПлекс Лабс",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис / гибрид",
+          "url": "https://rabota.by/vacancy/140438702",
+          "experience": "1–3 года"
+        }
+      ]
+    },
+    {
       "track": "Backend / Python",
-      "score": 41.5,
+      "score": 43.8,
       "roles": "Junior Python Developer",
       "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
       "speedLabel": "9–12 месяцев",
       "category": "dev",
       "entry": 1,
       "strict": 0,
-      "total": 9,
+      "total": 6,
       "remote": 1,
       "remotePct": 100,
       "withSalary": 0,
@@ -585,75 +473,57 @@
       ]
     },
     {
-      "track": "Backend / Java",
-      "score": 36.3,
-      "roles": "Junior Java Developer",
-      "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
-      "speedLabel": "9–12 месяцев",
-      "category": "dev",
-      "entry": 4,
-      "strict": 3,
-      "total": 13,
+      "track": "Поддержка / Helpdesk",
+      "score": 42.7,
+      "roles": "Специалист технической поддержки / Helpdesk",
+      "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
+      "speedLabel": "3–6 месяцев",
+      "category": "support",
+      "entry": 1,
+      "strict": 1,
+      "total": 6,
       "remote": 0,
       "remotePct": 0,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
+      "withSalary": 1,
+      "salaryMedian": 1700,
+      "salaryP25": 1700,
+      "salaryP75": 1700,
       "learnSkills": [
-        "Java",
-        "Spring",
-        "SQL",
-        "Git",
-        "Maven",
-        "AWS"
+        "Windows",
+        "Linux",
+        "1С",
+        "Jira",
+        "Английский A2"
       ],
       "reasons": [
-        "4 entry-level вакансий за 14 дн.",
-        "3 строго «без опыта»",
+        "1 entry-level вакансий за 14 дн.",
+        "1 строго «без опыта»",
         "удалёнка в 0%",
-        "типичный срок входа: 9–12 месяцев"
+        "медиана 1 700 BYN (n=1)",
+        "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
         {
-          "name": "Стажер C++ Developer",
-          "company": "IDT Technologies",
+          "name": "Специалист технической поддержки",
+          "company": "Автопромсервис",
           "area": "Минск",
-          "salary": "600–600 USD",
-          "formats": "офис / гибрид",
-          "url": "https://rabota.by/vacancy/140267913",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Стажер C++ разработчик с переходом на Go",
-          "company": "IDT Technologies",
-          "area": "Минск",
-          "salary": "600–600 USD",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140154353",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Intern Java developer",
-          "company": "IDT Technologies",
-          "area": "Минск",
-          "salary": "до 600 USD",
+          "salary": "от 1 700 BYN",
           "formats": "офис",
-          "url": "https://rabota.by/vacancy/140232252",
+          "url": "https://rabota.by/vacancy/140715228",
           "experience": "без опыта"
         }
       ]
     },
     {
       "track": "UI/UX дизайн",
-      "score": 33.5,
+      "score": 41.8,
       "roles": "Junior UI/UX Designer",
       "note": "Портфолио решает всё; вакансий меньше, конкуренция высокая.",
       "speedLabel": "9–12 месяцев",
       "category": "design",
-      "entry": 2,
+      "entry": 1,
       "strict": 1,
-      "total": 7,
+      "total": 3,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
@@ -667,7 +537,7 @@
         "Дизайн-системы"
       ],
       "reasons": [
-        "2 entry-level вакансий за 14 дн.",
+        "1 entry-level вакансий за 14 дн.",
         "1 строго «без опыта»",
         "удалёнка в 0%",
         "типичный срок входа: 9–12 месяцев"
@@ -681,21 +551,12 @@
           "formats": "гибрид",
           "url": "https://rabota.by/vacancy/140691468",
           "experience": "без опыта"
-        },
-        {
-          "name": "Junior UX/CX Researcher",
-          "company": "@jobforjunior",
-          "area": "Telegram",
-          "salary": "з/п не указана",
-          "formats": "офис",
-          "url": "https://t.me/jobforjunior/8669",
-          "experience": ""
         }
       ]
     },
     {
       "track": "Backend / Node.js",
-      "score": 30.5,
+      "score": 35,
       "roles": "Junior Node.js Developer",
       "note": "Быстрый вход, если уже знаете JavaScript; иначе сначала frontend-база.",
       "speedLabel": "9–12 месяцев",
@@ -746,15 +607,15 @@
       ]
     },
     {
-      "track": "DevOps / Cloud",
-      "score": 29.5,
-      "roles": "Junior DevOps / Cloud Engineer",
-      "note": "Высокие зарплаты, но сначала нужен опыт администрирования Linux и сетей.",
-      "speedLabel": "12+ месяцев",
-      "category": "infra",
-      "entry": 1,
+      "track": "Backend / Java",
+      "score": 34,
+      "roles": "Junior Java Developer",
+      "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
+      "speedLabel": "9–12 месяцев",
+      "category": "dev",
+      "entry": 2,
       "strict": 1,
-      "total": 17,
+      "total": 7,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
@@ -762,83 +623,50 @@
       "salaryP25": null,
       "salaryP75": null,
       "learnSkills": [
-        "Linux",
-        "Docker",
-        "CI/CD",
+        "Java",
+        "Spring",
+        "SQL",
         "Git",
-        "Kubernetes",
-        "API"
+        "Maven",
+        "AWS"
       ],
       "reasons": [
-        "1 entry-level вакансий за 14 дн.",
+        "2 entry-level вакансий за 14 дн.",
         "1 строго «без опыта»",
         "удалёнка в 0%",
-        "типичный срок входа: 12+ месяцев"
+        "типичный срок входа: 9–12 месяцев"
       ],
       "vacancies": [
         {
-          "name": "Intern Golang/GO developer",
+          "name": "Стажер C++ разработчик с переходом на Go",
           "company": "IDT Technologies",
           "area": "Минск",
-          "salary": "до 600 USD",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140261597",
+          "salary": "600–600 USD",
+          "formats": "гибрид",
+          "url": "https://rabota.by/vacancy/140154353",
           "experience": "без опыта"
-        }
-      ]
-    },
-    {
-      "track": "Data / ML",
-      "score": 28.5,
-      "roles": "Data Analyst / Junior Data Scientist",
-      "note": "Долгий вход: нужна математика, Python и английский B1+. Лучше как второй шаг.",
-      "speedLabel": "12+ месяцев",
-      "category": "data",
-      "entry": 1,
-      "strict": 1,
-      "total": 5,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "Python",
-        "Pandas",
-        "SQL",
-        "Machine Learning",
-        "Английский B1",
-        "API"
-      ],
-      "reasons": [
-        "1 entry-level вакансий за 14 дн.",
-        "1 строго «без опыта»",
-        "удалёнка в 0%",
-        "типичный срок входа: 12+ месяцев"
-      ],
-      "vacancies": [
+        },
         {
-          "name": "Trainee IOS Developer",
-          "company": "Team.Inno / Фабрика инноваций и решений",
-          "area": "Минск",
+          "name": "Intern QA Full-Stack (Java)",
+          "company": "@forallqa",
+          "area": "Telegram",
           "salary": "з/п не указана",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140213812",
-          "experience": "без опыта"
+          "formats": "гибрид",
+          "url": "https://t.me/forallqa/6258",
+          "experience": ""
         }
       ]
     },
     {
       "track": "1С / ERP",
-      "score": 28,
+      "score": 32.5,
       "roles": "Программист 1С / Консультант 1С",
       "note": "Много вакансий в Беларуси и быстрый вход, но узкая специализация и меньше удалёнки.",
       "speedLabel": "6–9 месяцев",
       "category": "1c",
       "entry": 2,
       "strict": 0,
-      "total": 21,
+      "total": 12,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
@@ -881,9 +709,9 @@
     }
   ],
   "plan": [
-    "Неделя 1 — база: SQL, Excel, BPMN/UML. 1–2 небольших практических кейса.",
-    "Неделя 2 — практика: Jira, Power BI. Собрать мини-портфолио.",
-    "Неделя 3 — упаковка: резюме под «Бизнес-аналитик / Системный аналитик», 10 целевых откликов, разбор фидбека.",
+    "Неделя 1 — база: HTML, CSS, JavaScript. 1–2 небольших практических кейса.",
+    "Неделя 2 — практика: React, Git. Собрать мини-портфолио.",
+    "Неделя 3 — упаковка: резюме под «Junior Frontend Developer / Верстальщик», 10 целевых откликов, разбор фидбека.",
     "Неделя 4 — выход на рынок: ещё 20 откликов, 2–3 собеседования, корректировка резюме по отказам."
   ],
   "notes": [
