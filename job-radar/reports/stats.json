@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T09:02:11.619Z",
-  "lastRun": "2026-12-23T06:22:58.660Z",
-  "missedFullDays": 1,
-  "backfilled": 1,
+  "generatedAt": "2026-12-23T12:39:15.937Z",
+  "lastRun": "2026-12-23T09:02:11.620Z",
+  "missedFullDays": 0,
+  "backfilled": 0,
   "window": {
     "start": "2026-12-17",
     "end": "2026-12-23",
