@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T22:09:03.713Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 9,
+  "newEntry": 1,
+  "searchErrors": 0,
+  "remoteEntry": 0,
+  "withSalary": 0,
+  "bySource": {
+    "rabota.by": 6,
+    "belmeta.com": 3
+  },
+  "byTrack": {
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {},
+  "topCompanies": {
+    "IT-направление": 1
+  }
+}
