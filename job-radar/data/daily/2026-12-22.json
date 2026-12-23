@@ -1,5 +1,6 @@
 {
   "date": "2026-12-22",
+<<<<<<< HEAD
   "restored": true,
   "generatedAt": "2026-12-23T06:22:58.627Z",
   "newTotal": 5,
@@ -9,4 +10,43 @@
   },
   "topSkills": {},
   "note": "restored from publication date after a missed run"
+=======
+  "generatedAt": "2026-12-22T18:15:09.417Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 10,
+  "newEntry": 2,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 0,
+  "bySource": {
+    "rabota.by": 4,
+    "telegram": 2,
+    "belmeta.com": 1,
+    "linkedin": 3
+  },
+  "byTrack": {
+    "UI/UX дизайн": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {},
+  "topCompanies": {
+    "@jobforjunior": 2
+  }
+>>>>>>> origin/main
 }

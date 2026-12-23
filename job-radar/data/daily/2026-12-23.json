@@ -1,6 +1,10 @@
 {
   "date": "2026-12-23",
+<<<<<<< HEAD
   "generatedAt": "2026-12-23T06:22:58.559Z",
+=======
+  "generatedAt": "2026-12-22T22:24:33.395Z",
+>>>>>>> origin/main
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,12 +12,23 @@
     "praca.by",
     "belmeta.com"
   ],
+<<<<<<< HEAD
   "newTotal": 0,
+=======
+  "newTotal": 10,
+>>>>>>> origin/main
   "newEntry": 0,
   "searchErrors": 0,
   "remoteEntry": 0,
   "withSalary": 0,
+<<<<<<< HEAD
   "bySource": {},
+=======
+  "bySource": {
+    "rabota.by": 9,
+    "telegram": 1
+  },
+>>>>>>> origin/main
   "byTrack": {},
   "topSkills": {},
   "topCompanies": {}

@@ -16,6 +16,7 @@
       "newTotal": 10,
       "newEntry": 0,
       "captcha": false
+<<<<<<< HEAD
     },
     {
       "env": "local",
@@ -29,6 +30,8 @@
       "newTotal": 0,
       "newEntry": 0,
       "captcha": false
+=======
+>>>>>>> origin/main
     }
   ]
 }
