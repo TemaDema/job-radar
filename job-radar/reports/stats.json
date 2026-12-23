@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:23:00.681Z",
+  "generatedAt": "2026-12-23T09:02:11.619Z",
   "lastRun": "2026-12-23T06:22:58.660Z",
   "missedFullDays": 1,
   "backfilled": 1,
@@ -8,26 +8,27 @@
     "end": "2026-12-23",
     "days": 7
   },
-  "totalInStore": 900,
-  "newAll": 100,
-  "newEntry": 31,
-  "strictNoExperience": 13,
-  "remote": 6,
-  "withSalary": 6,
+  "totalInStore": 912,
+  "newAll": 112,
+  "newEntry": 35,
+  "strictNoExperience": 17,
+  "remote": 9,
+  "withSalary": 9,
   "bySource": {
-    "rabota.by": 62,
-    "belmeta.com": 19,
+    "rabota.by": 67,
+    "belmeta.com": 20,
+    "linkedin": 13,
     "telegram": 9,
-    "linkedin": 8,
-    "praca.by": 2
+    "praca.by": 3
   },
   "topSkills": {
-    "JavaScript": 9,
+    "JavaScript": 10,
+    "QA": 8,
+    "SQL": 7,
     "API": 6,
-    "SQL": 5,
     "REST": 4,
-    "QA": 4,
     "Android": 4,
+    "Java": 3,
     "C++": 3,
     "Flutter": 3,
     "Node.js": 3,
@@ -35,12 +36,11 @@
     "Nginx": 2,
     "Postman": 2,
     "Функциональное тестирование": 2,
+    "C#": 2,
     "TypeScript": 2,
-    "Java": 2,
     "Docker": 1,
     "Laravel": 1,
     "MySQL": 1,
-    "PHP": 1,
-    "DevTools": 1
+    "PHP": 1
   }
 }

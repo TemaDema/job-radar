@@ -2,36 +2,20 @@
   "date": "2026-12-23",
   "runs": [
     {
-      "env": "ci",
-      "at": "2026-12-22T22:24:33.396Z",
+      "env": "local",
+      "at": "2026-12-23T09:02:11.587Z",
       "sourcesOk": [
         "rabota.by",
         "telegram",
+        "praca.by",
         "belmeta.com"
-      ],
-      "sourcesFailed": [
-        "linkedin",
-        "praca.by"
-      ],
-      "newTotal": 10,
-      "newEntry": 0,
-      "captcha": false
-<<<<<<< HEAD
-    },
-    {
-      "env": "local",
-      "at": "2026-12-23T06:22:58.627Z",
-      "sourcesOk": [
-        "praca.by"
       ],
       "sourcesFailed": [
         "linkedin"
       ],
-      "newTotal": 0,
-      "newEntry": 0,
+      "newTotal": 22,
+      "newEntry": 4,
       "captcha": false
-=======
->>>>>>> origin/main
     }
   ]
 }

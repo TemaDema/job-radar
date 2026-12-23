@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T06:23:00.614Z",
+ "updatedAt": "2026-12-23T09:02:11.567Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -300,7 +300,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T10:20:38.117+03:00",
+   "publishedAt": "2026-12-23T10:20:38.117+03:00",
    "url": "https://rabota.by/vacancy/129976479",
    "tracks": [
     "Администрирование"
@@ -458,7 +458,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-11-25T17:17:12.098+03:00",
+   "publishedAt": "2026-12-23T08:27:52.680+03:00",
    "url": "https://rabota.by/vacancy/133665374",
    "tracks": [
     "QA / Тестирование"
@@ -467,7 +467,7 @@
     "testing"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-23",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -660,7 +660,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-01T09:48:44.996+03:00",
+   "publishedAt": "2026-12-23T11:18:59.374+03:00",
    "url": "https://rabota.by/vacancy/134204233",
    "tracks": [
     "Аналитика",
@@ -671,7 +671,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -864,7 +864,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-01T09:48:47.846+03:00",
+   "publishedAt": "2026-12-23T11:18:52.370+03:00",
    "url": "https://rabota.by/vacancy/135154304",
    "tracks": [
     "Аналитика",
@@ -875,7 +875,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -1321,7 +1321,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T11:08:00.761+03:00",
+   "publishedAt": "2026-12-23T11:08:00.761+03:00",
    "url": "https://rabota.by/vacancy/136720246",
    "tracks": [
     "Администрирование"
@@ -3854,7 +3854,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-19T09:59:05.939+03:00",
+   "publishedAt": "2026-12-22T09:59:05.939+03:00",
    "url": "https://rabota.by/vacancy/138963849",
    "tracks": [
     "QA / Тестирование"
@@ -3864,7 +3864,7 @@
     "qa"
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -7530,7 +7530,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T09:15:19.576+03:00",
+   "publishedAt": "2026-12-23T09:15:19.576+03:00",
    "url": "https://rabota.by/vacancy/139559163",
    "tracks": [
     "Аналитика"
@@ -9812,7 +9812,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T09:06:50.676+03:00",
+   "publishedAt": "2026-12-23T09:06:51.739+03:00",
    "url": "https://rabota.by/vacancy/139727623",
    "tracks": [
     "Администрирование"
@@ -19082,7 +19082,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T09:53:17.846+03:00",
+   "publishedAt": "2026-12-23T09:53:17.846+03:00",
    "url": "https://rabota.by/vacancy/140246764",
    "tracks": [
     "1С / ERP",
@@ -22295,7 +22295,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T10:04:19.189+03:00",
+   "publishedAt": "2026-12-23T10:04:19.189+03:00",
    "url": "https://rabota.by/vacancy/140370169",
    "tracks": [
     "Frontend / JS",
@@ -23028,7 +23028,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T09:46:55.061+03:00",
+   "publishedAt": "2026-12-23T09:46:55.061+03:00",
    "url": "https://rabota.by/vacancy/140435810",
    "tracks": [
     "DevOps / Cloud"
@@ -23068,7 +23068,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T10:12:00.887+03:00",
+   "publishedAt": "2026-12-23T10:12:00.887+03:00",
    "url": "https://rabota.by/vacancy/140437274",
    "tracks": [
     "DevOps / Cloud"
@@ -25083,7 +25083,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T09:52:45.042+03:00",
+   "publishedAt": "2026-12-23T09:52:45.042+03:00",
    "url": "https://rabota.by/vacancy/140598744",
    "tracks": [
     "Backend / другое",
@@ -26175,7 +26175,7 @@
      ]
     }
    ],
-   "publishedAt": "2026-12-20T10:51:41.328+03:00",
+   "publishedAt": "2026-12-23T10:51:41.328+03:00",
    "url": "https://rabota.by/vacancy/140805444",
    "tracks": [
     "Junior"
@@ -27624,6 +27624,282 @@
    ],
    "publishedAt": "2026-12-22T17:32:58.353+03:00",
    "url": "https://rabota.by/vacancy/140990980",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "",
+   "keySkills": []
+  },
+  "141035552": {
+   "id": "141035552",
+   "source": "rabota.by",
+   "name": "QA Automation Trainee",
+   "company": "Andersen",
+   "area": "Минск",
+   "salaryFrom": 1550,
+   "salaryTo": 1550,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-23T08:57:54.436+03:00",
+   "url": "https://rabota.by/vacancy/141035552",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "C#",
+    "CI/CD",
+    "Java",
+    "JavaScript",
+    "Python",
+    "QA"
+   ],
+   "english": null,
+   "descSnippet": "Andersen — международная IT-компания, один из лидеров outsource-разработки. Мы создаём цифровые продукты для клиентов по всему миру и верим, что качественная разработка начинается с качественного тестирования. Стажировка — это не просто обучение. Это быстрый старт в IT для тех, кто уже знаком с тестированием и хочет перейти от теории к реальным задачам, автоматизации и первому коммерческому проект",
+   "keySkills": [
+    "Git",
+    "HTML",
+    "Java",
+    "JavaScript",
+    "Python",
+    "QA",
+    "SQL",
+    "Автоматизированное тестирование",
+    "Английский язык"
+   ],
+   "detailsFetchedAt": "2026-12-23T09:02:09.564Z"
+  },
+  "141035634": {
+   "id": "141035634",
+   "source": "rabota.by",
+   "name": "QA Manual Trainee",
+   "company": "Andersen",
+   "area": "Минск",
+   "salaryFrom": 1550,
+   "salaryTo": 1550,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-23T09:01:29.540+03:00",
+   "url": "https://rabota.by/vacancy/141035634",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "QA",
+    "SQL"
+   ],
+   "english": null,
+   "descSnippet": "Andersen — международная IT‑компания, один из лидеров outsource‑разработки. 90% наших проектов — банкинг и финтех для клиентов по всему миру. Мы растём быстро и хотим, чтобы так же росли наши разработчики. Стажировка — это не просто обучение. Это самый короткий путь внутрь индустрии для тех, у кого ещё нет коммерческого опыта. QA‑стажировка в Andersen — это вход в реальную разработку с перспективо",
+   "keySkills": [
+    "Check-list",
+    "QA",
+    "REST",
+    "SOAP",
+    "SQL",
+    "Test case",
+    "Английский - В1 - средний",
+    "Немецкий - В1 - средний",
+    "Ручное тестирование",
+    "Функциональное тестирование"
+   ],
+   "detailsFetchedAt": "2026-12-23T09:02:07.241Z"
+  },
+  "141036216": {
+   "id": "141036216",
+   "source": "rabota.by",
+   "name": "Quality Assurance Trainee Program",
+   "company": "Andersen",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE",
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-23T09:20:08.796+03:00",
+   "url": "https://rabota.by/vacancy/141036216",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "qa"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "QA",
+    "Scrum"
+   ],
+   "english": null,
+   "descSnippet": "Andersen — международная IT-компания, признанный лидер в области аутсорсинговой разработки. 90% наших проектов реализуются для глобальных клиентов в сферах банков и финтеха, а также здравоохранения, e-commerce, логистики и телекоммуникаций — тех отраслей, где технологии создают реальную ценность. Мы быстро растём и создаём возможности для талантливых людей развиваться вместе с нами. Andersen запус",
+   "keySkills": [
+    "API",
+    "AutoQA",
+    "C#",
+    "DevTools",
+    "Git",
+    "Go",
+    "Java",
+    "JavaScript",
+    "Python",
+    "QA",
+    "QA Automation",
+    "SQL",
+    "Selenium",
+    "Test case",
+    "Unit Testing",
+    "oop",
+    "web",
+    "Английский язык — B1 — Средний",
+    "Немецкий язык"
+   ],
+   "detailsFetchedAt": "2026-12-23T09:02:04.720Z"
+  },
+  "141036444": {
+   "id": "141036444",
+   "source": "rabota.by",
+   "name": "Full Stack Test Engineer Trainee",
+   "company": "Andersen",
+   "area": "Витебск",
+   "salaryFrom": null,
+   "salaryTo": 1550,
+   "currency": "BYR",
+   "gross": true,
+   "salaryMode": "MONTH",
+   "experience": "noExperience",
+   "employment": "FULL",
+   "workFormats": [
+    "ON_SITE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      124
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-23T09:25:40.992+03:00",
+   "url": "https://rabota.by/vacancy/141036444",
+   "tracks": [
+    "QA / Тестирование"
+   ],
+   "queries": [
+    "testing"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [
+    "QA",
+    "SQL"
+   ],
+   "english": null,
+   "descSnippet": "Andersen — международная IT-компания, один из лидеров outsource-разработки. Мы создаём цифровые продукты для клиентов по всему миру и знаем, что качество продукта рождается благодаря вниманию к деталям на каждом этапе разработки. Стажировка — это не просто обучение. Это возможность погрузиться в процессы обеспечения качества на всех этапах разработки, получить практический опыт и начать карьеру в ",
+   "keySkills": [
+    "Check-list",
+    "Git",
+    "REST",
+    "SQL",
+    "Unit Testing",
+    "Автоматизированное тестирование",
+    "Английский язык",
+    "Немецкий — B1 — Средний",
+    "Ручное тестирование",
+    "Тестирование",
+    "Тестирование ПО",
+    "Функциональное тестирование"
+   ],
+   "detailsFetchedAt": "2026-12-23T09:02:02.261Z"
+  },
+  "141036678": {
+   "id": "141036678",
+   "source": "rabota.by",
+   "name": "Middle Business Analyst (Banking / Payments)",
+   "company": "Specific-Group",
+   "area": "Минск",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between3And6",
+   "employment": "FULL",
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [
+    {
+     "professionalRoleId": [
+      150
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-23T09:32:33.118+03:00",
+   "url": "https://rabota.by/vacancy/141036678",
    "tracks": [
     "Аналитика"
    ],
@@ -31599,7 +31875,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-23",
    "url": "https://belmeta.com/jobdesc?id=15799199&src=js",
    "tracks": [
     "Другое"
@@ -31631,7 +31907,7 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-21",
    "url": "https://belmeta.com/viewjob?id=15283315&src=js",
    "tracks": [
     "Другое"
@@ -31702,7 +31978,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-21",
    "url": "https://belmeta.com/viewjob?id=13480940&src=js",
    "tracks": [
     "Backend / другое"
@@ -31736,7 +32012,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-21",
    "url": "https://belmeta.com/viewjob?id=14576524&src=js",
    "tracks": [
     "Аналитика"
@@ -31770,7 +32046,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-21",
    "url": "https://belmeta.com/viewjob?id=14817818&src=js",
    "tracks": [
     "Backend / другое"
@@ -31805,7 +32081,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-23",
    "url": "https://belmeta.com/jobdesc?id=15796614&src=js",
    "tracks": [
     "Другое"
@@ -34693,7 +34969,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-23",
    "url": "https://belmeta.com/jobdesc?id=15821863&src=js",
    "tracks": [
     "Другое"
@@ -34723,7 +34999,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-17",
+   "publishedAt": "2026-12-16",
    "url": "https://belmeta.com/jobdesc?id=15828768&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -35316,7 +35592,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-19",
+   "publishedAt": "2026-12-18",
    "url": "https://belmeta.com/jobdesc?id=15833711&src=js",
    "tracks": [
     "QA / Тестирование"
@@ -35523,7 +35799,7 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-21",
    "url": "https://belmeta.com/viewjob?id=15828967&src=js",
    "tracks": [
     "Другое"
@@ -36029,7 +36305,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -36059,7 +36335,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -36099,6 +36375,250 @@
    ],
    "english": null,
    "descSnippet": "Middle QA Engineer в Aston — аккредитованная ИТ-компания и технологический партнёр для крупного бизнеса, промышленности и государственных организаций. Локация: РФ/РБ. Ищет Игорь Раневский, его пост на LinkedIn .",
+   "keySkills": []
+  },
+  "li:4505480913": {
+   "id": "li:4505480913",
+   "source": "linkedin",
+   "name": "Backend Engineer (Python & Kafka) - Remote Work | REF#313800",
+   "company": "BairesDev",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://by.linkedin.com/jobs/view/backend-engineer-python-kafka-remote-work-ref%23313800-at-bairesdev-4505480913",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Kafka",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Backend Engineer (Python & Kafka) - Remote Work | REF#313800",
+   "keySkills": []
+  },
+  "li:4505484841": {
+   "id": "li:4505484841",
+   "source": "linkedin",
+   "name": "Full Stack Engineer (React & Python) - Remote Work | REF#313922",
+   "company": "BairesDev",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://by.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313922-at-bairesdev-4505484841",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python",
+    "React"
+   ],
+   "english": null,
+   "descSnippet": "Full Stack Engineer (React & Python) - Remote Work | REF#313922",
+   "keySkills": []
+  },
+  "li:4503572975": {
+   "id": "li:4503572975",
+   "source": "linkedin",
+   "name": "Backend Python Developer Senior",
+   "company": "Softery.by",
+   "area": "Минск, Минск, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://by.linkedin.com/jobs/view/backend-python-developer-senior-at-softery-by-4503572975",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Backend Python Developer Senior",
+   "keySkills": []
+  },
+  "li:4505480906": {
+   "id": "li:4505480906",
+   "source": "linkedin",
+   "name": "Senior Backend Engineer (Python & Kafka) - Remote Work | REF#313739",
+   "company": "BairesDev",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://by.linkedin.com/jobs/view/senior-backend-engineer-python-kafka-remote-work-ref%23313739-at-bairesdev-4505480906",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Kafka",
+    "Python"
+   ],
+   "english": null,
+   "descSnippet": "Senior Backend Engineer (Python & Kafka) - Remote Work | REF#313739",
+   "keySkills": []
+  },
+  "li:4505603037": {
+   "id": "li:4505603037",
+   "source": "linkedin",
+   "name": "Senior Full Stack Engineer (React & Python) - Remote Work | REF#313861",
+   "company": "BairesDev",
+   "area": "Kosovo, Гродненская область, Республика Беларусь",
+   "salaryFrom": null,
+   "salaryTo": null,
+   "currency": null,
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://by.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-ref%23313861-at-bairesdev-4505603037",
+   "tracks": [
+    "Backend / Python"
+   ],
+   "queries": [
+    "python"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [
+    "Python",
+    "React"
+   ],
+   "english": null,
+   "descSnippet": "Senior Full Stack Engineer (React & Python) - Remote Work | REF#313861",
+   "keySkills": []
+  },
+  "praca:751104": {
+   "id": "praca:751104",
+   "source": "praca.by",
+   "name": "Бизнес-аналитик",
+   "company": "ООО \"Тэксод Технолоджиз\"",
+   "area": "Минск",
+   "salaryFrom": 1650,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": "between1And3",
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://praca.by/vacancy/751104/",
+   "tracks": [
+    "Аналитика"
+   ],
+   "queries": [
+    "business-analyst"
+   ],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Бизнес-аналитик Ищем бизнес-аналитика с опытом работы от 1 года для работы над нашим проектом. от 1 650 руб. на руки Опыт работы от 1 года",
+   "keySkills": []
+  },
+  "bm:15839914": {
+   "id": "bm:15839914",
+   "source": "belmeta.com",
+   "name": "Администратор сетей",
+   "company": "Волковысский районный исполнительный комитет",
+   "area": "Волковыск",
+   "salaryFrom": 1614,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": null,
+   "salaryMode": null,
+   "experience": null,
+   "employment": null,
+   "workFormats": [],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-23",
+   "url": "https://belmeta.com/jobdesc?id=15839914&src=js",
+   "tracks": [
+    "Другое"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-23",
+   "entry": false,
+   "entryReason": null,
+   "skills": [],
+   "english": null,
+   "descSnippet": "Администратор сетей Дата планируемого открытия вакансии: 20 января 2027 г. Постоянная Высшее образование Односменный график ... 1 614 BYN",
    "keySkills": []
   }
  }

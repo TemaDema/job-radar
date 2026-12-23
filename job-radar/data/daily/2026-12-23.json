@@ -1,10 +1,6 @@
 {
   "date": "2026-12-23",
-<<<<<<< HEAD
-  "generatedAt": "2026-12-23T06:22:58.559Z",
-=======
-  "generatedAt": "2026-12-22T22:24:33.395Z",
->>>>>>> origin/main
+  "generatedAt": "2026-12-23T09:02:11.584Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -12,24 +8,37 @@
     "praca.by",
     "belmeta.com"
   ],
-<<<<<<< HEAD
-  "newTotal": 0,
-=======
-  "newTotal": 10,
->>>>>>> origin/main
-  "newEntry": 0,
+  "newTotal": 22,
+  "newEntry": 4,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 0,
-<<<<<<< HEAD
-  "bySource": {},
-=======
+  "remoteEntry": 3,
+  "withSalary": 3,
   "bySource": {
-    "rabota.by": 9,
-    "telegram": 1
+    "rabota.by": 14,
+    "telegram": 1,
+    "linkedin": 5,
+    "praca.by": 1,
+    "belmeta.com": 1
   },
->>>>>>> origin/main
-  "byTrack": {},
-  "topSkills": {},
-  "topCompanies": {}
+  "byTrack": {
+    "QA / Тестирование": {
+      "count": 4,
+      "strict": 4,
+      "salaryMedian": 1550,
+      "withSalary": 3
+    }
+  },
+  "topSkills": {
+    "QA": 4,
+    "SQL": 2,
+    "C#": 1,
+    "CI/CD": 1,
+    "Java": 1,
+    "JavaScript": 1,
+    "Python": 1,
+    "Scrum": 1
+  },
+  "topCompanies": {
+    "Andersen": 4
+  }
 }
