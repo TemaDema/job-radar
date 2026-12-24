@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-24T17:55:28.016Z",
+  "generatedAt": "2026-12-24T22:11:52.498Z",
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-24",
+    "start": "2026-12-12",
+    "end": "2026-12-25",
     "days": 14
   },
-  "sample": 278,
+  "sample": 253,
   "top": {
     "track": "QA / Тестирование",
-    "score": 71.8,
+    "score": 74.6,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
     "category": "qa",
-    "entry": 9,
-    "strict": 7,
-    "total": 37,
+    "entry": 10,
+    "strict": 8,
+    "total": 32,
     "remote": 4,
-    "remotePct": 44,
-    "withSalary": 4,
+    "remotePct": 40,
+    "withSalary": 5,
     "salaryMedian": 1550,
     "salaryP25": 1550,
     "salaryP75": 1550,
@@ -31,10 +31,10 @@
       "Postman"
     ],
     "reasons": [
-      "9 entry-level вакансий за 14 дн.",
-      "7 строго «без опыта»",
-      "удалёнка в 44%",
-      "медиана 1 550 BYN (n=4)",
+      "10 entry-level вакансий за 14 дн.",
+      "8 строго «без опыта»",
+      "удалёнка в 40%",
+      "медиана 1 550 BYN (n=5)",
       "типичный срок входа: 3–6 месяцев"
     ],
     "vacancies": [
@@ -76,7 +76,7 @@
     "category": "analytics",
     "entry": 10,
     "strict": 3,
-    "total": 44,
+    "total": 46,
     "remote": 2,
     "remotePct": 20,
     "withSalary": 0,
@@ -99,12 +99,12 @@
     ],
     "vacancies": [
       {
-        "name": "Cybersecurity Project Manager (intern)",
-        "company": "Брайт Эйдженси",
-        "area": "Гомель",
+        "name": "Бизнес-аналитик",
+        "company": "Мегатоп",
+        "area": "Минск",
         "salary": "з/п не указана",
-        "formats": "офис / гибрид",
-        "url": "https://rabota.by/vacancy/140337577",
+        "formats": "",
+        "url": "https://belmeta.com/jobdesc?id=15842914&src=js",
         "experience": "без опыта"
       },
       {
@@ -136,7 +136,7 @@
     "category": "dev",
     "entry": 7,
     "strict": 2,
-    "total": 20,
+    "total": 16,
     "remote": 1,
     "remotePct": 14,
     "withSalary": 1,
@@ -191,17 +191,17 @@
   "ranked": [
     {
       "track": "QA / Тестирование",
-      "score": 71.8,
+      "score": 74.6,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
       "category": "qa",
-      "entry": 9,
-      "strict": 7,
-      "total": 37,
+      "entry": 10,
+      "strict": 8,
+      "total": 32,
       "remote": 4,
-      "remotePct": 44,
-      "withSalary": 4,
+      "remotePct": 40,
+      "withSalary": 5,
       "salaryMedian": 1550,
       "salaryP25": 1550,
       "salaryP75": 1550,
@@ -214,10 +214,10 @@
         "Postman"
       ],
       "reasons": [
-        "9 entry-level вакансий за 14 дн.",
-        "7 строго «без опыта»",
-        "удалёнка в 44%",
-        "медиана 1 550 BYN (n=4)",
+        "10 entry-level вакансий за 14 дн.",
+        "8 строго «без опыта»",
+        "удалёнка в 40%",
+        "медиана 1 550 BYN (n=5)",
         "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
@@ -259,7 +259,7 @@
       "category": "analytics",
       "entry": 10,
       "strict": 3,
-      "total": 44,
+      "total": 46,
       "remote": 2,
       "remotePct": 20,
       "withSalary": 0,
@@ -282,12 +282,12 @@
       ],
       "vacancies": [
         {
-          "name": "Cybersecurity Project Manager (intern)",
-          "company": "Брайт Эйдженси",
-          "area": "Гомель",
+          "name": "Бизнес-аналитик",
+          "company": "Мегатоп",
+          "area": "Минск",
           "salary": "з/п не указана",
-          "formats": "офис / гибрид",
-          "url": "https://rabota.by/vacancy/140337577",
+          "formats": "",
+          "url": "https://belmeta.com/jobdesc?id=15842914&src=js",
           "experience": "без опыта"
         },
         {
@@ -319,7 +319,7 @@
       "category": "dev",
       "entry": 7,
       "strict": 2,
-      "total": 20,
+      "total": 16,
       "remote": 1,
       "remotePct": 14,
       "withSalary": 1,
@@ -380,7 +380,7 @@
       "category": "infra",
       "entry": 6,
       "strict": 6,
-      "total": 50,
+      "total": 44,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 5,
@@ -440,7 +440,7 @@
       "category": "support",
       "entry": 2,
       "strict": 2,
-      "total": 9,
+      "total": 8,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 2,
@@ -483,6 +483,66 @@
       ]
     },
     {
+      "track": "Backend / Java",
+      "score": 43,
+      "roles": "Junior Java Developer",
+      "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
+      "speedLabel": "9–12 месяцев",
+      "category": "dev",
+      "entry": 3,
+      "strict": 2,
+      "total": 9,
+      "remote": 1,
+      "remotePct": 33,
+      "withSalary": 0,
+      "salaryMedian": null,
+      "salaryP25": null,
+      "salaryP75": null,
+      "learnSkills": [
+        "Java",
+        "Spring",
+        "SQL",
+        "Git",
+        "Maven",
+        "AWS"
+      ],
+      "reasons": [
+        "3 entry-level вакансий за 14 дн.",
+        "2 строго «без опыта»",
+        "удалёнка в 33%",
+        "типичный срок входа: 9–12 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Trainee/Java Developer",
+          "company": "Team.Inno / Фабрика инноваций и решений",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис / удалённо / гибрид",
+          "url": "https://rabota.by/vacancy/141083535",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Стажер C++ разработчик с переходом на Go",
+          "company": "IDT Technologies",
+          "area": "Минск",
+          "salary": "600–600 USD",
+          "formats": "гибрид",
+          "url": "https://rabota.by/vacancy/140154353",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Intern QA Full-Stack (Java)",
+          "company": "@forallqa",
+          "area": "Telegram",
+          "salary": "з/п не указана",
+          "formats": "гибрид",
+          "url": "https://t.me/forallqa/6258",
+          "experience": ""
+        }
+      ]
+    },
+    {
       "track": "Backend / Python",
       "score": 43,
       "roles": "Junior Python Developer",
@@ -491,7 +551,7 @@
       "category": "dev",
       "entry": 1,
       "strict": 0,
-      "total": 11,
+      "total": 12,
       "remote": 1,
       "remotePct": 100,
       "withSalary": 0,
@@ -533,7 +593,7 @@
       "category": "design",
       "entry": 3,
       "strict": 2,
-      "total": 6,
+      "total": 5,
       "remote": 1,
       "remotePct": 33,
       "withSalary": 0,
@@ -593,7 +653,7 @@
       "category": "data",
       "entry": 1,
       "strict": 1,
-      "total": 8,
+      "total": 9,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,
@@ -635,7 +695,7 @@
       "category": "dev",
       "entry": 2,
       "strict": 0,
-      "total": 4,
+      "total": 3,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 1,
@@ -679,57 +739,6 @@
       ]
     },
     {
-      "track": "Backend / Java",
-      "score": 32.5,
-      "roles": "Junior Java Developer",
-      "note": "Много корпоративных вакансий, но порог выше и обучение дольше.",
-      "speedLabel": "9–12 месяцев",
-      "category": "dev",
-      "entry": 2,
-      "strict": 1,
-      "total": 9,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "Java",
-        "Spring",
-        "SQL",
-        "Git",
-        "Maven",
-        "AWS"
-      ],
-      "reasons": [
-        "2 entry-level вакансий за 14 дн.",
-        "1 строго «без опыта»",
-        "удалёнка в 0%",
-        "типичный срок входа: 9–12 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Стажер C++ разработчик с переходом на Go",
-          "company": "IDT Technologies",
-          "area": "Минск",
-          "salary": "600–600 USD",
-          "formats": "гибрид",
-          "url": "https://rabota.by/vacancy/140154353",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Intern QA Full-Stack (Java)",
-          "company": "@forallqa",
-          "area": "Telegram",
-          "salary": "з/п не указана",
-          "formats": "гибрид",
-          "url": "https://t.me/forallqa/6258",
-          "experience": ""
-        }
-      ]
-    },
-    {
       "track": "1С / ERP",
       "score": 31,
       "roles": "Программист 1С / Консультант 1С",
@@ -738,7 +747,7 @@
       "category": "1c",
       "entry": 2,
       "strict": 0,
-      "total": 15,
+      "total": 14,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 0,

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T22:11:52.488Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 17,
+  "newEntry": 5,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 2,
+  "bySource": {
+    "rabota.by": 12,
+    "belmeta.com": 5
+  },
+  "byTrack": {
+    "Junior": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "QA / Тестирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1800,
+      "withSalary": 1
+    },
+    "Backend / Java": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Backend / другое": {
+      "count": 1,
+      "strict": 0,
+      "salaryMedian": 3180,
+      "withSalary": 1
+    },
+    "Аналитика": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {
+    "Kanban": 1,
+    "Scrum": 1,
+    "Excel": 1,
+    "QA": 1,
+    "Функциональное тестирование": 1,
+    "Java": 1,
+    "Machine Learning": 1
+  },
+  "topCompanies": {
+    "Корпоративный бизнес": 1,
+    "Научно-исследовательская часть БГУИР": 1,
+    "Team.Inno / Фабрика инноваций и решений": 1,
+    "КТЦ БелЖД": 1,
+    "Мегатоп": 1
+  }
+}
