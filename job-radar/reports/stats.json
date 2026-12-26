@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T05:30:34.657Z",
-  "lastRun": "2026-12-25T22:10:30.129Z",
+  "generatedAt": "2026-12-26T16:59:33.173Z",
+  "lastRun": "2026-12-26T05:30:34.658Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,21 +8,21 @@
     "end": "2026-12-26",
     "days": 7
   },
-  "totalInStore": 952,
-  "newAll": 103,
-  "newEntry": 24,
+  "totalInStore": 953,
+  "newAll": 104,
+  "newEntry": 25,
   "strictNoExperience": 13,
   "remote": 8,
   "withSalary": 8,
   "bySource": {
     "rabota.by": 62,
     "belmeta.com": 25,
-    "linkedin": 9,
+    "linkedin": 10,
     "telegram": 5,
     "praca.by": 2
   },
   "topSkills": {
-    "QA": 7,
+    "QA": 8,
     "SQL": 3,
     "JavaScript": 3,
     "Android": 2,
