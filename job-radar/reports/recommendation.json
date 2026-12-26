@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T16:59:33.164Z",
+  "generatedAt": "2026-12-26T21:05:03.183Z",
   "window": {
-    "start": "2026-12-13",
-    "end": "2026-12-26",
+    "start": "2026-12-14",
+    "end": "2026-12-27",
     "days": 14
   },
-  "sample": 235,
+  "sample": 231,
   "top": {
     "track": "QA / Тестирование",
     "score": 73,
@@ -76,7 +76,7 @@
     "category": "analytics",
     "entry": 10,
     "strict": 3,
-    "total": 44,
+    "total": 42,
     "remote": 3,
     "remotePct": 30,
     "withSalary": 0,
@@ -259,7 +259,7 @@
       "category": "analytics",
       "entry": 10,
       "strict": 3,
-      "total": 44,
+      "total": 42,
       "remote": 3,
       "remotePct": 30,
       "withSalary": 0,

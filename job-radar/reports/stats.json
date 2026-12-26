@@ -1,30 +1,29 @@
 {
-  "generatedAt": "2026-12-26T16:59:33.173Z",
-  "lastRun": "2026-12-26T05:30:34.658Z",
+  "generatedAt": "2026-12-26T21:05:03.191Z",
+  "lastRun": "2026-12-26T16:59:33.174Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
     "days": 7
   },
   "totalInStore": 953,
-  "newAll": 104,
-  "newEntry": 25,
+  "newAll": 97,
+  "newEntry": 21,
   "strictNoExperience": 13,
-  "remote": 8,
+  "remote": 7,
   "withSalary": 8,
   "bySource": {
-    "rabota.by": 62,
-    "belmeta.com": 25,
+    "rabota.by": 61,
+    "belmeta.com": 19,
     "linkedin": 10,
     "telegram": 5,
     "praca.by": 2
   },
   "topSkills": {
-    "QA": 8,
+    "QA": 7,
     "SQL": 3,
-    "JavaScript": 3,
     "Android": 2,
     "Machine Learning": 2,
     "Java": 2,
@@ -39,6 +38,7 @@
     "Бизнес-анализ": 1,
     "C#": 1,
     "CI/CD": 1,
+    "JavaScript": 1,
     "Python": 1,
     "Kanban": 1,
     "Excel": 1
