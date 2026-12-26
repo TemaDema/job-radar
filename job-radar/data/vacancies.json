@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T22:10:30.095Z",
+ "updatedAt": "2026-12-26T05:30:34.614Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -31345,14 +31345,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/484469/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31375,7 +31375,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/746655/",
    "tracks": [
     "1С / ERP"
@@ -31384,7 +31384,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31409,7 +31409,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/638670/",
    "tracks": [
     "Стажировки"
@@ -31418,7 +31418,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -31441,7 +31441,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/749379/",
    "tracks": [
     "Backend / другое"
@@ -31450,7 +31450,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31473,7 +31473,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/440134/",
    "tracks": [
     "Стажировки"
@@ -31482,7 +31482,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -31569,7 +31569,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/747005/",
    "tracks": [
     "Backend / другое"
@@ -31578,7 +31578,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -31603,7 +31603,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/443506/",
    "tracks": [
     "Backend / другое"
@@ -31612,7 +31612,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31637,7 +31637,7 @@
     "ON_SITE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/566358/",
    "tracks": [
     "1С / ERP"
@@ -31646,7 +31646,7 @@
     "1c"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "keyword:стажировк",
    "skills": [
@@ -31671,7 +31671,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/737492/",
    "tracks": [
     "Backend / другое"
@@ -31680,7 +31680,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31703,7 +31703,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/734784/",
    "tracks": [
     "Frontend / JS"
@@ -31712,7 +31712,7 @@
     "javascript"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -31737,7 +31737,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/723551/",
    "tracks": [
     "Стажировки"
@@ -31746,7 +31746,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -31771,14 +31771,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/452758/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31803,14 +31803,14 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/452729/",
    "tracks": [
     "Разработка (общее)"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31833,7 +31833,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/743008/",
    "tracks": [
     "Backend / другое"
@@ -31842,7 +31842,7 @@
     "engineer-programmer"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -31865,7 +31865,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/734203/",
    "tracks": [
     "Стажировки"
@@ -31874,7 +31874,7 @@
     "intern"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -32003,14 +32003,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/734771/",
    "tracks": [
     "QA / Тестирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [
@@ -32037,7 +32037,7 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/386788/",
    "tracks": [
     "Аналитика"
@@ -32046,7 +32046,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32071,7 +32071,7 @@
     "REMOTE"
    ],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/711663/",
    "tracks": [
     "Аналитика"
@@ -32080,7 +32080,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32103,7 +32103,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/748622/",
    "tracks": [
     "Администрирование"
@@ -32112,7 +32112,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32135,7 +32135,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/640668/",
    "tracks": [
     "Администрирование"
@@ -32144,7 +32144,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32199,14 +32199,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/713671/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32229,14 +32229,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/726460/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": true,
    "entryReason": "noExperience",
    "skills": [],
@@ -32259,7 +32259,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-22",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/748179/",
    "tracks": [
     "Администрирование"
@@ -32268,7 +32268,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [
@@ -32293,14 +32293,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/732828/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -32355,14 +32355,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/716312/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -33080,14 +33080,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/743535/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -33751,7 +33751,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/750109/",
    "tracks": [
     "Администрирование"
@@ -33760,7 +33760,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -35156,14 +35156,14 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/750396/",
    "tracks": [
     "Администрирование"
    ],
    "queries": [],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -36316,7 +36316,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-26",
    "url": "https://praca.by/vacancy/750814/",
    "tracks": [
     "Администрирование"
@@ -36325,7 +36325,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -37506,7 +37506,7 @@
    "employment": null,
    "workFormats": [],
    "professionalRoleIds": [],
-   "publishedAt": "2026-12-23",
+   "publishedAt": "2026-12-25",
    "url": "https://praca.by/vacancy/751104/",
    "tracks": [
     "Аналитика"
@@ -37515,7 +37515,7 @@
     "business-analyst"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-26",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -38107,6 +38107,38 @@
    ],
    "english": null,
    "descSnippet": "Инженер-программист языке (желательно Python ); Знание английского языка на уровне не ниже Pre-Intermediate; Опыт работы с ... Работа с инцидентами в системе учета вызовов; Реагирование на оповещения от системы мониторинга ... 1 500 BYN",
+   "keySkills": []
+  },
+  "praca:744767": {
+   "id": "praca:744767",
+   "source": "praca.by",
+   "name": "AI-разработчик",
+   "company": "ООО \"Технологии пользовательских интерфейсов\"",
+   "area": "Минск",
+   "salaryFrom": 2300,
+   "salaryTo": null,
+   "currency": "BYN",
+   "gross": true,
+   "salaryMode": null,
+   "experience": "noExperience",
+   "employment": null,
+   "workFormats": [
+    "REMOTE"
+   ],
+   "professionalRoleIds": [],
+   "publishedAt": "2026-12-26",
+   "url": "https://praca.by/vacancy/744767/",
+   "tracks": [
+    "Разработка (общее)"
+   ],
+   "queries": [],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26",
+   "entry": true,
+   "entryReason": "noExperience",
+   "skills": [],
+   "english": null,
+   "descSnippet": "AI-разработчик В связи с расширением штата YUI TECH приглашает AI-разработчиков. Рассматриваем кандидатов с опытом и без. от 2 300 руб. до вычета налогов Опыт работы не имеет значения",
    "keySkills": []
   }
  }
