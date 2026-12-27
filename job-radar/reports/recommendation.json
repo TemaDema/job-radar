@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T17:30:08.962Z",
+  "generatedAt": "2026-12-27T21:35:44.639Z",
   "window": {
-    "start": "2026-12-14",
-    "end": "2026-12-27",
+    "start": "2026-12-15",
+    "end": "2026-12-28",
     "days": 14
   },
-  "sample": 231,
+  "sample": 230,
   "top": {
     "track": "QA / Тестирование",
-    "score": 73,
+    "score": 72.9,
     "roles": "Manual QA Engineer / Тестировщик",
     "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
     "speedLabel": "3–6 месяцев",
@@ -76,7 +76,7 @@
     "category": "analytics",
     "entry": 10,
     "strict": 3,
-    "total": 42,
+    "total": 43,
     "remote": 3,
     "remotePct": 30,
     "withSalary": 0,
@@ -129,7 +129,7 @@
   },
   "third": {
     "track": "Frontend / JS",
-    "score": 55.9,
+    "score": 54,
     "roles": "Junior Frontend Developer / Верстальщик",
     "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
     "speedLabel": "6–9 месяцев",
@@ -191,7 +191,7 @@
   "ranked": [
     {
       "track": "QA / Тестирование",
-      "score": 73,
+      "score": 72.9,
       "roles": "Manual QA Engineer / Тестировщик",
       "note": "Самый быстрый и дешёвый вход: старт с ручного тестирования, без программирования.",
       "speedLabel": "3–6 месяцев",
@@ -259,7 +259,7 @@
       "category": "analytics",
       "entry": 10,
       "strict": 3,
-      "total": 42,
+      "total": 43,
       "remote": 3,
       "remotePct": 30,
       "withSalary": 0,
@@ -312,7 +312,7 @@
     },
     {
       "track": "Frontend / JS",
-      "score": 55.9,
+      "score": 54,
       "roles": "Junior Frontend Developer / Верстальщик",
       "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
@@ -433,7 +433,7 @@
     },
     {
       "track": "Поддержка / Helpdesk",
-      "score": 46.1,
+      "score": 45.6,
       "roles": "Специалист технической поддержки / Helpdesk",
       "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
       "speedLabel": "3–6 месяцев",
@@ -534,48 +534,6 @@
       ]
     },
     {
-      "track": "Backend / Python",
-      "score": 43,
-      "roles": "Junior Python Developer",
-      "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
-      "speedLabel": "9–12 месяцев",
-      "category": "dev",
-      "entry": 1,
-      "strict": 0,
-      "total": 12,
-      "remote": 1,
-      "remotePct": 100,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
-      "learnSkills": [
-        "Python",
-        "SQL",
-        "Git",
-        "Django/Flask",
-        "API",
-        "CI/CD"
-      ],
-      "reasons": [
-        "1 entry-level вакансий за 14 дн.",
-        "0 строго «без опыта»",
-        "удалёнка в 100%",
-        "типичный срок входа: 9–12 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Junior Python-разработчик / технический помощник СТО",
-          "company": "Мегасклад",
-          "area": "Минск",
-          "salary": "50 000–65 000 RUR",
-          "formats": "удалённо",
-          "url": "https://rabota.by/vacancy/140516100",
-          "experience": "1–3 года"
-        }
-      ]
-    },
-    {
       "track": "UI/UX дизайн",
       "score": 42,
       "roles": "Junior UI/UX Designer",
@@ -636,6 +594,58 @@
       ]
     },
     {
+      "track": "Backend / Python",
+      "score": 41,
+      "roles": "Junior Python Developer",
+      "note": "Стабильный спрос, но вход дольше: нужны базы, SQL и один фреймворк.",
+      "speedLabel": "9–12 месяцев",
+      "category": "dev",
+      "entry": 2,
+      "strict": 0,
+      "total": 13,
+      "remote": 1,
+      "remotePct": 50,
+      "withSalary": 1,
+      "salaryMedian": 3180,
+      "salaryP25": 3180,
+      "salaryP75": 3180,
+      "learnSkills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Django/Flask",
+        "API",
+        "CI/CD"
+      ],
+      "reasons": [
+        "2 entry-level вакансий за 14 дн.",
+        "0 строго «без опыта»",
+        "удалёнка в 50%",
+        "медиана 3 180 BYN (n=1)",
+        "типичный срок входа: 9–12 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Junior Python-разработчик / технический помощник СТО",
+          "company": "Мегасклад",
+          "area": "Минск",
+          "salary": "50 000–65 000 RUR",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/140516100",
+          "experience": "1–3 года"
+        },
+        {
+          "name": "Инженер-программист (ведущий)",
+          "company": "КТЦ БелЖД",
+          "area": "Гомель",
+          "salary": "2 880–3 480 BYN",
+          "formats": "",
+          "url": "https://belmeta.com/jobdesc?id=15839185&src=js",
+          "experience": ""
+        }
+      ]
+    },
+    {
       "track": "Data / ML",
       "score": 35,
       "roles": "Data Analyst / Junior Data Scientist",
@@ -679,7 +689,7 @@
     },
     {
       "track": "Backend / Node.js",
-      "score": 33.5,
+      "score": 31.6,
       "roles": "Junior Node.js Developer",
       "note": "Быстрый вход, если уже знаете JavaScript; иначе сначала frontend-база.",
       "speedLabel": "9–12 месяцев",
