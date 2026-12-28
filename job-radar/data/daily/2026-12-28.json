@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T21:35:44.628Z",
+  "generatedAt": "2026-12-28T14:50:23.320Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,15 +8,46 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 1,
-  "newEntry": 0,
+  "newTotal": 24,
+  "newEntry": 3,
   "searchErrors": 0,
-  "remoteEntry": 0,
-  "withSalary": 0,
+  "remoteEntry": 1,
+  "withSalary": 1,
   "bySource": {
-    "belmeta.com": 1
+    "rabota.by": 19,
+    "belmeta.com": 3,
+    "linkedin": 2
   },
-  "byTrack": {},
-  "topSkills": {},
-  "topCompanies": {}
+  "byTrack": {
+    "Backend / .NET": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    },
+    "1С / ERP": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2300,
+      "withSalary": 1
+    }
+  },
+  "topSkills": {
+    ".NET": 1,
+    "C#": 1,
+    "Python": 1,
+    "SQL": 1,
+    "1С": 1
+  },
+  "topCompanies": {
+    "Т-Банк. ИТ. Разработка": 1,
+    "Национальный центр электронных услуг,РУП": 1,
+    "2566 Завод по ремонту радиоэлектронного вооружения": 1
+  }
 }
