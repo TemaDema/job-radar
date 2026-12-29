@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T22:51:19.925Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 33,
+  "newEntry": 16,
+  "searchErrors": 0,
+  "remoteEntry": 8,
+  "withSalary": 10,
+  "bySource": {
+    "rabota.by": 23,
+    "belmeta.com": 10
+  },
+  "byTrack": {
+    "QA / Тестирование": {
+      "count": 11,
+      "strict": 11,
+      "salaryMedian": 1550,
+      "withSalary": 6
+    },
+    "Администрирование": {
+      "count": 2,
+      "strict": 1,
+      "salaryMedian": 1300,
+      "withSalary": 2
+    },
+    "Другое": {
+      "count": 2,
+      "strict": 2,
+      "salaryMedian": 3000,
+      "withSalary": 1
+    },
+    "Backend / другое": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 2000,
+      "withSalary": 1
+    }
+  },
+  "topSkills": {
+    "QA": 11,
+    "Scrum": 5,
+    "SQL": 4,
+    "C#": 2,
+    "CI/CD": 2,
+    "Java": 2,
+    "JavaScript": 2,
+    "Python": 2,
+    "Linux": 1
+  },
+  "topCompanies": {
+    "Andersen": 11,
+    "Ювилс Лизинг": 2,
+    "Флорсток": 1,
+    "Производственная площадка Минский мясокомбинат ОАО Агрокомбинат Дзержинский": 1,
+    "Технобанк": 1
+  }
+}
