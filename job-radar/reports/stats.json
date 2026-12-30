@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T09:00:12.914Z",
-  "lastRun": "2026-12-30T07:26:58.484Z",
+  "generatedAt": "2026-12-30T18:43:29.869Z",
+  "lastRun": "2026-12-30T09:00:12.915Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,15 +8,15 @@
     "end": "2026-12-30",
     "days": 7
   },
-  "totalInStore": 1015,
-  "newAll": 103,
-  "newEntry": 28,
-  "strictNoExperience": 22,
+  "totalInStore": 1028,
+  "newAll": 116,
+  "newEntry": 29,
+  "strictNoExperience": 23,
   "remote": 12,
-  "withSalary": 14,
+  "withSalary": 15,
   "bySource": {
-    "rabota.by": 65,
-    "belmeta.com": 31,
+    "rabota.by": 76,
+    "belmeta.com": 33,
     "linkedin": 3,
     "telegram": 2,
     "praca.by": 2
@@ -37,6 +37,7 @@
     ".NET": 1,
     "1С": 1,
     "Linux": 1,
+    "SAP": 1,
     "API": 1,
     "Manual QA": 1
   }

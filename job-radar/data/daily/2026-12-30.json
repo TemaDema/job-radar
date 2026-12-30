@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T09:00:12.897Z",
+  "generatedAt": "2026-12-30T18:43:29.843Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,14 +8,14 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 34,
-  "newEntry": 16,
+  "newTotal": 47,
+  "newEntry": 17,
   "searchErrors": 0,
   "remoteEntry": 8,
-  "withSalary": 10,
+  "withSalary": 11,
   "bySource": {
-    "rabota.by": 23,
-    "belmeta.com": 10,
+    "rabota.by": 34,
+    "belmeta.com": 12,
     "praca.by": 1
   },
   "byTrack": {
@@ -30,6 +30,12 @@
       "strict": 1,
       "salaryMedian": 1300,
       "withSalary": 2
+    },
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1850,
+      "withSalary": 1
     },
     "Другое": {
       "count": 2,
@@ -53,11 +59,13 @@
     "Java": 2,
     "JavaScript": 2,
     "Python": 2,
-    "Linux": 1
+    "Linux": 1,
+    "SAP": 1
   },
   "topCompanies": {
     "Andersen": 11,
     "Ювилс Лизинг": 2,
+    "АЛМИ, ГК": 1,
     "Флорсток": 1,
     "Производственная площадка Минский мясокомбинат ОАО Агрокомбинат Дзержинский": 1,
     "Технобанк": 1
