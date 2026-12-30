@@ -19,13 +19,12 @@
     },
     {
       "env": "local",
-      "at": "2026-12-30T07:26:58.457Z",
+      "at": "2026-12-30T09:00:12.898Z",
       "sourcesOk": [
-        "praca.by"
-      ],
-      "sourcesFailed": [
+        "praca.by",
         "linkedin"
       ],
+      "sourcesFailed": [],
       "newTotal": 34,
       "newEntry": 16,
       "captcha": false

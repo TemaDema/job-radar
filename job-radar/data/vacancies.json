@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T07:26:58.438Z",
+ "updatedAt": "2026-12-30T09:00:12.889Z",
  "vacancies": {
   "91986196": {
    "id": "91986196",
@@ -33130,7 +33130,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-29",
+   "lastSeen": "2026-12-30",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -33160,7 +33160,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-29",
+   "lastSeen": "2026-12-30",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -40146,7 +40146,7 @@
     "qa"
    ],
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-28",
+   "lastSeen": "2026-12-30",
    "entry": true,
    "entryReason": "keyword:junior",
    "skills": [
@@ -40211,7 +40211,7 @@
    ],
    "queries": [],
    "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-29",
+   "lastSeen": "2026-12-30",
    "entry": false,
    "entryReason": null,
    "skills": [],
@@ -40243,7 +40243,7 @@
     "sysadmin"
    ],
    "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-29",
+   "lastSeen": "2026-12-30",
    "entry": false,
    "entryReason": null,
    "skills": [],
