@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T18:43:29.869Z",
-  "lastRun": "2026-12-30T09:00:12.915Z",
+  "generatedAt": "2026-12-30T22:56:17.277Z",
+  "lastRun": "2026-12-30T18:43:29.872Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-12-24",
-    "end": "2026-12-30",
+    "start": "2026-12-25",
+    "end": "2026-12-31",
     "days": 7
   },
-  "totalInStore": 1028,
-  "newAll": 116,
-  "newEntry": 29,
+  "totalInStore": 1029,
+  "newAll": 108,
+  "newEntry": 28,
   "strictNoExperience": 23,
   "remote": 12,
   "withSalary": 15,
   "bySource": {
-    "rabota.by": 76,
-    "belmeta.com": 33,
+    "rabota.by": 70,
+    "belmeta.com": 31,
     "linkedin": 3,
     "telegram": 2,
     "praca.by": 2

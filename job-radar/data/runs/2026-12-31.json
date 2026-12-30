@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "runs": [
+    {
+      "env": "ci",
+      "at": "2026-12-30T22:56:17.250Z",
+      "sourcesOk": [
+        "rabota.by",
+        "telegram",
+        "belmeta.com"
+      ],
+      "sourcesFailed": [
+        "linkedin",
+        "praca.by"
+      ],
+      "newTotal": 1,
+      "newEntry": 0,
+      "captcha": false
+    }
+  ]
+}
