@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T22:51:19.925Z",
+  "generatedAt": "2026-12-30T07:26:58.447Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,14 +8,15 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 33,
+  "newTotal": 34,
   "newEntry": 16,
   "searchErrors": 0,
   "remoteEntry": 8,
   "withSalary": 10,
   "bySource": {
     "rabota.by": 23,
-    "belmeta.com": 10
+    "belmeta.com": 10,
+    "praca.by": 1
   },
   "byTrack": {
     "QA / Тестирование": {
