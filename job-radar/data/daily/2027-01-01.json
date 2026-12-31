@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T22:50:18.312Z",
+  "sources": [
+    "rabota.by",
+    "telegram",
+    "linkedin",
+    "praca.by",
+    "belmeta.com"
+  ],
+  "newTotal": 9,
+  "newEntry": 1,
+  "searchErrors": 0,
+  "remoteEntry": 1,
+  "withSalary": 1,
+  "bySource": {
+    "rabota.by": 7,
+    "belmeta.com": 2
+  },
+  "byTrack": {
+    "Поддержка / Helpdesk": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": null,
+      "withSalary": 0
+    }
+  },
+  "topSkills": {},
+  "topCompanies": {
+    "Vivo Group International LLC": 1
+  }
+}

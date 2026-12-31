@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T18:59:36.626Z",
+  "generatedAt": "2026-12-31T22:50:18.327Z",
   "window": {
-    "start": "2026-12-18",
-    "end": "2026-12-31",
+    "start": "2026-12-19",
+    "end": "2027-01-01",
     "days": 14
   },
-  "sample": 230,
+  "sample": 225,
   "top": {
     "track": "QA / Тестирование",
     "score": 80.5,
@@ -15,7 +15,7 @@
     "category": "qa",
     "entry": 20,
     "strict": 18,
-    "total": 35,
+    "total": 36,
     "remote": 12,
     "remotePct": 60,
     "withSalary": 10,
@@ -111,16 +111,16 @@
   },
   "third": {
     "track": "Поддержка / Helpdesk",
-    "score": 47.5,
+    "score": 52,
     "roles": "Специалист технической поддержки / Helpdesk",
     "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
     "speedLabel": "3–6 месяцев",
     "category": "support",
-    "entry": 4,
-    "strict": 4,
-    "total": 12,
-    "remote": 0,
-    "remotePct": 0,
+    "entry": 5,
+    "strict": 5,
+    "total": 13,
+    "remote": 1,
+    "remotePct": 20,
     "withSalary": 3,
     "salaryMedian": 1850,
     "salaryP25": 1850,
@@ -134,13 +134,22 @@
       "SAP"
     ],
     "reasons": [
-      "4 entry-level вакансий за 14 дн.",
-      "4 строго «без опыта»",
-      "удалёнка в 0%",
+      "5 entry-level вакансий за 14 дн.",
+      "5 строго «без опыта»",
+      "удалёнка в 20%",
       "медиана 1 850 BYN (n=3)",
       "типичный срок входа: 3–6 месяцев"
     ],
     "vacancies": [
+      {
+        "name": "Оператор технической поддержки (со знанием английского языка)",
+        "company": "Vivo Group International LLC",
+        "area": "Минск",
+        "salary": "от 600 USD",
+        "formats": "удалённо",
+        "url": "https://rabota.by/vacancy/141169798",
+        "experience": "без опыта"
+      },
       {
         "name": "Специалист технической поддержки (1-линия)",
         "company": "АЛМИ, ГК",
@@ -158,15 +167,6 @@
         "formats": "офис",
         "url": "https://rabota.by/vacancy/140862633",
         "experience": "без опыта"
-      },
-      {
-        "name": "Специалист технической поддержки",
-        "company": "Автопромсервис",
-        "area": "Минск",
-        "salary": "от 1 700 BYN",
-        "formats": "офис",
-        "url": "https://rabota.by/vacancy/140715228",
-        "experience": "без опыта"
       }
     ]
   },
@@ -180,7 +180,7 @@
       "category": "qa",
       "entry": 20,
       "strict": 18,
-      "total": 35,
+      "total": 36,
       "remote": 12,
       "remotePct": 60,
       "withSalary": 10,
@@ -276,16 +276,16 @@
     },
     {
       "track": "Поддержка / Helpdesk",
-      "score": 47.5,
+      "score": 52,
       "roles": "Специалист технической поддержки / Helpdesk",
       "note": "Самый быстрый старт в IT, но это трамплин: через 1–2 года уходить в QA, аналитику или администрирование.",
       "speedLabel": "3–6 месяцев",
       "category": "support",
-      "entry": 4,
-      "strict": 4,
-      "total": 12,
-      "remote": 0,
-      "remotePct": 0,
+      "entry": 5,
+      "strict": 5,
+      "total": 13,
+      "remote": 1,
+      "remotePct": 20,
       "withSalary": 3,
       "salaryMedian": 1850,
       "salaryP25": 1850,
@@ -299,13 +299,22 @@
         "SAP"
       ],
       "reasons": [
-        "4 entry-level вакансий за 14 дн.",
-        "4 строго «без опыта»",
-        "удалёнка в 0%",
+        "5 entry-level вакансий за 14 дн.",
+        "5 строго «без опыта»",
+        "удалёнка в 20%",
         "медиана 1 850 BYN (n=3)",
         "типичный срок входа: 3–6 месяцев"
       ],
       "vacancies": [
+        {
+          "name": "Оператор технической поддержки (со знанием английского языка)",
+          "company": "Vivo Group International LLC",
+          "area": "Минск",
+          "salary": "от 600 USD",
+          "formats": "удалённо",
+          "url": "https://rabota.by/vacancy/141169798",
+          "experience": "без опыта"
+        },
         {
           "name": "Специалист технической поддержки (1-линия)",
           "company": "АЛМИ, ГК",
@@ -323,15 +332,6 @@
           "formats": "офис",
           "url": "https://rabota.by/vacancy/140862633",
           "experience": "без опыта"
-        },
-        {
-          "name": "Специалист технической поддержки",
-          "company": "Автопромсервис",
-          "area": "Минск",
-          "salary": "от 1 700 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140715228",
-          "experience": "без опыта"
         }
       ]
     },
@@ -344,7 +344,7 @@
       "category": "infra",
       "entry": 7,
       "strict": 6,
-      "total": 34,
+      "total": 38,
       "remote": 0,
       "remotePct": 0,
       "withSalary": 6,
@@ -478,7 +478,7 @@
       ],
       "vacancies": [
         {
-          "name": "Бизнес- аналитик",
+          "name": "Бизнес-аналитик",
           "company": "Мегатоп",
           "area": "Минск",
           "salary": "з/п не указана",
@@ -507,62 +507,44 @@
       ]
     },
     {
-      "track": "Frontend / JS",
-      "score": 37.5,
-      "roles": "Junior Frontend Developer / Верстальщик",
-      "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
+      "track": "1С / ERP",
+      "score": 40.5,
+      "roles": "Программист 1С / Консультант 1С",
+      "note": "Много вакансий в Беларуси и быстрый вход, но узкая специализация и меньше удалёнки.",
       "speedLabel": "6–9 месяцев",
-      "category": "dev",
-      "entry": 6,
+      "category": "1c",
+      "entry": 1,
       "strict": 1,
-      "total": 11,
+      "total": 9,
       "remote": 0,
       "remotePct": 0,
-      "withSalary": 0,
-      "salaryMedian": null,
-      "salaryP25": null,
-      "salaryP75": null,
+      "withSalary": 1,
+      "salaryMedian": 2300,
+      "salaryP25": 2300,
+      "salaryP75": 2300,
       "learnSkills": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React",
-        "Git",
-        "API"
+        "1С:Предприятие",
+        "SQL",
+        "Excel",
+        "Бухучёт",
+        "1С"
       ],
       "reasons": [
-        "6 entry-level вакансий за 14 дн.",
+        "1 entry-level вакансий за 14 дн.",
         "1 строго «без опыта»",
         "удалёнка в 0%",
+        "медиана 2 300 BYN (n=1)",
         "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
         {
-          "name": "Стажер/инженер-программист",
-          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "офис / гибрид",
-          "url": "https://rabota.by/vacancy/140707984",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Стажер -программист",
-          "company": "АйтиСтудио",
-          "area": "Минск",
-          "salary": "з/п не указана",
-          "formats": "",
-          "url": "https://belmeta.com/jobdesc?id=15833185&src=js",
-          "experience": ""
-        },
-        {
-          "name": "Стажер-программист",
-          "company": "АйтиСтудио",
-          "area": "Минск",
-          "salary": "з/п не указана",
+          "name": "Программист 1С",
+          "company": "2566 Завод по ремонту радиоэлектронного вооружения",
+          "area": "Борисов",
+          "salary": "от 2 300 BYN",
           "formats": "офис",
-          "url": "https://rabota.by/vacancy/140679698",
-          "experience": "1–3 года"
+          "url": "https://rabota.by/vacancy/141129771",
+          "experience": "без опыта"
         }
       ]
     },
@@ -627,53 +609,62 @@
       ]
     },
     {
-      "track": "1С / ERP",
-      "score": 34.5,
-      "roles": "Программист 1С / Консультант 1С",
-      "note": "Много вакансий в Беларуси и быстрый вход, но узкая специализация и меньше удалёнки.",
+      "track": "Frontend / JS",
+      "score": 36.5,
+      "roles": "Junior Frontend Developer / Верстальщик",
+      "note": "Понятное портфолио и много junior-вакансий; английский желательно A2–B1.",
       "speedLabel": "6–9 месяцев",
-      "category": "1c",
-      "entry": 2,
+      "category": "dev",
+      "entry": 5,
       "strict": 1,
-      "total": 11,
+      "total": 10,
       "remote": 0,
       "remotePct": 0,
-      "withSalary": 1,
-      "salaryMedian": 2300,
-      "salaryP25": 2300,
-      "salaryP75": 2300,
+      "withSalary": 0,
+      "salaryMedian": null,
+      "salaryP25": null,
+      "salaryP75": null,
       "learnSkills": [
-        "1С:Предприятие",
-        "SQL",
-        "Excel",
-        "Бухучёт",
-        "1С"
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git",
+        "API"
       ],
       "reasons": [
-        "2 entry-level вакансий за 14 дн.",
+        "5 entry-level вакансий за 14 дн.",
         "1 строго «без опыта»",
         "удалёнка в 0%",
-        "медиана 2 300 BYN (n=1)",
         "типичный срок входа: 6–9 месяцев"
       ],
       "vacancies": [
         {
-          "name": "Программист 1С",
-          "company": "2566 Завод по ремонту радиоэлектронного вооружения",
-          "area": "Борисов",
-          "salary": "от 2 300 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/141129771",
+          "name": "Стажер/инженер-программист",
+          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис / гибрид",
+          "url": "https://rabota.by/vacancy/140707984",
           "experience": "без опыта"
         },
         {
-          "name": "Программист 1С 8.3 ( Junior + / начинающий Middle)",
-          "company": "Сму№7",
+          "name": "Стажер -программист",
+          "company": "АйтиСтудио",
           "area": "Минск",
           "salary": "з/п не указана",
           "formats": "",
-          "url": "https://belmeta.com/jobdesc?id=15823488&src=js",
+          "url": "https://belmeta.com/jobdesc?id=15833185&src=js",
           "experience": ""
+        },
+        {
+          "name": "Стажер-программист",
+          "company": "АйтиСтудио",
+          "area": "Минск",
+          "salary": "з/п не указана",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140679698",
+          "experience": "1–3 года"
         }
       ]
     },
@@ -757,58 +748,6 @@
           "salary": "2 880–3 480 BYN",
           "formats": "",
           "url": "https://belmeta.com/jobdesc?id=15839185&src=js",
-          "experience": ""
-        }
-      ]
-    },
-    {
-      "track": "Backend / Node.js",
-      "score": 28.8,
-      "roles": "Junior Node.js Developer",
-      "note": "Быстрый вход, если уже знаете JavaScript; иначе сначала frontend-база.",
-      "speedLabel": "9–12 месяцев",
-      "category": "dev",
-      "entry": 2,
-      "strict": 0,
-      "total": 3,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 1,
-      "salaryMedian": 2750,
-      "salaryP25": 2750,
-      "salaryP75": 2750,
-      "learnSkills": [
-        "JavaScript",
-        "Node.js",
-        "SQL",
-        "Git",
-        "REST",
-        "Android"
-      ],
-      "reasons": [
-        "2 entry-level вакансий за 14 дн.",
-        "0 строго «без опыта»",
-        "удалёнка в 0%",
-        "медиана 2 750 BYN (n=1)",
-        "типичный срок входа: 9–12 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Junior Fullstack-разработчик (React, Node.js, TypeScript)",
-          "company": "ДевСпаркКлаб",
-          "area": "Минск",
-          "salary": "1 500–4 000 BYN",
-          "formats": "",
-          "url": "https://belmeta.com/jobdesc?id=15829620&src=js",
-          "experience": ""
-        },
-        {
-          "name": "Internship VoIP, Flutter, C++, Android, Node.js, AQA",
-          "company": "IDT Corporation",
-          "area": "Минск, Минск, Республика Беларусь",
-          "salary": "з/п не указана",
-          "formats": "",
-          "url": "https://by.linkedin.com/jobs/view/internship-voip-flutter-c%2B%2B-android-node-js-aqa-at-idt-corporation-4501671576",
           "experience": ""
         }
       ]
