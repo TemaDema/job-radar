@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T13:27:14.540Z",
+  "generatedAt": "2026-12-31T15:06:10.818Z",
   "window": {
     "start": "2026-12-18",
     "end": "2026-12-31",
     "days": 14
   },
-  "sample": 229,
+  "sample": 230,
   "top": {
     "track": "QA / Тестирование",
     "score": 80.5,
@@ -336,6 +336,66 @@
       ]
     },
     {
+      "track": "Администрирование",
+      "score": 43.4,
+      "roles": "Системный администратор / Junior Sysadmin",
+      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
+      "speedLabel": "6–9 месяцев",
+      "category": "infra",
+      "entry": 7,
+      "strict": 6,
+      "total": 34,
+      "remote": 0,
+      "remotePct": 0,
+      "withSalary": 6,
+      "salaryMedian": 1300,
+      "salaryP25": 1200,
+      "salaryP75": 1747,
+      "learnSkills": [
+        "Linux",
+        "Windows Server",
+        "TCP/IP",
+        "Bash",
+        "Active Directory"
+      ],
+      "reasons": [
+        "7 entry-level вакансий за 14 дн.",
+        "6 строго «без опыта»",
+        "удалёнка в 0%",
+        "медиана 1 300 BYN (n=6)",
+        "типичный срок входа: 6–9 месяцев"
+      ],
+      "vacancies": [
+        {
+          "name": "Администратор сетей",
+          "company": "Вороновский районный центр для обеспечения деятельности бюджетных организаций и государственных органов",
+          "area": "Вороново",
+          "salary": "889–1 232 BYN",
+          "formats": "",
+          "url": "https://praca.by/vacancy/687502/",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Младший системный администратор / Helpdesk-специалист",
+          "company": "Ювилс Лизинг",
+          "area": "Минск",
+          "salary": "1 100–1 500 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/141150082",
+          "experience": "без опыта"
+        },
+        {
+          "name": "Стажер — сетевой инженер",
+          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
+          "area": "Минск",
+          "salary": "1 200–1 200 BYN",
+          "formats": "офис",
+          "url": "https://rabota.by/vacancy/140887237",
+          "experience": "без опыта"
+        }
+      ]
+    },
+    {
       "track": "Backend / Java",
       "score": 42,
       "roles": "Junior Java Developer",
@@ -383,66 +443,6 @@
           "formats": "гибрид",
           "url": "https://t.me/forallqa/6258",
           "experience": ""
-        }
-      ]
-    },
-    {
-      "track": "Администрирование",
-      "score": 41.5,
-      "roles": "Системный администратор / Junior Sysadmin",
-      "note": "Стабильный вход, но меньше удалёнки и медленный рост зарплаты.",
-      "speedLabel": "6–9 месяцев",
-      "category": "infra",
-      "entry": 6,
-      "strict": 5,
-      "total": 33,
-      "remote": 0,
-      "remotePct": 0,
-      "withSalary": 5,
-      "salaryMedian": 1300,
-      "salaryP25": 1300,
-      "salaryP75": 1747,
-      "learnSkills": [
-        "Linux",
-        "Windows Server",
-        "TCP/IP",
-        "Bash",
-        "Active Directory"
-      ],
-      "reasons": [
-        "6 entry-level вакансий за 14 дн.",
-        "5 строго «без опыта»",
-        "удалёнка в 0%",
-        "медиана 1 300 BYN (n=5)",
-        "типичный срок входа: 6–9 месяцев"
-      ],
-      "vacancies": [
-        {
-          "name": "Младший системный администратор / Helpdesk-специалист",
-          "company": "Ювилс Лизинг",
-          "area": "Минск",
-          "salary": "1 100–1 500 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/141150082",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Стажер — сетевой инженер",
-          "company": "Мобильные ТелеСистемы (МТС), Беларусь",
-          "area": "Минск",
-          "salary": "1 200–1 200 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140887237",
-          "experience": "без опыта"
-        },
-        {
-          "name": "Ведущий администратор сетей",
-          "company": "Инспекция министерства по налогам и сборам по Московскому району г. Минска",
-          "area": "Минск",
-          "salary": "1 670–1 824 BYN",
-          "formats": "офис",
-          "url": "https://rabota.by/vacancy/140710539",
-          "experience": "без опыта"
         }
       ]
     },

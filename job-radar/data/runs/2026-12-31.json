@@ -16,6 +16,19 @@
       "newTotal": 1,
       "newEntry": 0,
       "captcha": false
+    },
+    {
+      "env": "local",
+      "at": "2026-12-31T15:06:10.762Z",
+      "sourcesOk": [
+        "praca.by"
+      ],
+      "sourcesFailed": [
+        "linkedin"
+      ],
+      "newTotal": 2,
+      "newEntry": 1,
+      "captcha": false
     }
   ]
 }

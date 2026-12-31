@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T13:27:14.521Z",
+  "generatedAt": "2026-12-31T15:06:10.761Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,15 +8,25 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 1,
-  "newEntry": 0,
+  "newTotal": 2,
+  "newEntry": 1,
   "searchErrors": 0,
   "remoteEntry": 0,
-  "withSalary": 0,
+  "withSalary": 1,
   "bySource": {
-    "belmeta.com": 1
+    "belmeta.com": 1,
+    "praca.by": 1
   },
-  "byTrack": {},
+  "byTrack": {
+    "Администрирование": {
+      "count": 1,
+      "strict": 1,
+      "salaryMedian": 1060.5,
+      "withSalary": 1
+    }
+  },
   "topSkills": {},
-  "topCompanies": {}
+  "topCompanies": {
+    "Вороновский районный центр для обеспечения деятельности бюджетных организаций и государственных органов": 1
+  }
 }
