@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T22:50:18.312Z",
+  "generatedAt": "2027-01-01T13:57:23.964Z",
   "sources": [
     "rabota.by",
     "telegram",
@@ -8,14 +8,14 @@
     "praca.by",
     "belmeta.com"
   ],
-  "newTotal": 9,
+  "newTotal": 14,
   "newEntry": 1,
   "searchErrors": 0,
   "remoteEntry": 1,
   "withSalary": 1,
   "bySource": {
     "rabota.by": 7,
-    "belmeta.com": 2
+    "belmeta.com": 7
   },
   "byTrack": {
     "Поддержка / Helpdesk": {

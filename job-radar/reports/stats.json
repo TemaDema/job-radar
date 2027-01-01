@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T22:50:18.339Z",
-  "lastRun": "2026-12-31T18:59:36.638Z",
+  "generatedAt": "2027-01-01T13:57:23.988Z",
+  "lastRun": "2026-12-31T22:50:18.340Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
@@ -8,15 +8,15 @@
     "end": "2027-01-01",
     "days": 7
   },
-  "totalInStore": 1039,
-  "newAll": 101,
+  "totalInStore": 1044,
+  "newAll": 106,
   "newEntry": 25,
   "strictNoExperience": 22,
   "remote": 12,
   "withSalary": 15,
   "bySource": {
     "rabota.by": 65,
-    "belmeta.com": 28,
+    "belmeta.com": 33,
     "praca.by": 3,
     "linkedin": 3,
     "telegram": 2
@@ -25,15 +25,18 @@
     "QA": 12,
     "SQL": 5,
     "Scrum": 5,
+    "Python": 4,
     "C#": 3,
-    "Python": 3,
+    "JavaScript": 3,
     "CI/CD": 2,
     "Java": 2,
-    "JavaScript": 2,
     ".NET": 1,
     "1С": 1,
     "Linux": 1,
     "SAP": 1,
-    "Manual QA": 1
+    "Manual QA": 1,
+    "Node.js": 1,
+    "React": 1,
+    "TypeScript": 1
   }
 }
