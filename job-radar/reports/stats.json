@@ -1,28 +1,27 @@
 {
-  "generatedAt": "2027-01-01T19:01:17.426Z",
-  "lastRun": "2027-01-01T13:57:23.989Z",
+  "generatedAt": "2027-01-01T22:52:55.292Z",
+  "lastRun": "2027-01-01T19:01:17.436Z",
   "missedFullDays": 0,
   "backfilled": 0,
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-01",
+    "start": "2026-12-27",
+    "end": "2027-01-02",
     "days": 7
   },
   "totalInStore": 1044,
-  "newAll": 106,
-  "newEntry": 25,
-  "strictNoExperience": 22,
-  "remote": 12,
-  "withSalary": 15,
+  "newAll": 91,
+  "newEntry": 22,
+  "strictNoExperience": 21,
+  "remote": 10,
+  "withSalary": 14,
   "bySource": {
-    "rabota.by": 65,
-    "belmeta.com": 33,
-    "praca.by": 3,
-    "linkedin": 3,
-    "telegram": 2
+    "rabota.by": 61,
+    "belmeta.com": 26,
+    "linkedin": 2,
+    "praca.by": 2
   },
   "topSkills": {
-    "QA": 12,
+    "QA": 11,
     "SQL": 5,
     "Scrum": 5,
     "Python": 4,
@@ -34,7 +33,6 @@
     "1С": 1,
     "Linux": 1,
     "SAP": 1,
-    "Manual QA": 1,
     "Node.js": 1,
     "React": 1,
     "TypeScript": 1
